@@ -1,0 +1,85 @@
+{
+  "id": "constitution_part08",
+  "group": "constitution",
+  "partNumber": 8,
+  "title": "3. Constitution of Pakistan — Part VIII: Elections (Art. 213–226)",
+  "shortTopics": [
+    {
+      "name": "Election Commission of Pakistan (Articles 213–218)",
+      "en": "Establishes an independent Election Commission headed by the Chief Election Commissioner with one member from each Province, tasked with organizing honest, just, and fair elections.",
+      "ur": "چیف الیکشن کمشنر اور ہر صوبے کے ایک رکن پر مشتمل آزاد الیکشن کمیشن، جس کا فرض منصفانہ اور شفاف انتخابات کرانا ہے۔"
+    },
+    {
+      "name": "Duties & Executive Assistance (Articles 219–221)",
+      "en": "Covers preparation of electoral rolls, conducting elections to National/Provincial Assemblies, Senate, and local governments, and mandatory assistance by executive authorities.",
+      "ur": "ووٹر فہرستوں کی تیاری، اسمبلیوں، سینیٹ اور مقامی حکومتوں کے انتخابات کا انعقاد، اور انتظامی اداروں کی طرف سے تعاون۔"
+    },
+    {
+      "name": "Election Timing, Disputes & Secret Ballot (Articles 222–226)",
+      "en": "Mandates general election timelines (60 or 90 days after term/dissolution), bars ordinary court interference via election tribunals, and guarantees secret ballot except for Prime Minister and Chief Minister elections.",
+      "ur": "عام انتخابات کی آئینی مدت (60 یا 90 دن)، انتخابی تنازعات کے لیے ٹربیونلز، اور وزیراعظم و وزیراعلیٰ کے انتخاب کے سوا خفیہ رائے دہی۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 213",
+      "title": "Chief Election Commissioner",
+      "en": "Appointment procedure through consultation between the Prime Minister and the Leader of the Opposition in the National Assembly, with a Parliamentary Committee mechanism if no consensus is reached; sets qualification and age limits.",
+      "ur": "چیف الیکشن کمشنر کی تقرری وزیراعظم اور قائدِ حزبِ اختلاف کی مشاورت سے ہوتی ہے؛ اتفاق نہ ہونے پر پارلیمانی کمیٹی کے ذریعے فیصلہ ہوتا ہے۔"
+    },
+    {
+      "number": "Article 215",
+      "title": "Term of office of Commissioner and members",
+      "en": "Term of five years; removal only in the manner prescribed for a Judge of the Supreme Court under Article 209. Resignation is addressed to the President.",
+      "ur": "مدتِ ملازمت پانچ سال ہے؛ برطرفی صرف آرٹیکل 209 کے تحت سپریم کورٹ کے جج کے طریقے سے ممکن ہے۔"
+    },
+    {
+      "number": "Article 218",
+      "title": "Election Commission",
+      "en": "Consists of the Chief Election Commissioner (Chairman) and four members (one from each Province, retired Judges or senior civil servants/technocrats). Duty is to organize and conduct elections honestly, justly, fairly, and in accordance with law, guarding against corrupt practices.",
+      "ur": "الیکشن کمیشن چیف الیکشن کمشنر اور ہر صوبے کے ایک رکن پر مشتمل ہے۔ اس کا فرض صاف، شفاف اور قانون کے مطابق انتخابات کرانا اور بدعنوانی روکنا ہے۔"
+    },
+    {
+      "number": "Article 219",
+      "title": "Duties of Commission",
+      "en": "Charged with preparing and annually revising electoral rolls, organizing and conducting elections to the Senate and filling casual vacancies, and conducting local government elections.",
+      "ur": "ووٹر فہرستوں کی تیاری و تجدید، سینیٹ کے انتخابات، ضمنی نشستوں کے انتخابات اور مقامی حکومتوں کے انتخابات کی ذمہ داری۔"
+    },
+    {
+      "number": "Article 220",
+      "title": "Executive authorities to assist Commission, etc.",
+      "en": "It is the duty of all executive authorities in the Federation and Provinces to assist the Commissioner and the Election Commission in discharging their functions.",
+      "ur": "وفاق اور صوبوں کے تمام انتظامی ادارے الیکشن کمیشن اور کمشنر کے فرائض میں مدد کرنے کے پابند ہیں۔"
+    },
+    {
+      "number": "Article 222",
+      "title": "Electoral laws",
+      "en": "Parliament may by law provide for allocation of seats, delimitation of constituencies, preparation of electoral rolls, and conduct of elections, without taking away or abridging ECP powers.",
+      "ur": "پارلیمنٹ حلقہ بندیوں، نشستوں کی تقسیم اور انتخابی قوانین بنا سکتی ہے، مگر الیکشن کمیشن کے اختیارات کم نہیں کر سکتی۔"
+    },
+    {
+      "number": "Article 223",
+      "title": "Bar against double membership",
+      "en": "No person can simultaneously be a member of both Houses of Parliament, or Parliament and a Provincial Assembly, or hold two seats in the same House.",
+      "ur": "کوئی شخص بیک وقت دونوں ایوانوں یا دو اسمبلیوں یا ایک ہی ایوان کی دو نشستوں کا رکن نہیں رہ سکتا۔"
+    },
+    {
+      "number": "Article 224",
+      "title": "Time of election and by-election",
+      "en": "General elections to Assemblies held within 60 days after expiry of term, or within 90 days after earlier dissolution. Casual vacancies filled within 60 days; caretaker cabinets installed during transition.",
+      "ur": "اسمبلی کی مدت پوری ہونے پر 60 دن میں اور قبل از وقت تحلیل پر 90 دن میں عام انتخابات لازم ہیں۔ خالی نشست 60 دن میں پُر کی جاتی ہے۔"
+    },
+    {
+      "number": "Article 225",
+      "title": "Election dispute",
+      "en": "No election to a House or Provincial Assembly may be called in question except by an election petition presented to such Tribunal and in such manner as determined by Act of Parliament.",
+      "ur": "کسی اسمبلی یا ایوان کے انتخاب کو صرف الیکشن ٹربیونل میں انتخابی پٹیشن کے ذریعے ہی چیلنج کیا جا سکتا ہے۔"
+    },
+    {
+      "number": "Article 226",
+      "title": "Election by secret ballot",
+      "en": "All elections under the Constitution, other than those of the Prime Minister and Chief Minister, shall be by secret ballot.",
+      "ur": "آئین کے تحت تمام انتخابات — سوائے وزیراعظم اور وزیراعلیٰ کے انتخاب کے — خفیہ رائے دہی (سیکرٹ بیلٹ) کے ذریعے ہوں گے۔"
+    }
+  ]
+}
