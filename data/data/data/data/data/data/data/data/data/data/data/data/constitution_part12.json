@@ -1,0 +1,97 @@
+{
+  "id": "constitution_part12",
+  "group": "constitution",
+  "partNumber": 12,
+  "title": "3. Constitution of Pakistan — Part XII: Miscellaneous & Schedules (Art. 240–280)",
+  "shortTopics": [
+    {
+      "name": "Services & Armed Forces (Articles 240–245)",
+      "en": "Regulates appointments and terms of service for Federal and Provincial services, Public Service Commissions, and command/functions of the Armed Forces under Federal Government control.",
+      "ur": "وفاقی و صوبائی سروسز، پبلک سروس کمیشنز، اور وفاقی حکومت کے تحت مسلح افواج کے فرائض و اختیارات کے آئینی اصول۔"
+    },
+    {
+      "name": "National Language, Oaths & Definitions (Articles 246–260)",
+      "en": "Addresses special administrative provisions, Urdu as national language alongside English for official transition, constitutional oaths (Third Schedule), and core legal definitions.",
+      "ur": "قومی زبان (اردو)، سرکاری استعمال، آئینی حلف (تیسرا شیڈول)، اور اہم قانونی تعریفات۔"
+    },
+    {
+      "name": "Continuity, Amendments & Schedules (Articles 261–280)",
+      "en": "Covers existing laws continuity, repeal/saving provisions, removal of difficulties, and Schedules (oaths, elections, legislative lists, remuneration, and courts).",
+      "ur": "موجودہ قوانین کا تسلسل، عبوری دفعات، اور آئین کے شیڈولز (حلف، انتخابات، قانون ساز فہرستیں، اور عدالتی نظام)۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 240",
+      "title": "Appointments to service of Pakistan and conditions of service",
+      "en": "Appointments to and conditions of service of persons in the service of Pakistan are determined by Act of Parliament (for Federal) or Provincial Assembly (for Provincial services).",
+      "ur": "سروس آف پاکستان میں تقرریاں اور شرائطِ ملازمت وفاقی یا صوبائی قانون کے تحت طے ہوتی ہیں۔"
+    },
+    {
+      "number": "Article 242",
+      "title": "Public Service Commissions",
+      "en": "Provides for a Federal Public Service Commission and a Provincial Public Service Commission for each Province to conduct merit-based examinations and advise on appointments.",
+      "ur": "وفاقی اور صوبائی پبلک سروس کمیشنز کے قیام کا نظام جو میرٹ پر بھرتیوں کے امتحانات اور مشاورت کرتے ہیں۔"
+    },
+    {
+      "number": "Article 243",
+      "title": "Command of Armed Forces",
+      "en": "The Federal Government has control and command of the Armed Forces; Supreme Command vests in the President, and appointments of Chiefs of Staff are made by the President on advice of the Prime Minister.",
+      "ur": "مسلح افواج کا کنٹرول وفاقی حکومت کے پاس ہے؛ سپریم کمانڈ صدر کے پاس ہوتی ہے اور سروسز چیفس کا تقرر وزیراعظم کے مشورے پر صدر کرتے ہیں۔"
+    },
+    {
+      "number": "Article 244",
+      "title": "Oath of Armed Forces",
+      "en": "Every member of the Armed Forces takes the prescribed oath to discharge duties honestly, bear true faith and allegiance to Pakistan, and uphold the Constitution.",
+      "ur": "مسلح افواج کے ہر رکن کے لیے آئین اور پاکستان سے وفاداری کا حلف لازم ہے۔"
+    },
+    {
+      "number": "Article 245",
+      "title": "Functions of Armed Forces",
+      "en": "Armed Forces defend Pakistan against external aggression or threat of war and, subject to law, act in aid of civil power when called upon; bars judicial review of validity of directions issued under this Article during operation.",
+      "ur": "مسلح افواج بیرونی جارحیت سے دفاع کرتی ہیں اور طلب کیے جانے پر سول انتظامیہ کی مدد کرتی ہیں۔"
+    },
+    {
+      "number": "Article 247 (Historical/Amended Context)",
+      "title": "Tribal areas & merger context",
+      "en": "Historically governed FATA/PATA special regimes prior to constitutional merger amendments integrating former FATA into Khyber Pakhtunkhwa.",
+      "ur": "تاریخی طور پر سابقہ قبائلی علاقوں کے خصوصی انتظام سے متعلق آرٹیکل، جو آئینی انضمام کے بعد تبدیل ہوا۔"
+    },
+    {
+      "number": "Article 251",
+      "title": "National language",
+      "en": "(1) The National language of Pakistan is Urdu, and arrangements shall be made for its being used for official and other purposes within fifteen years. (2) English may be used for official purposes until arrangements are made for its replacement by Urdu. (3) Provincial Assemblies may prescribe measures for teaching, promotion, and use of provincial languages.",
+      "ur": "(1) اردو پاکستان کی قومی زبان ہے۔ (2) متبادل انتظام تک انگریزی سرکاری استعمال میں رہ سکتی ہے۔ (3) صوبائی اسمبلیاں صوبائی زبانوں کے فروغ کے لیے اقدامات کر سکتی ہیں۔"
+    },
+    {
+      "number": "Article 252–259",
+      "title": "Special provisions, oaths, indemnity & taxes on certain salaries",
+      "en": "Covers property/rights of rulers, oaths in the Third Schedule, protection of existing laws, and constitutional rules on taxes and immunities.",
+      "ur": "تیسرے شیڈول کے حلف، موجودہ قوانین کے تحفظ اور دیگر متفرق آئینی دفعات۔"
+    },
+    {
+      "number": "Article 260",
+      "title": "Definitions",
+      "en": "Defines key constitutional terms used throughout the Constitution, including 'citizen', 'consultation', 'existing law', 'Federal Court', 'Judge', 'Muslim', 'Province', 'service of Pakistan', and 'High Court'.",
+      "ur": "آئین میں استعمال ہونے والی اہم اصطلاحات جیسے شہری، صوبہ، جج، مسلمان اور موجودہ قانون کی تعریفات۔"
+    },
+    {
+      "number": "Article 264–279",
+      "title": "Repeal, existing laws, transitional provisions & continuity",
+      "en": "Preserves continuity of laws, pending proceedings, appointments, and taxes in force at commencing day unless altered or repealed under the Constitution.",
+      "ur": "آئین کے نفاذ کے وقت موجود قوانین، مقدمات، تقرریوں اور ٹیکسوں کے تسلسل کے احکامات۔"
+    },
+    {
+      "number": "Article 280",
+      "title": "Continuance in force of Proclamation of Emergency",
+      "en": "Transitional provision addressing continuation and status of proclamations in force immediately before commencing day.",
+      "ur": "آئین کے نفاذ سے قبل نافذ ہنگامی اعلانات کے تسلسل سے متعلق عبوری شق۔"
+    },
+    {
+      "number": "Schedules (First–Seventh)",
+      "title": "Constitutional Schedules Overview",
+      "en": "First Schedule: Laws exempted from Article 8(1)/(2). Second Schedule: Election of President. Third Schedule: Oaths of office. Fourth Schedule: Federal Legislative Lists (Part I & Part II). Fifth Schedule: Remuneration/terms of Judges. Sixth Schedule: Laws not altered without President's sanction. Seventh Schedule: Amendments.",
+      "ur": "پہلا شیڈول (مستثنیٰ قوانین)، دوسرا (صدارتی انتخاب)، تیسرا (حلف)، چوتھا (وفاقی قانون ساز فہرستیں)، پانچواں (ججوں کی تنخواہ/شرائط)، چھٹا اور ساتواں شیڈول۔"
+    }
+  ]
+}
