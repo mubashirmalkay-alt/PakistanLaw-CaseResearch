@@ -1,0 +1,67 @@
+{
+  "id": "constitution_part01",
+  "group": "constitution",
+  "partNumber": 1,
+  "title": "3. Constitution of Pakistan — Part I: Introductory (Art. 1–6)",
+  "shortTopics": [
+    {
+      "name": "Republic & Territory",
+      "en": "Establishes the Islamic Republic of Pakistan as a Federal Republic and defines its provinces, capital territory, and future territories.",
+      "ur": "پاکستان کو وفاقی جمہوریہ قرار دیتا ہے اور صوبوں، وفاقی دارالحکومت اور دیگر علاقوں کا تعین کرتا ہے۔"
+    },
+    {
+      "name": "State Religion & Objectives Resolution",
+      "en": "Declares Islam as the State religion and makes the Objectives Resolution a substantive part of the Constitution.",
+      "ur": "اسلام کو ریاستی مذہب قرار دیتا ہے اور قراردادِ مقاصد کو آئین کا مؤثر حصہ بناتا ہے۔"
+    },
+    {
+      "name": "Rule of Law, Loyalty & High Treason",
+      "en": "Protects individuals under due process of law, affirms loyalty/obedience obligations, and defines high treason.",
+      "ur": "قانون کے مطابق تحفظ، ریاست سے وفاداری و اطاعت، اور سنگین غداری کی وضاحت کرتا ہے۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 1",
+      "title": "The Republic and its territories",
+      "en": "(1) Pakistan shall be a Federal Republic known as the Islamic Republic of Pakistan. (2) Territories include Balochistan, Khyber Pakhtunkhwa, Punjab, Sindh, Islamabad Capital Territory, and any areas admitted by law.",
+      "ur": "(1) پاکستان ایک وفاقی جمہوریہ ہو گا جس کا نام اسلامی جمہوریہ پاکستان ہو گا۔ (2) اس میں بلوچستان، خیبر پختونخوا، پنجاب، سندھ، اسلام آباد اور شامل ہونے والے علاقے شامل ہیں۔"
+    },
+    {
+      "number": "Article 2",
+      "title": "Islam to be State religion",
+      "en": "Islam shall be the State religion of Pakistan.",
+      "ur": "اسلام پاکستان کا ریاستی مذہب ہو گا۔"
+    },
+    {
+      "number": "Article 2A",
+      "title": "The Objectives Resolution to form part of substantive provisions",
+      "en": "The principles and provisions set out in the Objectives Resolution in the Annex form a substantive part of the Constitution.",
+      "ur": "ضمیمے میں درج قراردادِ مقاصد کے اصول اور دفعات آئین کا باقاعدہ اور مؤثر حصہ ہوں گی۔"
+    },
+    {
+      "number": "Article 3",
+      "title": "Elimination of exploitation",
+      "en": "The State shall ensure elimination of all forms of exploitation and gradual fulfilment of: from each according to his ability, to each according to his work.",
+      "ur": "ریاست ہر قسم کے استحصال کے خاتمے اور صلاحیت کے مطابق کام و معاوضے کے اصول پر عملدرآمد یقینی بنائے گی۔"
+    },
+    {
+      "number": "Article 4",
+      "title": "Right of individuals to be dealt with in accordance with law, etc.",
+      "en": "Enjoying protection of law and being treated in accordance with law is an inalienable right; no adverse action against life, liberty, body, reputation, or property without legal authority.",
+      "ur": "قانون کے تحفظ اور قانون کے مطابق برتاؤ کا حق؛ جان، آزادی، جسم، عزت یا جائیداد کے خلاف کارروائی قانون کے بغیر نہیں ہو سکتی۔"
+    },
+    {
+      "number": "Article 5",
+      "title": "Loyalty to State and obedience to Constitution and law",
+      "en": "Loyalty to the State is the basic duty of every citizen; obedience to the Constitution and law is an inviolable obligation.",
+      "ur": "ریاست سے وفاداری ہر شہری کا بنیادی فرض اور آئین و قانون کی اطاعت اٹل فریضہ ہے۔"
+    },
+    {
+      "number": "Article 6",
+      "title": "High treason",
+      "en": "Abrogating, subverting, suspending, or holding the Constitution in abeyance by force or unconstitutional means (and aiding/abetting it) is high treason; courts cannot validate it.",
+      "ur": "طاقت یا غیر آئینی طریقے سے آئین کو منسوخ یا معطل کرنا (یا مدد دینا) سنگین غداری ہے؛ عدالتیں اسے جائز قرار نہیں دے سکتیں۔"
+    }
+  ]
+}
