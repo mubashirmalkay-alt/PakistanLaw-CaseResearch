@@ -1,0 +1,10 @@
+{
+  "name": "PakistanLaw & Case Research",
+  "short_name": "PakLaw",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f5132",
+  "description": "Bilingual Legal Reference App (English & Urdu)"
+}
