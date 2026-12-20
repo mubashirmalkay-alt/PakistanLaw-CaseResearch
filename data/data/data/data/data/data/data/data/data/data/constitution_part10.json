@@ -1,0 +1,61 @@
+{
+  "id": "constitution_part10",
+  "group": "constitution",
+  "partNumber": 10,
+  "title": "3. Constitution of Pakistan — Part X: Emergency Provisions (Art. 232–237)",
+  "shortTopics": [
+    {
+      "name": "Proclamation of Emergency (Articles 232–233)",
+      "en": "Authorizes Proclamation of Emergency due to war, external aggression, or internal disturbance beyond Provincial control; requires joint sitting/Parliamentary approval and allows suspension of specified Fundamental Rights.",
+      "ur": "جنگ، بیرونی جارحیت یا صوبے کے قابو سے باہر اندرونی بدامنی کی صورت میں ہنگامی حالت کا نفاذ؛ پارلیمنٹ کی منظوری ضروری ہے اور بعض بنیادی حقوق معطل ہو سکتے ہیں۔"
+    },
+    {
+      "name": "Federal Assumption of Provincial Functions (Articles 234–235)",
+      "en": "Allows the President to assume or direct Provincial functions if a government cannot be carried on in accordance with the Constitution, or during financial emergency.",
+      "ur": "اگر صوبائی حکومت آئین کے مطابق نہ چل سکے یا مالی ایمرجنسی ہو تو صدر صوبائی اختیارات وفاق کے تحت لے سکتے ہیں یا ہدایات جاری کر سکتے ہیں۔"
+    },
+    {
+      "name": "Legislative & Judicial Safeguards (Articles 236–237)",
+      "en": "Revocation of proclamations and Parliament's authority to enact indemnifying or validating laws during emergency, subject to constitutional text.",
+      "ur": "ہنگامی حالت کے خاتمے کے احکامات اور ایمرجنسی کے دوران پارلیمنٹ کے قانون سازی کے اختیارات۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 232",
+      "title": "Proclamation of Emergency on account of war, internal disturbance, etc.",
+      "en": "(1) If the President is satisfied that a grave emergency exists threatening the security of Pakistan or any part thereof by war, external aggression, or internal disturbance beyond the power of a Provincial Government to control, he may issue a Proclamation of Emergency. (2–8) Governs Parliament's legislative competence, prior resolution of a Provincial Assembly if invoked for internal disturbance, Parliamentary approval timelines, and duration.",
+      "ur": "جنگ، بیرونی جارحیت یا اندرونی بدامنی سے ملکی سلامتی کو شدید خطرہ ہو تو صدر ہنگامی حالت کا اعلان کر سکتے ہیں؛ اس کے لیے پارلیمنٹ کی منظوری اور آئینی شرائط لاگو ہوتی ہیں۔"
+    },
+    {
+      "number": "Article 233",
+      "title": "Power to suspend Fundamental Rights, etc., during emergency period",
+      "en": "(1) Nothing in Articles 15, 16, 17, 18, 19, and 24 restricts the State from making laws or taking executive action during a Proclamation of Emergency, subject to constitutional limits. (2) President may by order suspend enforcement of specified Fundamental Rights while the Proclamation is in force.",
+      "ur": "ہنگامی حالت کے دوران آرٹیکلز 15، 16، 17، 18، 19 اور 24 کی پابندیاں عارضی طور پر لاگو نہیں رہتیں، اور صدر مخصوص بنیادی حقوق کا نفاذ معطل کر سکتے ہیں۔"
+    },
+    {
+      "number": "Article 234",
+      "title": "Power to issue Proclamation in case of failure of constitutional machinery in a Province",
+      "en": "If the President, on receipt of a report from the Governor or otherwise, is satisfied that a situation has arisen in which the Government of a Province cannot be carried on in accordance with the Constitution, he may direct the Governor to assume functions on behalf of the Federation, subject to Parliamentary approval and time limits.",
+      "ur": "اگر کسی صوبے میں آئینی نظام کے مطابق حکومت چلانا ممکن نہ رہے تو صدر گورنر کو وفاق کی جانب سے اختیارات سنبھالنے کی ہدایت کر سکتے ہیں، بشرطیکہ پارلیمنٹ منظوری دے۔"
+    },
+    {
+      "number": "Article 235",
+      "title": "Proclamation in case of financial emergency",
+      "en": "If the President is satisfied that a situation has arisen whereby the economic life, financial stability, or credit of Pakistan or any part thereof is threatened, he may declare financial emergency and issue directions to reduce salaries/allowances or regulate financial matters.",
+      "ur": "معاشی یا مالی استحکام کو شدید خطرہ ہو تو صدر مالی ایمرجنسی نافذ کر کے مالی معاملات اور اخراجات کے حوالے سے ہدایات جاری کر سکتے ہیں۔"
+    },
+    {
+      "number": "Article 236",
+      "title": "Revocation of Proclamation, etc.",
+      "en": "A Proclamation issued under this Part may be varied or revoked by a subsequent Proclamation; Parliament may also pass a resolution disapproving continuance of a Proclamation.",
+      "ur": "اس حصے کے تحت جاری ہونے والا ہنگامی اعلان بعد کے اعلان سے منسوخ یا تبدیل کیا جا سکتا ہے، اور پارلیمنٹ بھی اسے ختم کرنے کی قرارداد منظور کر سکتی ہے۔"
+    },
+    {
+      "number": "Article 237",
+      "title": "Parliament may make laws of indemnity, etc.",
+      "en": "Nothing in the Constitution shall prevent Parliament from making any law indemnifying any person in the service of the Federal or a Provincial Government or any other person in respect of any act done in connection with the maintenance or restoration of order during emergency or martial law.",
+      "ur": "آئین کی کوئی بات پارلیمنٹ کو ہنگامی حالت یا بدامنی کے خاتمے کے دوران کیے گئے اقدامات کے حوالے سے تحفظ (انڈیمنٹی) کا قانون بنانے سے نہیں روکتی۔"
+    }
+  ]
+}
