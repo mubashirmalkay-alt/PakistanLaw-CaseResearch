@@ -1,0 +1,37 @@
+{
+  "id": "constitution_part11",
+  "group": "constitution",
+  "partNumber": 11,
+  "title": "3. Constitution of Pakistan — Part XI: Amendment of Constitution (Art. 238–239)",
+  "shortTopics": [
+    {
+      "name": "Right to Amend (Article 238)",
+      "en": "Subject to this Part, the Constitution may be amended by an Act of Majlis-e-Shoora (Parliament).",
+      "ur": "اس حصے کے تابع پارلیمنٹ (مجلسِ شوریٰ) کے ایکٹ کے ذریعے آئین میں ترمیم کی جا سکتی ہے۔"
+    },
+    {
+      "name": "Two-Thirds & Senate Approval (Article 239)",
+      "en": "Requires a Bill passed by at least two-thirds of the total membership of the National Assembly and a majority of the total membership of the Senate (with amendments affecting provincial boundaries/powers also needing Provincial Assembly ratification).",
+      "ur": "آئینی ترمیمی بل کے لیے قومی اسمبلی کے کل ارکان کی دو تہائی اکثریت اور سینیٹ کی اکثریت درکار ہے؛ صوبائی حدود یا اختیارات بدلنے والی ترامیم کے لیے صوبائی اسمبلیوں کی توثیق بھی ضروری ہے۔"
+    },
+    {
+      "name": "No Bar on Judicial Review Mentioned in Text",
+      "en": "Article 239(5)–(6) states that no amendment shall be called in question in any court on any ground whatsoever and places no limitation on Parliament's amending power, though constitutional jurisprudence continues to debate basic-structure limits.",
+      "ur": "آرٹیکل 239 کے متن کے مطابق کوئی آئینی ترمیم کسی عدالت میں چیلنج نہیں کی جا سکتی، تاہم آئینی فقہ میں بنیادی ڈھانچے کے اصول پر بحث برقرار رہتی ہے۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 238",
+      "title": "Amendment of Constitution",
+      "en": "Subject to this Part, the Constitution may be amended by an Act of Majlis-e-Shoora (Parliament).",
+      "ur": "اس حصے کی شرائط کے مطابق پارلیمنٹ کے ایکٹ کے ذریعے آئین میں ترمیم کی جا سکتی ہے۔"
+    },
+    {
+      "number": "Article 239",
+      "title": "Constitution amendment Bill",
+      "en": "(1) A Bill to amend the Constitution may originate in either House; when passed by at least two-thirds of the total membership of the originating House, it is transmitted to the other House. (2–3) Must be passed by the other House without amendment (or with agreed amendments); if it alters provincial limits or Federal/Provincial powers, it also requires ratification by at least three-fourths of the Provincial Assemblies. (4) Presented to the President for assent, deemed assented if not acted upon within ten days. (5–6) Text states no amendment shall be called in question in any court and no limitation on Parliament's power to amend.",
+      "ur": "آئینی ترمیمی بل کسی بھی ایوان میں پیش ہو سکتا ہے؛ متعلقہ ایوان کی دو تہائی اکثریت اور دوسرے ایوان کی منظوری درکار ہے۔ صوبائی حدود یا اختیارات بدلنے کی صورت میں صوبائی اسمبلیوں کی توثیق بھی ضروری ہے، اور صدر 10 دن میں منظوری دیتے ہیں۔"
+    }
+  ]
+}
