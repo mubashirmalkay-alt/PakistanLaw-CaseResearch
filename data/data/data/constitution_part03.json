@@ -1,0 +1,145 @@
+{
+  "id": "constitution_part03",
+  "group": "constitution",
+  "partNumber": 3,
+  "title": "3. Constitution of Pakistan — Part III: The Federation (Art. 41–100)",
+  "shortTopics": [
+    {
+      "name": "The President (Articles 41–49)",
+      "en": "Head of State elected by the Electoral College (Senate, National Assembly, and Provincial Assemblies). Exercises constitutional powers largely on advice of the Prime Minister/Cabinet.",
+      "ur": "صدرِ مملکت سربراہِ ریاست ہیں جن کا انتخاب سینیٹ، قومی اسمبلی اور صوبائی اسمبلیوں کے ارکان کرتے ہیں؛ اختیارات عموماً وزیراعظم یا کابینہ کے مشورے پر استعمال ہوتے ہیں۔"
+    },
+    {
+      "name": "Majlis-e-Shoora / Parliament (Articles 50–89)",
+      "en": "Bicameral legislature consisting of the President, National Assembly (directly elected), and Senate (federating units). Handles legislation, money bills, and federal budgeting.",
+      "ur": "پارلیمنٹ دو ایوانی مقننہ ہے (صدر، قومی اسمبلی اور سینیٹ) جو قانون سازی، مالیاتی بلز اور وفاقی بجٹ کی منظوری دیتی ہے۔"
+    },
+    {
+      "name": "Federal Government & Ordinances (Articles 90–100)",
+      "en": "Executive authority exercised by the Federal Government headed by the Prime Minister. Includes President's ordinance power when assemblies are not in session and the Attorney-General's office.",
+      "ur": "وفاقی حکومت کے انتظامی اختیارات وزیراعظم کی سربراہی میں استعمال ہوتے ہیں، نیز اجلاس نہ ہونے کی صورت میں آرڈیننس اور اٹارنی جنرل کا نظام شامل ہے۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 41",
+      "title": "The President",
+      "en": "There shall be a President of Pakistan who shall be the Head of State and represent the unity of the Republic; must be a Muslim qualified for election to the National Assembly and at least 45 years old.",
+      "ur": "صدرِ مملکت سربراہِ ریاست اور وفاق کی علامت ہوں گے؛ مسلمان ہونا، قومی اسمبلی کی اہلیت اور کم از کم 45 سال عمر ضروری ہے۔"
+    },
+    {
+      "number": "Article 45",
+      "title": "President's power to grant pardon, etc.",
+      "en": "The President has power to grant pardons, reprieves, and respites, and to remit, suspend, or commute any sentence passed by any court, tribunal, or authority.",
+      "ur": "صدر کو کسی عدالت یا ٹربیونل کی سزا معاف کرنے، مؤخر کرنے یا تبدیل کرنے کا اختیار حاصل ہے۔"
+    },
+    {
+      "number": "Article 46",
+      "title": "Duties of Prime Minister in relation to President",
+      "en": "Keep the President informed on matters of internal and foreign policy and legislative proposals, and furnish requested information.",
+      "ur": "وزیراعظم کا فرض ہے کہ وہ صدر کو اندرونی و بیرونی پالیسی اور قانون سازی کے معاملات سے باخبر رکھیں۔"
+    },
+    {
+      "number": "Article 47",
+      "title": "Removal or impeachment of President",
+      "en": "President may be removed on grounds of physical/mental incapacity or impeached for violating the Constitution or gross misconduct by prescribed parliamentary procedure.",
+      "ur": "جسمانی یا ذہنی نااہلی، آئین کی خلاف ورزی یا سنگین بدعنوانی پر مقررہ پارلیمانی طریقے سے صدر کا مواخذہ ہو سکتا ہے۔"
+    },
+    {
+      "number": "Article 48",
+      "title": "President to act on advice, etc.",
+      "en": "In the performance of his functions, the President acts on and in accordance with the advice of the Cabinet or Prime Minister, subject to constitutional provisos.",
+      "ur": "صدر اپنے فرائض کابینہ یا وزیراعظم کے مشورے کے مطابق انجام دیتے ہیں، سوائے آئینی استثناء کے۔"
+    },
+    {
+      "number": "Article 50",
+      "title": "Majlis-e-Shoora (Parliament)",
+      "en": "Consists of the President and two Houses to be known respectively as the National Assembly and the Senate.",
+      "ur": "پارلیمنٹ صدر اور دو ایوانوں — قومی اسمبلی اور سینیٹ — پر مشتمل ہو گی۔"
+    },
+    {
+      "number": "Article 51",
+      "title": "National Assembly",
+      "en": "Seats allocated to Provinces and Islamabad Capital Territory, including general seats, seats reserved for women, and non-Muslim seats, elected by direct/proportional rules.",
+      "ur": "قومی اسمبلی میں صوبوں اور اسلام آباد کی نشستیں، خواتین کی مخصوص نشستیں اور غیر مسلم نشستیں مقرر ہیں۔"
+    },
+    {
+      "number": "Article 52",
+      "title": "Duration of National Assembly",
+      "en": "Five years from the day of its first meeting, unless sooner dissolved in accordance with the Constitution.",
+      "ur": "قومی اسمبلی کی مدت پہلے اجلاس سے پانچ سال ہو گی، جب تک آئین کے مطابق پہلے تحلیل نہ کر دی جائے۔"
+    },
+    {
+      "number": "Article 53",
+      "title": "Speaker and Deputy Speaker of National Assembly",
+      "en": "Elected by the Assembly from among its members after a general election to preside over proceedings and perform constitutional duties.",
+      "ur": "عام انتخابات کے بعد ایوان اپنے ارکان میں سے اسپیکر اور ڈپٹی اسپیکر منتخب کرتا ہے۔"
+    },
+    {
+      "number": "Article 54",
+      "title": "Summoning and prorogation of Majlis-e-Shoora",
+      "en": "President may summon either or both Houses to meet and prorogue sessions; annual session requirements apply.",
+      "ur": "صدر پارلیمنٹ کے ایوانوں کے اجلاس طلب اور ملتوی کر سکتے ہیں؛ سالانہ اجلاس کی آئینی شرائط لاگو ہوتی ہیں۔"
+    },
+    {
+      "number": "Article 58",
+      "title": "Dissolution of National Assembly",
+      "en": "President dissolves the National Assembly if so advised by the Prime Minister (automatic dissolution after 48 hours if not dissolved), or in specified constitutional situations.",
+      "ur": "وزیراعظم کے مشورے پر صدر قومی اسمبلی تحلیل کرتے ہیں (48 گھنٹے میں نہ کرنے پر خود بخود تحلیل تصور ہو گی)۔"
+    },
+    {
+      "number": "Article 59",
+      "title": "The Senate",
+      "en": "Permanent upper House providing equal provincial representation, technocrats/ulema, women, and minorities, with staggered terms.",
+      "ur": "سینیٹ مستقل ایوانِ بالا ہے جس میں صوبوں کی مساوی نمائندگی اور مخصوص نشستیں ہوتی ہیں۔"
+    },
+    {
+      "number": "Article 62 & 63",
+      "title": "Qualifications and disqualifications for membership of Parliament",
+      "en": "Article 62 sets positive qualifications (citizenship, age, good character, etc.); Article 63 enumerates grounds for disqualification (unsound mind, undischarged insolvent, defection/floor-crossing rules, conviction, etc.).",
+      "ur": "آرٹیکل 62 ارکانِ پارلیمنٹ کی اہلیت اور آرٹیکل 63 نااہلی کی وجوہات (مثلاً دیوالیہ پن، سزا، منحرف ہونا) بیان کرتا ہے۔"
+    },
+    {
+      "number": "Article 66",
+      "title": "Privileges of members, etc.",
+      "en": "Freedom of speech in Parliament and immunity from court proceedings for anything said or any vote given in either House.",
+      "ur": "پارلیمنٹ میں اظہارِ رائے کی آزادی اور ایوان میں کہی گئی بات یا ووٹ پر عدالتی کارروائی سے استثناء۔"
+    },
+    {
+      "number": "Article 70–75",
+      "title": "Legislative procedure & Money Bills",
+      "en": "Federal legislative lists govern bill introduction; Money Bills (Article 73) originate in the National Assembly; President's assent or return procedure governs enactment.",
+      "ur": "قانون سازی کا طریقہ کار، مالیاتی بلز (آرٹیکل 73) کا قومی اسمبلی میں پیش ہونا، اور صدارتی منظوری کے مراحل۔"
+    },
+    {
+      "number": "Article 89",
+      "title": "Power of President to promulgate Ordinances",
+      "en": "When neither House is in session and circumstances require immediate action, President may promulgate Ordinances having the force of an Act of Parliament, subject to constitutional limits and duration.",
+      "ur": "جب دونوں ایوان اجلاس میں نہ ہوں اور فوری اقدام ضروری ہو تو صدر آئینی حدود میں آرڈیننس جاری کر سکتے ہیں۔"
+    },
+    {
+      "number": "Article 90–92",
+      "title": "Federal Government & Cabinet",
+      "en": "Executive authority exercised by the Federal Government consisting of the Prime Minister and Federal Ministers, collectively responsible to the National Assembly.",
+      "ur": "وفاقی حکومت وزیراعظم اور وفاقی وزراء پر مشتمل ہوتی ہے اور قومی اسمبلی کو اجتماعی طور پر جوابدہ ہے۔"
+    },
+    {
+      "number": "Article 91",
+      "title": "The Prime Minister",
+      "en": "National Assembly elects a member as Prime Minister by majority vote; appoints Federal Ministers and Ministers of State on PM's advice.",
+      "ur": "قومی اسمبلی اکثریتی ووٹ سے وزیراعظم منتخب کرتی ہے؛ کابینہ وزیراعظم کے مشورے پر بنتی ہے۔"
+    },
+    {
+      "number": "Article 95",
+      "title": "Vote of no-confidence against Prime Minister",
+      "en": "Resolution for a vote of no-confidence moved by at least 20% of total National Assembly membership; passed by majority of total membership.",
+      "ur": "وزیراعظم کے خلاف عدم اعتماد کی قرارداد کل ارکان کی کم از کم 20 فیصد حمایت سے آتی ہے اور اکثریت سے منظور ہوتی ہے۔"
+    },
+    {
+      "number": "Article 100",
+      "title": "Attorney-General for Pakistan",
+      "en": "Appointed by the President (qualified to be a Judge of the Supreme Court); advises the Federal Government on legal matters and performs legal duties.",
+      "ur": "صدر اٹارنی جنرل مقرر کرتے ہیں (جو سپریم کورٹ کا جج بننے کا اہل ہو)؛ حکومت کو قانونی مشورہ دیتے ہیں۔"
+    }
+  ]
+}
