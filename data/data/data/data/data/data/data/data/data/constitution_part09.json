@@ -1,0 +1,55 @@
+{
+  "id": "constitution_part09",
+  "group": "constitution",
+  "partNumber": 9,
+  "title": "3. Constitution of Pakistan — Part IX: Islamic Provisions (Art. 227–231)",
+  "shortTopics": [
+    {
+      "name": "Conformity with Injunctions of Islam (Article 227)",
+      "en": "All existing laws must be brought into conformity with the Injunctions of Islam as laid down in the Quran and Sunnah, and no law repugnant to them shall be enacted, without affecting personal laws of non-Muslims.",
+      "ur": "تمام موجودہ قوانین کو قرآن و سنت کے مطابق ڈھالا جائے گا اور ان کے منافی قانون نہیں بنے گا؛ غیر مسلموں کے ذاتی قوانین متاثر نہیں ہوں گے۔"
+    },
+    {
+      "name": "Council of Islamic Ideology (Articles 228–230)",
+      "en": "Advisory constitutional body composed of 8 to 20 members appointed by the President (including women and scholars of law/fiqh) to recommend Islamic legislation and examine proposed laws.",
+      "ur": "اسلامی نظریاتی کونسل ایک مشاورتی آئینی ادارہ ہے جس میں 8 سے 20 ارکان (بشمول خواتین اور قانون و فقہ کے ماہرین) ہوتے ہیں اور جو اسلامی قانون سازی کی سفارش کرتی ہے۔"
+    },
+    {
+      "name": "Reports & Legislative Follow-Up (Articles 230–231)",
+      "en": "Parliament and Provincial Assemblies consider CII reports within prescribed timelines, and rules regulate how Islamic references are processed.",
+      "ur": "پارلیمنٹ اور صوبائی اسمبلیاں مقررہ مدت میں کونسل کی رپورٹس پر غور کرتی ہیں اور ضوابط کے تحت قانون سازی کا عمل آگے بڑھتا ہے۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 227",
+      "title": "Provisions relating to the Holy Quran and Sunnah",
+      "en": "(1) All existing laws shall be brought in conformity with the Injunctions of Islam as laid down in the Holy Quran and Sunnah, and no law shall be enacted which is repugnant to such Injunctions. (2) Effect is given to this clause in the manner provided in this Part. (3) Nothing in this Part shall affect the personal laws of non-Muslim citizens or their status as citizens.",
+      "ur": "(1) تمام موجودہ قوانین کو قرآن و سنت کے مطابق بنایا جائے گا اور ان کے منافی کوئی قانون نہیں بنے گا۔ (3) اس حصے کی کسی بات سے غیر مسلم شہریوں کے ذاتی قوانین یا شہریت متاثر نہیں ہو گی۔"
+    },
+    {
+      "number": "Article 228",
+      "title": "Composition, etc., of Islamic Council",
+      "en": "There shall be constituted within ninety days a Council of Islamic Ideology consisting of not less than eight and not more than twenty members appointed by the President from persons having knowledge of Islamic jurisprudence/principles and economic, legal, political, or administrative problems; at least one member shall be a woman, and a Chairman is appointed.",
+      "ur": "اسلامی نظریاتی کونسل کم از کم 8 اور زیادہ سے زیادہ 20 ارکان پر مشتمل ہو گی (بشمول کم از کم ایک خاتون رکن)، جن کا تقرر صدر کریں گے۔"
+    },
+    {
+      "number": "Article 229",
+      "title": "Reference by Majlis-e-Shoora, etc., to Islamic Council",
+      "en": "The President or the Governor of a Province, or one-fourth of the total membership of a House or Provincial Assembly, may refer to the Islamic Council for advice any question whether a proposed law is or is not repugnant to the Injunctions of Islam.",
+      "ur": "صدر، گورنر، یا کسی ایوان/اسمبلی کے کم از کم ایک چوتھائی ارکان یہ مشورہ طلب کر سکتے ہیں کہ آیا مجوزہ قانون احکامِ اسلام کے منافی ہے یا نہیں۔"
+    },
+    {
+      "number": "Article 230",
+      "title": "Functions of the Islamic Council",
+      "en": "(1) Makes recommendations to Parliament and Provincial Assemblies on enabling Muslims to order their lives according to Islam, advises on referred questions, recommends codifying Islamic injunctions, and compiles guidance in suitable form. (2–4) Final and interim reports are laid before Parliament and Provincial Assemblies and considered within six months.",
+      "ur": "کونسل اسلامی طرزِ زندگی کے لیے سفارشات دیتی ہے، حوالہ شدہ قوانین پر رائے دیتی ہے، اور عبوری و حتمی رپورٹس پارلیمنٹ و اسمبلیوں میں پیش کی جاتی ہیں۔"
+    },
+    {
+      "number": "Article 231",
+      "title": "Rules of procedure",
+      "en": "The proceedings of the Islamic Council are regulated by rules of procedure to be made by the Council with the approval of the President.",
+      "ur": "اسلامی نظریاتی کونسل کی کارروائی کے قواعد صدر کی منظوری سے خود کونسل طے کرتی ہے۔"
+    }
+  ]
+}
