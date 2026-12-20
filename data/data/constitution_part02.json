@@ -1,0 +1,247 @@
+{
+  "id": "constitution_part02",
+  "group": "constitution",
+  "partNumber": 2,
+  "title": "3. Constitution of Pakistan — Part II: Fundamental Rights & Principles of Policy (Art. 7–40)",
+  "shortTopics": [
+    {
+      "name": "Chapter 1: Fundamental Rights (Articles 7–28)",
+      "en": "Defines 'the State' (Art. 7), voids inconsistent laws (Art. 8), and guarantees life, liberty, fair trial, speech, assembly, association, property, equality, education, and religious freedom.",
+      "ur": "باب اول (آرٹیکل 7 تا 28): ریاست کی تعریف اور بنیادی حقوق کے منافی قوانین کا کالعدم ہونا؛ زندگی، آزادی، منصفانہ ٹرائل، اظہارِ رائے، جائیداد، برابری، تعلیم اور مذہبی آزادی کا تحفظ۔"
+    },
+    {
+      "name": "Chapter 2: Principles of Policy (Articles 29–40)",
+      "en": "Guides State organs on Islamic way of life, local government, protection of family/minorities, social justice, eradication of usury/exploitation, and international peace.",
+      "ur": "باب دوم (آرٹیکل 29 تا 40): اسلامی طرزِ زندگی، مقامی حکومتوں، خاندان و اقلیتوں کے تحفظ، سماجی انصاف، سود و استحصال کے خاتمے اور بین الاقوامی امن کے رہنما اصول۔"
+    },
+    {
+      "name": "Judicial Enforcement Note",
+      "en": "Fundamental Rights are directly enforceable through constitutional remedies (such as Article 199), while Principles of Policy depend on available resources and legislative implementation.",
+      "ur": "بنیادی حقوق عدالتی چارہ جوئی کے قابل ہیں، جبکہ اصولِ پالیسی وسائل اور قانون سازی کے مطابق بتدریج نافذ کیے جاتے ہیں۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 7",
+      "title": "Definition of the State",
+      "en": "Means the Federal Government, Parliament, a Provincial Government, a Provincial Assembly, and local or other authorities empowered by law to impose any tax or cess.",
+      "ur": "اس سے مراد وفاقی حکومت، پارلیمنٹ، صوبائی حکومت، صوبائی اسمبلی اور وہ مقامی یا دیگر ادارے ہیں جو ٹیکس یا محصول لگانے کا اختیار رکھتے ہیں۔"
+    },
+    {
+      "number": "Article 8",
+      "title": "Laws inconsistent with or in derogation of Fundamental Rights to be void",
+      "en": "Any law, custom, or usage having force of law inconsistent with Fundamental Rights is void to the extent of inconsistency; State cannot make laws taking away or abridging them (subject to specified exceptions).",
+      "ur": "بنیادی حقوق کے منافی کوئی بھی قانون، رسم یا رواج اس حد تک کالعدم ہے؛ ریاست ایسا قانون نہیں بنا سکتی جو ان حقوق کو سلب کرے یا محدود کرے۔"
+    },
+    {
+      "number": "Article 9",
+      "title": "Security of person",
+      "en": "No person shall be deprived of life or liberty save in accordance with law.",
+      "ur": "کسی شخص کو قانون کے مطابق ہونے کے سوا زندگی یا آزادی سے محروم نہیں کیا جا سکتا۔"
+    },
+    {
+      "number": "Article 10",
+      "title": "Safeguards as to arrest and detention",
+      "en": "Requires informing grounds of arrest, right to counsel of choice, production before a magistrate within 24 hours, and Review Board safeguards for preventive detention.",
+      "ur": "گرفتاری کی وجوہات بتانا، پسند کا وکیل، 24 گھنٹے میں مجسٹریٹ کے سامنے پیشی، اور نظربندی کے لیے ریویو بورڈ کے تحفظات۔"
+    },
+    {
+      "number": "Article 10A",
+      "title": "Right to fair trial",
+      "en": "Entitles every person to a fair trial and due process in determining civil rights and obligations or criminal charges.",
+      "ur": "دیوانی حقوق و فرائض کے تعین یا فوجداری الزام کے فیصلے میں منصفانہ ٹرائل اور قانونی تقاضوں کا حق۔"
+    },
+    {
+      "number": "Article 11",
+      "title": "Slavery, forced labour, etc., prohibited",
+      "en": "Forbids slavery, forced labour, human trafficking, and employment of children below 14 years in factories, mines, or hazardous work.",
+      "ur": "غلامی، جبری مشقت، انسانی سمگلنگ اور 14 سال سے کم عمر بچوں کی خطرناک مشقت ممنوع ہے۔"
+    },
+    {
+      "number": "Article 12",
+      "title": "Protection against retrospective punishment",
+      "en": "Prohibits laws punishing acts not punishable when committed or imposing a heavier/different penalty than applicable then.",
+      "ur": "ایسے فعل کی سزا ممنوع ہے جو اس وقت جرم نہ تھا، اور اس وقت کی مقررہ سزا سے زیادہ سزا نہیں دی جا سکتی۔"
+    },
+    {
+      "number": "Article 13",
+      "title": "Protection against double punishment and self-incrimination",
+      "en": "No double prosecution or punishment for the same offence, and no accused can be compelled to testify against themselves.",
+      "ur": "ایک ہی جرم میں دوبارہ مقدمہ یا سزا نہیں، اور ملزم کو اپنے خلاف گواہی دینے پر مجبور نہیں کیا جا سکتا۔"
+    },
+    {
+      "number": "Article 14",
+      "title": "Inviolability of dignity of man, etc.",
+      "en": "Dignity of man and, subject to law, privacy of home are inviolable; torture to extract evidence is prohibited.",
+      "ur": "انسان کا وقار اور قانون کے تحت گھر کی پرائیویسی ناقابلِ پامال ہے؛ ثبوت کے لیے تشدد ممنوع ہے۔"
+    },
+    {
+      "number": "Article 15",
+      "title": "Freedom of movement, etc.",
+      "en": "Right to enter, move freely across, and reside in any part of Pakistan, subject to reasonable restrictions in public interest.",
+      "ur": "عوامی مفاد کی معقول پابندیوں کے تحت پورے پاکستان میں نقل و حرکت اور رہائش کا حق۔"
+    },
+    {
+      "number": "Article 16",
+      "title": "Freedom of assembly",
+      "en": "Right to assemble peacefully and without arms, subject to reasonable restrictions for public order.",
+      "ur": "امنِ عامہ کی معقول پابندیوں کے تحت پرامن اور غیر مسلح اجتماع کا حق۔"
+    },
+    {
+      "number": "Article 17",
+      "title": "Freedom of association",
+      "en": "Right to form associations, unions, and political parties, subject to reasonable restrictions and constitutional rules on political parties.",
+      "ur": "معقول پابندیوں کے تحت انجمنیں، یونینز اور سیاسی جماعتیں بنانے کا حق۔"
+    },
+    {
+      "number": "Article 18",
+      "title": "Freedom of trade, business or profession",
+      "en": "Right to enter any lawful profession or occupation and conduct lawful trade/business, subject to licensing and qualifications.",
+      "ur": "اہلیت اور لائسنسنگ کے قوانین کے تحت کسی بھی جائز پیشے یا کاروبار کا حق۔"
+    },
+    {
+      "number": "Article 19",
+      "title": "Freedom of speech, etc.",
+      "en": "Freedom of speech, expression, and press subject to reasonable restrictions (glory of Islam, security, defence, friendly relations, public order, decency, contempt of court, incitement).",
+      "ur": "اسلام کی عظمت، سلامتی، امنِ عامہ، اخلاقیات اور توہینِ عدالت کی معقول پابندیوں کے ساتھ اظہارِ رائے اور صحافت کی آزادی۔"
+    },
+    {
+      "number": "Article 19A",
+      "title": "Right to information",
+      "en": "Right of access to information in matters of public importance, subject to regulation and reasonable restrictions.",
+      "ur": "قانونی ضوابط اور معقول پابندیوں کے تحت عوامی اہمیت کے امور میں معلومات تک رسائی کا حق۔"
+    },
+    {
+      "number": "Article 20",
+      "title": "Freedom to profess religion and to manage religious institutions",
+      "en": "Right of every citizen to profess, practise, and propagate religion, and of every religious denomination to manage its institutions.",
+      "ur": "ہر شہری کو اپنے مذہب پر عمل و تبلیغ اور ہر فرقے کو اپنے مذہبی اداروں کے انتظام کا حق۔"
+    },
+    {
+      "number": "Article 21",
+      "title": "Safeguard against taxation for purposes of any particular religion",
+      "en": "No compulsion to pay special tax earmarked for propagating or maintaining a religion other than one's own.",
+      "ur": "کسی دوسرے مذہب کی تبلیغ یا دیکھ بھال کے لیے خاص ٹیکس دینے پر مجبور نہیں کیا جا سکتا۔"
+    },
+    {
+      "number": "Article 22",
+      "title": "Safeguards as to educational institutions in respect of religion, etc.",
+      "en": "Protects students from compelled religious instruction/worship of another faith and bars discrimination in public educational admissions.",
+      "ur": "تعلیمی اداروں میں غیر مذہب کی تعلیم/عبادت پر جبر ممنوع اور سرکاری داخلوں میں امتیاز نہیں ہو گا۔"
+    },
+    {
+      "number": "Article 23",
+      "title": "Provision as to property",
+      "en": "Right to acquire, hold, and dispose of property across Pakistan, subject to the Constitution and public-interest restrictions.",
+      "ur": "آئین اور عوامی مفاد کی پابندیوں کے تحت پاکستان میں جائیداد رکھنے، خریدنے اور فروخت کرنے کا حق۔"
+    },
+    {
+      "number": "Article 24",
+      "title": "Protection of property rights",
+      "en": "No deprivation of property except by law; compulsory acquisition requires public purpose, authority of law, and compensation (with specified exceptions).",
+      "ur": "قانون کے بغیر جائیداد سے محرومی نہیں؛ جبری حصول کے لیے عوامی مقصد، قانونی اختیار اور معاوضہ ضروری ہے۔"
+    },
+    {
+      "number": "Article 25",
+      "title": "Equality of citizens",
+      "en": "Equality before law and equal protection of law; no discrimination on sex alone; special provisions for women and children permitted.",
+      "ur": "قانون کی نظر میں برابری اور مساوی تحفظ؛ صرف جنس پر امتیاز نہیں؛ خواتین و بچوں کے لیے خاص اقدامات جائز۔"
+    },
+    {
+      "number": "Article 25A",
+      "title": "Right to education",
+      "en": "Free and compulsory education for all children aged five to sixteen years as determined by law.",
+      "ur": "پانچ سے سولہ سال تک کے تمام بچوں کے لیے مفت اور لازمی تعلیم۔"
+    },
+    {
+      "number": "Article 26",
+      "title": "Non-discrimination in respect of access to public places",
+      "en": "Bars discrimination on race, religion, caste, sex, residence, or place of birth in access to public places of entertainment/resort.",
+      "ur": "عوامی مقامات تک رسائی میں نسل، مذہب، ذات، جنس یا رہائش کی بنیاد پر امتیاز ممنوع۔"
+    },
+    {
+      "number": "Article 27",
+      "title": "Safeguard against discrimination in services",
+      "en": "Bars discrimination in appointment to service of Pakistan on prohibited grounds, subject to specified quotas and reservations.",
+      "ur": "سرکاری ملازمت میں مقررہ کوٹہ و تحفظات کے علاوہ ممنوعہ بنیادوں پر امتیاز نہیں ہو گا۔"
+    },
+    {
+      "number": "Article 28",
+      "title": "Preservation of language, script and culture",
+      "en": "Right of any section of citizens to preserve and promote its distinct language, script, or culture, subject to Article 251.",
+      "ur": "آرٹیکل 251 کے تحت شہریوں کے کسی بھی طبقے کو اپنی زبان، رسم الخط اور ثقافت کے تحفظ و فروغ کا حق۔"
+    },
+    {
+      "number": "Article 29",
+      "title": "Principles of Policy",
+      "en": "Each organ and authority of the State shall act in accordance with the Principles of Policy in so far as they relate to its functions, subject to available resources.",
+      "ur": "ریاست کا ہر ادارہ دستیاب وسائل کے مطابق اپنے فرائض کے دائرے میں اصولِ پالیسی کے مطابق عمل کرے گا۔"
+    },
+    {
+      "number": "Article 30",
+      "title": "Responsibility with respect to Principles of Policy",
+      "en": "Responsibility of deciding whether action conforms to Principles of Policy rests with the organ/authority concerned; validity is not called in question solely on that ground.",
+      "ur": "اصولِ پالیسی سے مطابقت کا جائزہ متعلقہ ادارے کی ذمہ داری ہے اور محض اس بنیاد پر عمل چیلنج نہیں ہوتا۔"
+    },
+    {
+      "number": "Article 31",
+      "title": "Islamic way of life",
+      "en": "Measures to enable Muslims to order their lives in accordance with the Quran and Sunnah, including Islamic education, Arabic, and Zakat/Ushr institutions.",
+      "ur": "مسلمانوں کو قرآن و سنت کے مطابق زندگی گزارنے کے مواقع فراہم کرنا، بشمول دینی تعلیم اور نظامِ زکوٰۃ و عشر۔"
+    },
+    {
+      "number": "Article 32",
+      "title": "Promotion of local Government institutions",
+      "en": "Encourages local government institutions composed of elected representatives with special representation for peasants, workers, and women.",
+      "ur": "منتخب نمائندوں پر مشتمل مقامی حکومتوں کا فروغ، جن میں کسانوں، مزدوروں اور خواتین کی نمائندگی ہو۔"
+    },
+    {
+      "number": "Article 33",
+      "title": "Parochial and other similar prejudices to be discouraged",
+      "en": "Discourages racial, tribal, sectarian, and provincial prejudices among citizens.",
+      "ur": "شہریوں میں نسلی، قبائلی، فرقہ وارانہ اور صوبائی تعصبات کی حوصلہ شکنی۔"
+    },
+    {
+      "number": "Article 34",
+      "title": "Full participation of women in national life",
+      "en": "Ensures full participation of women in all spheres of national life.",
+      "ur": "قومی زندگی کے تمام شعبوں میں خواتین کی مکمل شرکت کو یقینی بنانا۔"
+    },
+    {
+      "number": "Article 35",
+      "title": "Protection of family, etc.",
+      "en": "Protects the family, marriage, mother, and child.",
+      "ur": "خاندان، نکاح، ماں اور بچے کا تحفظ۔"
+    },
+    {
+      "number": "Article 36",
+      "title": "Protection of minorities",
+      "en": "Safeguards legitimate rights and interests of minorities, including due representation in Federal and Provincial services.",
+      "ur": "اقلیتوں کے جائز حقوق اور وفاقی و صوبائی ملازمتوں میں مناسب نمائندگی کا تحفظ۔"
+    },
+    {
+      "number": "Article 37",
+      "title": "Promotion of social justice and eradication of social evils",
+      "en": "Promotes educational/economic uplift of backward areas, inexpensive and expeditious justice, fair working conditions, social security, and eradication of intoxicants/gambling.",
+      "ur": "پسماندہ علاقوں کی ترقی، سستا و فوری انصاف، معقول روزگار، سماجی تحفظ اور منشیات و برائیوں کا خاتمہ۔"
+    },
+    {
+      "number": "Article 38",
+      "title": "Promotion of social and economic well-being of the people",
+      "en": "Secures well-being of people, prevents concentration of wealth, ensures equitable taxation, provides livelihood/medical relief, and eliminates riba as early as practicable.",
+      "ur": "عوام کی معاشی و سماجی فلاح، دولت کے ارتکاز کی روک تھام، طبی سہولیات اور جلد از جلد سود کا خاتمہ۔"
+    },
+    {
+      "number": "Article 39",
+      "title": "Participation of people in Armed Forces",
+      "en": "Enables people from all areas of Pakistan to participate in the Armed Forces.",
+      "ur": "پاکستان کے تمام علاقوں کے لوگوں کو مسلح افواج میں شمولیت کے مواقع فراہم کرنا۔"
+    },
+    {
+      "number": "Article 40",
+      "title": "Strengthening bonds with Muslim world and promoting international peace",
+      "en": "Preserves fraternal relations among Muslim countries, promotes international peace and security, and supports peaceful settlement of disputes.",
+      "ur": "عالمِ اسلام سے برادرانہ تعلقات کا فروغ، بین الاقوامی امن اور تنازعات کے پرامن حل کی حمایت۔"
+    }
+  ]
+}
