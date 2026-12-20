@@ -1,47 +1,308 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PakistanLaw & Case Research</title><link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#0f5132">
+  <title>PakistanLaw & Case Research</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#0f5132">
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1a202c; }
-    header { background: #0f5132; color: white; padding: 16px; text-align: center; }
-    .container { max-width: 900px; margin: 20px auto; padding: 16px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-    .card { background: white; padding: 16px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #1a202c;
+    }
+    header {
+      background: #0f5132;
+      color: white;
+      padding: 18px 16px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 22px; }
+    header p { margin: 0; font-size: 13px; opacity: 0.9; }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 16px 32px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: white;
+      padding: 16px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      border-left: 4px solid #0f5132;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
     .card h3 { margin: 0 0 6px; color: #0f5132; font-size: 16px; }
     .card p { margin: 0; font-size: 13px; color: #4a5568; }
-    .disclaimer { margin-top: 20px; font-size: 12px; color: #718096; text-align: center; }
+    .disclaimer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #718096;
+      text-align: center;
+    }
+
+    /* Modal Styles */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: white;
+      width: 100%;
+      max-width: 600px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    .modal h2 { margin: 0 0 10px; color: #0f5132; font-size: 20px; }
+    .modal .urdu {
+      direction: rtl;
+      text-align: right;
+      background: #f0fdf4;
+      border-right: 4px solid #0f5132;
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin: 12px 0;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .modal ul { padding-left: 18px; line-height: 1.6; font-size: 14px; }
+    .close-btn {
+      margin-top: 14px;
+      background: #0f5132;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      width: 100%;
+    }
   </style>
 </head>
-<script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js');
-    });
-  }
-</script><body>
+<body>
+
   <header>
     <h1>PakistanLaw & Case Research</h1>
     <p>Bilingual Legal Reference App (English & Urdu)</p>
   </header>
+
   <div class="container">
-    <div class="grid">
-      <div class="card"><h3>1. Legal Terms & Maxims</h3><p>Latin maxims & definitions</p></div>
-      <div class="card"><h3>2. LLB Study & Quiz</h3><p>MCQs, flashcards & notes</p></div>
-      <div class="card"><h3>3. Constitution of Pakistan</h3><p>Articles & fundamental rights</p></div>
-      <div class="card"><h3>4. Case & Legal Drafting</h3><p>Applications & plaint templates</p></div>
-      <div class="card"><h3>5. PPC (1860)</h3><p>Pakistan Penal Code</p></div>
-      <div class="card"><h3>6. CPC (1908)</h3><p>Code of Civil Procedure</p></div>
-      <div class="card"><h3>7. CrPC (1898)</h3><p>Code of Criminal Procedure</p></div>
-      <div class="card"><h3>8. Qanun-e-Shahadat (1984)</h3><p>Law of Evidence</p></div>
-      <div class="card"><h3>9. Family Law</h3><p>Pakistan family statutes</p></div>
-      <div class="card"><h3>10. Case Research</h3><p>Landmark judgments & citations</p></div>
-      <div class="card"><h3>11. Contract Act (1872)</h3><p>Principles of contract law</p></div>
-    </div>
-    <p class="disclaimer">Educational reference only. Verify from official gazette / court copy.</p>
+    <div class="grid" id="cardGrid"></div>
+    <p class="disclaimer">
+      Educational reference only. Always verify from official gazette / court copy.
+    </p>
   </div>
+
+  <!-- Popup Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc" style="font-size:14px; color:#2d3748;"></p>
+      <div class="urdu" id="modalUrdu"></div>
+      <ul id="modalPoints"></ul>
+      <button class="close-btn" id="closeModal">Close / بند کریں</button>
+    </div>
+  </div>
+
+  <script>
+    const topics = [
+      {
+        title: "1. Legal Terms & Maxims",
+        subtitle: "Latin maxims & definitions",
+        desc: "Essential Latin legal maxims commonly used in Pakistani courts and LLB exams.",
+        urdu: "عدالتوں اور ایل ایل بی امتحانات میں عام طور پر استعمال ہونے والی قانونی اصطلاحات اور لاطینی اقوال۔",
+        points: [
+          "Actus Reus — The guilty act (مجرمہ فعل)",
+          "Mens Rea — Guilty mind / criminal intent (مجرمہ نیت)",
+          "Audi Alteram Partem — Hear the other side (دوسرے فریق کو بھی سنیں)",
+          "Ignorantia Juris Non Excusat — Ignorance of law is no excuse (قانون سے لاعلمی عذر نہیں)",
+          "Res Judicata — A matter already judged (پہلے سے طے شدہ معاملہ)"
+        ]
+      },
+      {
+        title: "2. LLB Study & Quiz",
+        subtitle: "MCQs, flashcards & notes",
+        desc: "Structured study tips and core subject areas for 5-year LLB students.",
+        urdu: "ایل ایل بی کے طلباء کے لیے بنیادی مضامین اور امتحانی تیاری کا خلاصہ۔",
+        points: [
+          "Jurisprudence: Sources of law, legal rights, ownership & possession",
+          "Constitutional Law: Articles 1–280, writ jurisdiction (Art. 199)",
+          "Exam Tip: Always write Introduction, Relevant Section, Case Law, and Conclusion"
+        ]
+      },
+      {
+        title: "3. Constitution of Pakistan",
+        subtitle: "Articles & fundamental rights",
+        desc: "The Constitution of the Islamic Republic of Pakistan, 1973 is the supreme law of the land.",
+        urdu: "آئینِ پاکستان 1973 ملک کا سب سے بڑا اور بالادست قانون ہے، جو شہریوں کے بنیادی حقوق کی ضمانت دیتا ہے۔",
+        points: [
+          "Article 4: Right of individuals to be dealt with in accordance with law",
+          "Article 9: Security of person (life and liberty)",
+          "Article 10-A: Right to fair trial",
+          "Article 19: Freedom of speech (subject to reasonable restrictions)",
+          "Article 25: Equality of citizens",
+          "Article 199: Writ jurisdiction of High Courts"
+        ]
+      },
+      {
+        title: "4. Case & Legal Drafting",
+        subtitle: "Applications & plaint templates",
+        desc: "Core structure of a civil plaint, bail application, and legal notice.",
+        urdu: "دیوانی دعویٰ (Plaint)، درخواستِ ضمانت، اور قانونی نوٹس لکھنے کا بنیادی ڈھانچہ۔",
+        points: [
+          "Plaint (Order 7 Rule 1 CPC): Court name, Parties, Facts, Cause of action, Jurisdiction, Prayer",
+          "Stay Order Application (Order 39 Rule 1 & 2 CPC): Prima facie case, balance of convenience, irreparable loss",
+          "Bail Application (Sec. 497/498 CrPC): FIR details, grounds for bail, prayer"
+        ]
+      },
+      {
+        title: "5. PPC (1860)",
+        subtitle: "Pakistan Penal Code",
+        desc: "Substantive criminal law defining offences and punishments in Pakistan.",
+        urdu: "تعزیراتِ پاکستان 1860 جرائم کی تعریف اور ان کی سزاؤں کا بنیادی قانون ہے۔",
+        points: [
+          "Section 300 / 302: Qatl-i-Amd (Intentional murder)",
+          "Section 337: Hurt (Shajjah, Jurh, etc.)",
+          "Section 378 / 379: Theft",
+          "Section 405 / 406: Criminal breach of trust",
+          "Section 415 / 420: Cheating and dishonestly inducing delivery of property"
+        ]
+      },
+      {
+        title: "6. CPC (1908)",
+        subtitle: "Code of Civil Procedure",
+        desc: "Procedural law governing civil litigation in Pakistan.",
+        urdu: "ضابطہ دیوانی 1908 دیوانی مقدمات کی کارروائی اور عدالتی طریقہ کار کا قانون ہے۔",
+        points: [
+          "Section 9: Courts to try all civil suits unless barred",
+          "Section 10: Res Sub Judice (Stay of suit)",
+          "Section 11: Res Judicata",
+          "Order 7 Rule 11: Rejection of plaint",
+          "Order 39 Rule 1 & 2: Temporary injunctions (Stay order)"
+        ]
+      },
+      {
+        title: "7. CrPC (1898)",
+        subtitle: "Code of Criminal Procedure",
+        desc: "Procedural law for investigation, trial, bail, and appeals in criminal cases.",
+        urdu: "ضابطہ فوجداری 1898 فوجداری مقدمات کی تفتیش، گرفتاری، ضمانت اور سماعت کا طریقہ کار ہے۔",
+        points: [
+          "Section 154: First Information Report (FIR)",
+          "Section 161: Examination of witnesses by police",
+          "Section 164: Recording of confessions and statements",
+          "Section 497: Bail in non-bailable offences",
+          "Section 498: Pre-arrest bail"
+        ]
+      },
+      {
+        title: "8. Qanun-e-Shahadat (1984)",
+        subtitle: "Law of Evidence",
+        desc: "Defines what evidence is admissible in Pakistani courts and how it is proved.",
+        urdu: "قانونِ شہادت آرڈر 1984 عدالتوں میں گواہی اور ثبوت پیش کرنے کے اصول بیان کرتا ہے۔",
+        points: [
+          "Article 3: Who may testify",
+          "Article 17: Competence and number of witnesses",
+          "Article 30: Admission defined",
+          "Article 46: Dying declaration",
+          "Article 117: Burden of proof"
+        ]
+      },
+      {
+        title: "9. Family Law",
+        subtitle: "Pakistan family statutes",
+        desc: "Laws governing marriage, dower, maintenance, divorce, khula, and custody.",
+        urdu: "خاندانی قوانین میں نکاح، حق مہر، نان نفقہ، طلاق، خلع اور بچوں کی حضانت شامل ہیں۔",
+        points: [
+          "Muslim Family Laws Ordinance, 1961 (Registration of Nikah, Talaq notice)",
+          "Family Courts Act, 1964",
+          "Dissolution of Muslim Marriages Act, 1939",
+          "Guardian and Wards Act, 1890 (Custody / Hizanat)"
+        ]
+      },
+      {
+        title: "10. Case Research",
+        subtitle: "Landmark judgments & citations",
+        desc: "How to read and cite Pakistani law reports accurately.",
+        urdu: "پاکستانی عدالتی فیصلوں (Case Law) کو پڑھنے اور حوالہ دینے کا طریقہ۔",
+        points: [
+          "PLD — Pakistan Legal Decisions",
+          "SCMR — Supreme Court Monthly Review",
+          "CLC — Civil Law Cases",
+          "PCrLJ — Pakistan Criminal Law Journal",
+          "YLR — Yearly Law Reporter"
+        ]
+      },
+      {
+        title: "11. Contract Act (1872)",
+        subtitle: "Principles of contract law",
+        desc: "Governs formation, validity, performance, and breach of contracts.",
+        urdu: "قانونِ معاہدہ 1872 معاہدے کی شرائط، قبولیت، معاوضہ اور معاہدہ کی خلاف ورزی کے اصول بیان کرتا ہے۔",
+        points: [
+          "Section 2(h): Agreement enforceable by law is a contract",
+          "Section 10: Essentials of a valid contract (free consent, lawful consideration)",
+          "Section 11: Competence to contract",
+          "Section 73: Compensation for loss or damage caused by breach of contract"
+        ]
+      }
+    ];
+
+    const grid = document.getElementById("cardGrid");
+    const overlay = document.getElementById("modalOverlay");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalDesc = document.getElementById("modalDesc");
+    const modalUrdu = document.getElementById("modalUrdu");
+    const modalPoints = document.getElementById("modalPoints");
+
+    topics.forEach(item => {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `<h3>${item.title}</h3><p>${item.subtitle}</p>`;
+      card.addEventListener("click", () => {
+        modalTitle.textContent = item.title;
+        modalDesc.textContent = item.desc;
+        modalUrdu.textContent = item.urdu;
+        modalPoints.innerHTML = item.points.map(p => `<li>${p}</li>`).join("");
+        overlay.classList.add("open");
+      });
+      grid.appendChild(card);
+    });
+
+    document.getElementById("closeModal").addEventListener("click", () => {
+      overlay.classList.remove("open");
+    });
+
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) overlay.classList.remove("open");
+    });
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js');
+      });
+    }
+  </script>
 </body>
 </html>
