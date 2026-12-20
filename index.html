@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PakistanLaw & Case Research</title>
+  <title>PakistanLaw & Case Research</title><link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#0f5132">
   <style>
     body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1a202c; }
     header { background: #0f5132; color: white; padding: 16px; text-align: center; }
@@ -15,7 +16,13 @@
     .disclaimer { margin-top: 20px; font-size: 12px; color: #718096; text-align: center; }
   </style>
 </head>
-<body>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js');
+    });
+  }
+</script><body>
   <header>
     <h1>PakistanLaw & Case Research</h1>
     <p>Bilingual Legal Reference App (English & Urdu)</p>
