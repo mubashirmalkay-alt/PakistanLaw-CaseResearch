@@ -1,0 +1,133 @@
+{
+  "id": "constitution_part05",
+  "group": "constitution",
+  "partNumber": 5,
+  "title": "3. Constitution of Pakistan — Part V: Relations between Federation & Provinces (Art. 141–159)",
+  "shortTopics": [
+    {
+      "name": "Distribution of Legislative Powers (Articles 141–144)",
+      "en": "Parliament legislates on matters in the Federal Legislative List; Provincial Assemblies legislate on residual matters. Under Article 143, valid Federal law prevails over inconsistent Provincial law.",
+      "ur": "پارلیمنٹ وفاقی قانون ساز فہرست کے امور پر اور صوبائی اسمبلیاں باقی ماندہ امور پر قانون بناتی ہیں۔ آرٹیکل 143 کے تحت تصادم کی صورت میں وفاقی قانون کو بالادستی حاصل ہوتی ہے۔"
+    },
+    {
+      "name": "Administrative Relations (Articles 145–152)",
+      "en": "Defines executive obligations of Provinces to ensure compliance with Federal laws, prohibits impeding Federal executive authority, and protects inter-provincial trade and commerce.",
+      "ur": "صوبوں کی انتظامی ذمہ داریاں، وفاقی قوانین پر عملدرآمد، وفاقی اختیارات میں عدم مداخلت اور بین الصوبائی تجارت کے تحفظ کے اصول۔"
+    },
+    {
+      "name": "Special Provisions & CCI (Articles 153–159)",
+      "en": "Establishes the Council of Common Interests (CCI) and National Economic Council (NEC), and sets rules on water disputes, natural gas, electricity, and broadcasting.",
+      "ur": "مشترکہ مفادات کونسل (CCI)، قومی اقتصادی کونسل (NEC)، پانی کے تنازعات، قدرتی گیس، بجلی اور نشریات سے متعلق آئینی ضوابط۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 141",
+      "title": "Extent of Federal and Provincial laws",
+      "en": "Parliament may make laws (including laws having extra-territorial operation) for the whole or any part of Pakistan; a Provincial Assembly may make laws for the Province or any part thereof.",
+      "ur": "پارلیمنٹ پورے پاکستان یا اس کے کسی حصے کے لیے (اور بیرونِ ملک اطلاق کے ساتھ بھی) قانون بنا سکتی ہے؛ صوبائی اسمبلی صوبے یا اس کے حصے کے لیے قانون بناتی ہے۔"
+    },
+    {
+      "number": "Article 142",
+      "title": "Subject-matter of Federal and Provincial laws",
+      "en": "Parliament has exclusive power over the Federal Legislative List; both Parliament and Provincial Assemblies may legislate on criminal law, criminal procedure, and evidence; Provinces hold power over matters not enumerated in the Federal Legislative List.",
+      "ur": "وفاقی فہرست کے امور پر صرف پارلیمنٹ کا اختیار ہے۔ فوجداری قانون، فوجداری ضابطے اور شہادت پر دونوں قانون بنا سکتے ہیں؛ باقی تمام امور صوبوں کے پاس ہیں۔"
+    },
+    {
+      "number": "Article 143",
+      "title": "Inconsistency between Federal and Provincial law",
+      "en": "If any provision of an Act of a Provincial Assembly is repugnant to any provision of an Act of Parliament which Parliament is competent to enact, the Act of Parliament prevails and the Provincial law is void to the extent of repugnancy.",
+      "ur": "اگر کسی صوبائی قانون کی کوئی دفعہ مجاز وفاقی قانون سے متصادم ہو تو وفاقی قانون غالب ہو گا اور صوبائی قانون اس حد تک کالعدم ہو گا۔"
+    },
+    {
+      "number": "Article 144",
+      "title": "Power of Parliament to legislate for one or more Provinces by consent",
+      "en": "If one or more Provincial Assemblies pass resolutions requesting it, Parliament may by law regulate a matter not enumerated in the Federal Legislative List for those Provinces.",
+      "ur": "اگر ایک یا زائد صوبائی اسمبلیاں قرارداد منظور کریں تو پارلیمنٹ ان صوبوں کے لیے ایسے معاملے پر بھی قانون بنا سکتی ہے جو وفاقی فہرست میں نہ ہو۔"
+    },
+    {
+      "number": "Article 145",
+      "title": "Power of President to direct Governor to discharge certain functions as his agent",
+      "en": "The President may direct the Governor of any Province to discharge specified functions as his agent in relation to any areas not included in any Province.",
+      "ur": "صدر کسی صوبے کے گورنر کو ہدایت کر سکتے ہیں کہ وہ صوبے سے باہر کے کسی علاقے کے لیے ان کے نمائندے کے طور پر فرائض انجام دیں۔"
+    },
+    {
+      "number": "Article 146",
+      "title": "Power of Federation to confer powers, etc., on Provinces, in certain cases",
+      "en": "With consent of a Provincial Government, the Federal Government may entrust executive functions to it; Parliament may also confer powers/impose duties on Provinces regarding matters within Federal competence.",
+      "ur": "وفاقی حکومت صوبائی حکومت کی رضامندی سے اسے انتظامی فرائض سونپ سکتی ہے؛ وفاقی معاملات پر پارلیمنٹ صوبوں کو اختیارات یا فرائض دے سکتی ہے۔"
+    },
+    {
+      "number": "Article 147",
+      "title": "Power of the Provinces to entrust functions to the Federation",
+      "en": "With consent of the Federal Government, a Provincial Government may entrust executive functions relating to provincial matters to the Federal Government or its officers, subject to ratification by the Provincial Assembly.",
+      "ur": "صوبائی حکومت وفاقی حکومت کی رضامندی سے اپنے کچھ انتظامی فرائض وفاق کو سونپ سکتی ہے، جس کی توثیق صوبائی اسمبلی کرے گی۔"
+    },
+    {
+      "number": "Article 148",
+      "title": "Obligation of Provinces and Federation",
+      "en": "Executive authority of every Province must be exercised so as to ensure compliance with Federal laws; the Federation must protect every Province against external aggression and internal disturbances.",
+      "ur": "ہر صوبے کو وفاقی قوانین پر عملدرآمد یقینی بنانا ہو گا، اور وفاق کی ذمہ داری ہے کہ وہ ہر صوبے کو بیرونی حملے اور اندرونی بدامنی سے تحفظ دے۔"
+    },
+    {
+      "number": "Article 149",
+      "title": "Directions to Provinces in certain cases",
+      "en": "Federal Government may give directions to a Province so that provincial executive authority does not impede Federal executive authority, or for construction/maintenance of strategic communications and preventing grave menace to peace.",
+      "ur": "وفاقی حکومت صوبے کو ہدایات دے سکتی ہے کہ وہ وفاقی اختیارات میں رکاوٹ نہ بنے، اور امنِ عامہ یا اہم مواصلاتی نظام کے تحفظ کے لیے اقدامات کرے۔"
+    },
+    {
+      "number": "Article 150",
+      "title": "Full faith and credit for public acts, etc.",
+      "en": "Full faith and credit shall be given throughout Pakistan to public acts and records and judicial proceedings of every Province.",
+      "ur": "ہر صوبے کے سرکاری اعمال، ریکارڈ اور عدالتی کارروائیوں کو پورے پاکستان میں مکمل قانونی اعتبار دیا جائے گا۔"
+    },
+    {
+      "number": "Article 151",
+      "title": "Inter-Provincial trade",
+      "en": "Subject to constitutional exceptions, trade, commerce, and intercourse throughout Pakistan shall be free; Provinces cannot impose discriminatory barriers or taxes on goods from other Provinces.",
+      "ur": "آئینی استثناء کے سوا پورے پاکستان میں تجارت اور آمدورفت آزاد ہو گی؛ صوبے دوسرے صوبوں کی اشیاء پر امتیازی پابندیاں نہیں لگا سکتے۔"
+    },
+    {
+      "number": "Article 153",
+      "title": "Council of Common Interests (CCI)",
+      "en": "Constituted by the President; consists of the Prime Minister (Chairperson), the Chief Ministers of the Provinces, and three members nominated by the Federal Government.",
+      "ur": "مشترکہ مفادات کونسل (CCI) کے سربراہ وزیراعظم ہوتے ہیں، اور اس میں تمام صوبوں کے وزرائے اعلیٰ اور وفاقی حکومت کے نامزد کردہ تین ارکان شامل ہوتے ہیں۔"
+    },
+    {
+      "number": "Article 154",
+      "title": "Functions and rules of procedure of CCI",
+      "en": "Formulates and regulates policies on matters in Part II of the Federal Legislative List and exercises supervision and control over related institutions; meets at least once in every 90 days.",
+      "ur": "یہ کونسل وفاقی قانون ساز فہرست کے حصہ دوم کے امور کی پالیسیاں بناتی ہے اور ہر 90 دن میں کم از کم ایک بار اجلاس کرتی ہے۔"
+    },
+    {
+      "number": "Article 155",
+      "title": "Complaints as to interference with water supplies",
+      "en": "If the interests of a Province or its inhabitants in water from any natural source of supply are affected, a complaint may be made to the Council of Common Interests.",
+      "ur": "اگر کسی قدرتی آبی ذخیرے سے پانی کی فراہمی میں کسی صوبے یا اس کے باشندوں کے مفادات متاثر ہوں تو شکایت مشترکہ مفادات کونسل کو کی جا سکتی ہے۔"
+    },
+    {
+      "number": "Article 156",
+      "title": "National Economic Council (NEC)",
+      "en": "Reviews overall economic condition of the country and formulates plans ensuring balanced development and regional equity; chaired by the Prime Minister with provincial representation.",
+      "ur": "قومی اقتصادی کونسل ملک کی مجموعی معاشی صورتحال کا جائزہ لیتی ہے اور متوازن ترقی کے منصوبے بناتی ہے؛ اس کی سربراہی وزیراعظم کرتے ہیں۔"
+    },
+    {
+      "number": "Article 157",
+      "title": "Electricity",
+      "en": "Federal Government may construct power stations and grid lines in any Province; net profits from bulk hydro-electric power go to the Province where the station is situated.",
+      "ur": "وفاقی حکومت کسی بھی صوبے میں بجلی گھر بنا سکتی ہے؛ پن بجلی کی فروخت سے خالص منافع متعلقہ صوبے کو دیا جاتا ہے۔"
+    },
+    {
+      "number": "Article 158",
+      "title": "Priority of requirements of natural gas",
+      "en": "The Province in which a well-head of natural gas is situated shall have precedence over other parts of Pakistan in meeting requirements from that well-head.",
+      "ur": "جس صوبے میں قدرتی گیس کا کنواں واقع ہو، اس کی ضروریات کو پاکستان کے باقی حصوں پر ترجیح دی جائے گی۔"
+    },
+    {
+      "number": "Article 159",
+      "title": "Broadcasting and telecasting",
+      "en": "Federal Government shall not unreasonably refuse to entrust broadcasting and telecasting functions to a Provincial Government as necessary for provincial requirements.",
+      "ur": "وفاقی حکومت صوبائی ضروریات کے لیے صوبوں کو نشریات (براڈکاسٹنگ اور ٹیلی کاسٹنگ) کے فرائض دینے سے بلاوجہ انکار نہیں کرے گی۔"
+    }
+  ]
+}
