@@ -1,0 +1,91 @@
+{
+  "id": "constitution_part06",
+  "group": "constitution",
+  "partNumber": 6,
+  "title": "3. Constitution of Pakistan — Part VI: Finance, Property, Contracts & Suits (Art. 160–174)",
+  "shortTopics": [
+    {
+      "name": "NFC Award & Revenue Sharing (Articles 160–165)",
+      "en": "Establishes the National Finance Commission (NFC) to distribute net proceeds of federal taxes between the Federation and Provinces, alongside grants-in-aid and tax exemptions.",
+      "ur": "قومی مالیاتی کمیشن (NFC) وفاقی ٹیکسوں کی آمدنی وفاق اور صوبوں کے درمیان تقسیم کرتا ہے، ساتھ ہی گرانٹس اور ٹیکس استثناء کے اصول طے ہوتے ہیں۔"
+    },
+    {
+      "name": "Consolidated Funds & Borrowing (Articles 166–171)",
+      "en": "Separates Federal and Provincial Consolidated Funds and Public Accounts, governs custody of public moneys, and regulates domestic/foreign borrowing.",
+      "ur": "وفاقی اور صوبائی کنسولیڈیٹڈ فنڈز اور پبلک اکاؤنٹس، سرکاری رقوم کی حفاظت، اور قرضہ لینے کے آئینی اختیارات۔"
+    },
+    {
+      "name": "Property, Contracts & Suits (Articles 172–174)",
+      "en": "Covers ownerless property/escheat, executive contracts in the name of President/Governor, and legal proceedings by or against the Federation or Provinces.",
+      "ur": "لاوارث جائیداد کی ملکیت، صدر یا گورنر کے نام سے معاہدے، اور وفاق یا صوبوں کے خلاف یا ان کی طرف سے مقدمات۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 160",
+      "title": "National Finance Commission (NFC)",
+      "en": "President constitutes NFC at intervals not exceeding five years (Finance Ministers of Federation and Provinces plus other members) to recommend distribution of net tax proceeds, grants-in-aid, and borrowing powers.",
+      "ur": "صدر ہر پانچ سال کے وقفے سے قومی مالیاتی کمیشن بناتے ہیں جو ٹیکسوں کی تقسیم، امدادی گرانٹس اور قرضوں کے اختیارات پر سفارشات دیتا ہے۔"
+    },
+    {
+      "number": "Article 161",
+      "title": "Natural gas and hydro-electric power",
+      "en": "Net proceeds of federal duty of excise on natural gas at well-head go to the Province of origin; net profits from bulk hydro-electric power generated at a station in a Province go to that Province.",
+      "ur": "قدرتی گیس کی ایکسائز ڈیوٹی سے خالص آمدنی متعلقہ صوبے کو ملتی ہے، اور پن بجلی کے خالص منافع کا حق بھی اسی صوبے کو حاصل ہے۔"
+    },
+    {
+      "number": "Article 162",
+      "title": "Prior sanction of President required for Bills affecting taxation in which Provinces are interested",
+      "en": "No Bill or amendment affecting taxes/duties distributable to Provinces may be introduced in Parliament without prior sanction of the President.",
+      "ur": "ایسے بل یا ترمیم جو صوبوں میں قابلِ تقسیم ٹیکسوں کو متاثر کرے، پارلیمنٹ میں پیش کرنے سے پہلے صدارتی منظوری درکار ہے۔"
+    },
+    {
+      "number": "Article 163",
+      "title": "Provincial taxes in respect of professions, etc.",
+      "en": "A Provincial Assembly may by Act impose taxes, not exceeding statutory limits, on persons engaged in professions, trades, callings, or employments.",
+      "ur": "صوبائی اسمبلی قانون کے ذریعے پیشوں، کاروبار یا روزگار سے وابستہ افراد پر مقررہ حد تک ٹیکس لگا سکتی ہے۔"
+    },
+    {
+      "number": "Article 164",
+      "title": "Grants out of Consolidated Fund",
+      "en": "Federation or a Province may make grants for any purpose, notwithstanding that the purpose is not one with respect to which Parliament or Provincial Assembly may make laws.",
+      "ur": "وفاق یا صوبہ کنسولیڈیٹڈ فنڈ سے کسی بھی مقصد کے لیے گرانٹ دے سکتا ہے، چاہے وہ اس کے دائرہ قانون سازی میں نہ ہو۔"
+    },
+    {
+      "number": "Article 165",
+      "title": "Exemption of certain public property from taxation",
+      "en": "Federal property is generally exempt from Provincial taxation (unless Parliament provides otherwise), and Provincial property is similarly exempt from Federal taxation.",
+      "ur": "وفاقی جائیداد عام طور پر صوبائی ٹیکس سے اور صوبائی جائیداد وفاقی ٹیکس سے مستثنیٰ ہوتی ہے، سوائے قانونی استثناء کے۔"
+    },
+    {
+      "number": "Article 166–167",
+      "title": "Federal & Provincial Consolidated Funds and Public Accounts",
+      "en": "All revenues received by the Federation/Province and loans raised form the Consolidated Fund; other public moneys received by or on behalf of government are credited to the Public Account.",
+      "ur": "وفاق یا صوبے کی تمام آمدنی اور قرضے کنسولیڈیٹڈ فنڈ میں جاتے ہیں، جبکہ دیگر سرکاری رقوم پبلک اکاؤنٹ میں جمع ہوتی ہیں۔"
+    },
+    {
+      "number": "Article 168–171",
+      "title": "Custody of public moneys & Borrowing powers",
+      "en": "Parliament and Provincial Assemblies regulate custody and withdrawal from funds; Federation and Provinces may borrow within constitutional/statutory limits upon security of their Consolidated Funds.",
+      "ur": "فنڈز کی حفاظت اور اخراج کا ضابطہ قانون طے کرتا ہے؛ وفاق اور صوبے اپنے فنڈز کی ضمانت پر قرض لے سکتے ہیں۔"
+    },
+    {
+      "number": "Article 172",
+      "title": "Property",
+      "en": "Any property that has no rightful owner vests in the Provincial Government if situate in a Province, and in the Federal Government in other cases; defines federal/provincial land and mineral rights.",
+      "ur": "لاوارث جائیداد صوبے میں ہو تو صوبائی حکومت اور دیگر صورتوں میں وفاقی حکومت کی ملکیت تصور ہوتی ہے؛ اراضی و معدنیات کے اصول طے ہیں۔"
+    },
+    {
+      "number": "Article 173",
+      "title": "Acquisition and disposal of property and contracts",
+      "en": "Executive authority extends to grant, sale, disposition, or mortgage of property and making contracts, expressed to be made by the President or Governor.",
+      "ur": "انتظامی اختیار میں جائیداد کی منتقلی اور معاہدے کرنا شامل ہے، جو صدر یا گورنر کے نام سے کیے جاتے ہیں۔"
+    },
+    {
+      "number": "Article 174",
+      "title": "Suits and proceedings",
+      "en": "The Federation may sue or be sued by the name of Pakistan, and a Province may sue or be sued by the name of the Province.",
+      "ur": "وفاق پاکستان کے نام سے اور صوبہ اپنے نام سے مقدمہ دائر کر سکتا ہے یا اس کے خلاف مقدمہ دائر ہو سکتا ہے۔"
+    }
+  ]
+}
