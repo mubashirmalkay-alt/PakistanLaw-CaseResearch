@@ -1,0 +1,109 @@
+{
+  "id": "constitution_part07",
+  "group": "constitution",
+  "partNumber": 7,
+  "title": "3. Constitution of Pakistan — Part VII: The Judicature (Art. 175–212)",
+  "shortTopics": [
+    {
+      "name": "Supreme Court of Pakistan (Articles 176–191)",
+      "en": "Apex constitutional court with original, appellate, advisory, review, and public-interest enforcement jurisdiction; its decisions bind all other courts under Article 189.",
+      "ur": "سپریم کورٹ اعلیٰ ترین عدالت ہے جسے ابتدائی، اپیلی، مشاورتی اور عوامی مفاد کے اختیارات حاصل ہیں؛ آرٹیکل 189 کے تحت اس کے فیصلے تمام عدالتوں پر لازم ہیں۔"
+    },
+    {
+      "name": "High Courts & Writs (Articles 192–203)",
+      "en": "Provincial High Courts superintend subordinate courts and exercise writ jurisdiction under Article 199 (habeas corpus, mandamus, prohibition, certiorari, quo warranto).",
+      "ur": "ہائی کورٹس ماتحت عدالتوں کی نگرانی کرتی ہیں اور آرٹیکل 199 کے تحت مختلف رٹس اور احکامات جاری کرنے کا اختیار رکھتی ہیں۔"
+    },
+    {
+      "name": "Federal Shariat Court & Tribunals (Articles 203A–212)",
+      "en": "Examines whether laws are repugnant to injunctions of Islam; administrative courts and tribunals adjudicate service and specified matters.",
+      "ur": "وفاقی شرعی عدالت قوانین کا اسلامی احکامات سے تقابل کرتی ہے، جبکہ ٹربیونلز سروس اور مخصوص معاملات طے کرتے ہیں۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 175",
+      "title": "Establishment and jurisdiction of courts",
+      "en": "Establishes a Supreme Court of Pakistan, a High Court for each Province (and Islamabad High Court by law), and such other courts as established by law; mandates separation of judiciary from executive within prescribed timeframe.",
+      "ur": "سپریم کورٹ، صوبائی ہائی کورٹس اور دیگر عدالتوں کا قیام؛ مقررہ مدت میں عدلیہ کو انتظامیہ سے الگ کرنا۔"
+    },
+    {
+      "number": "Article 175A",
+      "title": "Appointment of Judges to the Supreme Court, High Courts and Federal Shariat Court",
+      "en": "Sets out the constitutional appointment mechanism involving the Judicial Commission of Pakistan and parliamentary/committee oversight as amended.",
+      "ur": "سپریم کورٹ، ہائی کورٹس اور وفاقی شرعی عدالت کے ججوں کی تقرری کا آئینی طریقہ کار۔"
+    },
+    {
+      "number": "Article 184",
+      "title": "Original jurisdiction of Supreme Court",
+      "en": "(1) Exclusive jurisdiction in disputes between Governments (Federal/Provincial). (3) Jurisdiction to enforce Fundamental Rights involving questions of public importance.",
+      "ur": "(1) وفاق اور صوبوں کے درمیان تنازعات کا خصوصی اختیار۔ (3) عوامی اہمیت کے بنیادی حقوق کے نفاذ کا اختیار۔"
+    },
+    {
+      "number": "Article 185",
+      "title": "Appellate jurisdiction of Supreme Court",
+      "en": "Hears appeals from judgments, decrees, orders, or sentences of High Courts in civil, criminal, and constitutional matters under prescribed conditions.",
+      "ur": "مقررہ شرائط کے تحت ہائی کورٹس کے دیوانی، فوجداری اور آئینی فیصلوں کے خلاف اپیلوں کی سماعت۔"
+    },
+    {
+      "number": "Article 186",
+      "title": "Advisory jurisdiction",
+      "en": "If the President considers it desirable to obtain the opinion of the Supreme Court on any question of law of public importance, the Court may report its opinion.",
+      "ur": "عوامی اہمیت کے کسی قانونی سوال پر صدر کی درخواست پر سپریم کورٹ مشاورتی رائے دے سکتی ہے۔"
+    },
+    {
+      "number": "Article 187",
+      "title": "Issue and execution of processes of Supreme Court",
+      "en": "Power to issue directions, orders, or decrees necessary for doing complete justice in any case or matter pending before it, enforceable throughout Pakistan.",
+      "ur": "زیرِ سماعت مقدمے میں مکمل انصاف کے لیے احکامات جاری کرنے کا اختیار جو پورے پاکستان میں نافذ ہوتے ہیں۔"
+    },
+    {
+      "number": "Article 188",
+      "title": "Review of judgments or orders by the Supreme Court",
+      "en": "Power to review any judgment pronounced or order made by it, subject to any Act of Parliament and rules of the Court.",
+      "ur": "پارلیمنٹ کے قانون اور عدالتی قواعد کے تحت اپنے ہی فیصلے یا حکم پر نظرِ ثانی کا اختیار۔"
+    },
+    {
+      "number": "Article 189",
+      "title": "Decision of Supreme Court binding on other courts",
+      "en": "Any decision of the Supreme Court shall, to the extent that it decides a question of law or is based upon or enunciates a principle of law, be binding on all other courts in Pakistan.",
+      "ur": "سپریم کورٹ کا فیصلہ قانونی سوال یا اصول کے حوالے سے پاکستان کی تمام دیگر عدالتوں پر لازم ہے۔"
+    },
+    {
+      "number": "Article 190",
+      "title": "Action in aid of Supreme Court",
+      "en": "All executive and judicial authorities throughout Pakistan shall act in aid of the Supreme Court.",
+      "ur": "پورے پاکستان کے تمام انتظامی اور عدالتی ادارے سپریم کورٹ کی مدد کے پابند ہیں۔"
+    },
+    {
+      "number": "Article 199",
+      "title": "Jurisdiction of High Court",
+      "en": "Empowers a High Court to make orders directing authorities to refrain from unlawful acts or perform legal duties, declare acts without lawful authority, produce detainees (habeas corpus), require information on public office (quo warranto), and enforce Fundamental Rights where no adequate remedy exists.",
+      "ur": "ہائی کورٹ کو غیر قانونی اقدامات روکنے، قانونی فرائض کی انجام دہی، بے اختیار احکامات کالعدم قرار دینے، بازیابی اور بنیادی حقوق کے نفاذ کا رٹ اختیار حاصل ہے۔"
+    },
+    {
+      "number": "Article 203",
+      "title": "High Court to superintend subordinate courts",
+      "en": "Each High Court supervises and controls all courts subordinate to it.",
+      "ur": "ہر ہائی کورٹ اپنے ماتحت تمام عدالتوں کی نگرانی اور انتظام کرتی ہے۔"
+    },
+    {
+      "number": "Article 203D",
+      "title": "Powers, jurisdiction and functions of the Federal Shariat Court",
+      "en": "May examine and decide whether any law or provision is repugnant to the injunctions of Islam; sets timelines and appeal procedures to the Shariat Appellate Bench.",
+      "ur": "یہ جائزہ لینے کا اختیار کہ آیا کوئی قانون احکامِ اسلام کے منافی ہے یا نہیں۔"
+    },
+    {
+      "number": "Article 204",
+      "title": "Contempt of Court",
+      "en": "Supreme Court and High Courts have power to punish any person who abuses, interferes with, or disobeys court process or brings the Court into ridicule, subject to statutory safeguards.",
+      "ur": "سپریم کورٹ اور ہائی کورٹس کو توہینِ عدالت پر سزا دینے کا اختیار حاصل ہے۔"
+    },
+    {
+      "number": "Article 212",
+      "title": "Administrative Courts and Tribunals",
+      "en": "Allows establishment of administrative courts and tribunals with exclusive jurisdiction over specified matters such as civil service terms, revenue, or customs.",
+      "ur": "سروس، ریونیو یا مخصوص معاملات کے لیے انتظامی عدالتوں اور ٹربیونلز کے قیام کا اختیار۔"
+    }
+  ]
+}
