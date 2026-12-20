@@ -1,0 +1,148 @@
+{
+  "id": "terms",
+  "title": "1. Legal Terms & Maxims",
+  "shortTopics": [
+    {
+      "name": "Latin Maxims in Courts",
+      "en": "Short Latin phrases used by judges, counsel, and statutory commentators to express settled legal doctrines briefly. In exams, explaining both the literal meaning and the practical application earns higher marks.",
+      "ur": "عدالتوں، وکلاء اور قانونی شروحات میں مستحکم اصولوں کو مختصر انداز میں بیان کرنے کے لیے لاطینی اصطلاحات۔ امتحانات میں لفظی معنی کے ساتھ عملی اطلاق لکھنے سے بہتر نمبر ملتے ہیں۔"
+    },
+    {
+      "name": "Criminal vs. Civil Terminology",
+      "en": "Criminal terms focus on mens rea, actus reus, burden of proof beyond reasonable doubt, and compounding. Civil terms focus on cause of action, locus standi, injunction, decree, and res judicata.",
+      "ur": "فوجداری اصطلاحات میں نیت، فعل، معقول شبہ سے بالاتر ثبوت اور صلح اہم ہیں، جبکہ دیوانی اصطلاحات میں وجہِ دعویٰ، استحقاقِ سماعت، حکمِ امتناعی، ڈگری اور سابقہ فیصلہ شامل ہیں۔"
+    },
+    {
+      "name": "Natural Justice & Due Process",
+      "en": "Core administrative and constitutional safeguards requiring notice, fair hearing, an unbiased adjudicator, and reasoned orders in quasi-judicial proceedings.",
+      "ur": "انتظامی اور آئینی تحفظات جن کے تحت نوٹس، منصفانہ سماعت، غیر جانبدار منصف اور باوجہ احکامات ضروری سمجھے جاتے ہیں۔"
+    },
+    {
+      "name": "Courtroom & Procedural Vocabulary",
+      "en": "Everyday litigation words such as petitioner, respondent, appellant, appellee, affidavit, remand, interim order, and ex-parte proceedings.",
+      "ur": "عدالتی کارروائی کے عام الفاظ جیسے سائل، مدعا علیہ، اپیل کنندہ، حلف نامہ، ریمانڈ، عبوری حکم اور یکطرفہ کارروائی۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Maxim 1",
+      "title": "Actus Non Facit Reum Nisi Mens Sit Rea",
+      "en": "An act does not make a person guilty unless the mind is also guilty. Most serious offences require both the physical act (actus reus) and guilty intention or knowledge (mens rea), though strict liability statutes can narrow this requirement.",
+      "ur": "جب تک نیت مجرمانہ نہ ہو محض فعل کسی کو مجرم نہیں بناتا۔ عام طور پر جرم کے لیے جسمانی فعل اور مجرمانہ نیت دونوں ضروری ہیں، تاہم بعض خاص قوانین میں استثناء ہو سکتا ہے۔"
+    },
+    {
+      "number": "Maxim 2",
+      "title": "Audi Alteram Partem",
+      "en": "Hear the other side. No person should be judged, penalized, or deprived of a right without receiving proper notice and a fair opportunity to present their defence.",
+      "ur": "دوسرے فریق کو بھی سنو۔ کسی شخص کو مناسب نوٹس اور صفائی کا موقع دیے بغیر سزا نہیں دی جا سکتی اور نہ ہی اس کا حق متاثر کیا جانا چاہیے۔"
+    },
+    {
+      "number": "Maxim 3",
+      "title": "Nemo Judex In Causa Sua",
+      "en": "No one should be a judge in their own cause. A judge, arbitrator, or officer must be free from pecuniary bias, personal interest, or institutional conflict.",
+      "ur": "کوئی اپنے مقدمے میں خود منصف نہ بنے۔ جج، ثالث یا افسر کا ذاتی، مالی یا تعصبانہ مفاد نہیں ہونا چاہیے۔"
+    },
+    {
+      "number": "Maxim 4",
+      "title": "Ignorantia Juris Non Excusat",
+      "en": "Ignorance of the law is no excuse. A party cannot avoid criminal or civil liability merely by claiming they did not know a published statute; by contrast, mistake of fact can sometimes be a defence.",
+      "ur": "قانون سے لاعلمی عذر نہیں۔ شائع شدہ قانون سے ناواقفیت ذمہ داری ختم نہیں کرتی، البتہ بعض حالات میں حقائق کی غلط فہمی دفاع بن سکتی ہے۔"
+    },
+    {
+      "number": "Maxim 5",
+      "title": "Res Judicata",
+      "en": "A matter already finally decided on merits by a competent court cannot be re-litigated between the same parties or those claiming under them. Prevents conflicting decrees and endless litigation.",
+      "ur": "پہلے سے طے شدہ معاملہ۔ مجاز عدالت کے حتمی فیصلے کے بعد انہی فریقین کے درمیان دوبارہ مقدمہ نہیں چلتا تاکہ متضاد فیصلوں اور طویل مقدمہ بازی سے بچا جا سکے۔"
+    },
+    {
+      "number": "Maxim 6",
+      "title": "Res Sub Judice",
+      "en": "A suit already pending before a competent court involving the same matter in issue between the same parties generally calls for stay of a later parallel suit to avoid duplicative trials.",
+      "ur": "زیرِ سماعت معاملہ۔ اگر وہی تنازع انہی فریقین کے درمیان پہلے سے مجاز عدالت میں زیرِ سماعت ہو تو بعد کے متوازی دعوے کی کارروائی روکی جا سکتی ہے۔"
+    },
+    {
+      "number": "Maxim 7",
+      "title": "Ubi Jus Ibi Remedium",
+      "en": "Where there is a right, there is a remedy. Courts look for an appropriate legal or equitable relief whenever a legally recognized right is infringed.",
+      "ur": "جہاں حق ہے وہاں علاج بھی ہے۔ قانونی حق کی خلاف ورزی پر قانون کوئی نہ کوئی مناسب داد رسی یا علاج فراہم کرتا ہے۔"
+    },
+    {
+      "number": "Maxim 8",
+      "title": "Damnum Sine Injuria",
+      "en": "Damage without legal injury. Actual financial or material loss suffered by someone does not give a cause of action if no legal right was violated (for example, lawful business competition).",
+      "ur": "قانونی حق کی خلاف ورزی کے بغیر نقصان۔ اگر کسی کو مالی نقصان ہو لیکن کوئی قانونی حق پامال نہ ہوا ہو (مثلاً جائز کاروباری مقابلہ) تو دعویٰ نہیں بنتا۔"
+    },
+    {
+      "number": "Maxim 9",
+      "title": "Injuria Sine Damno",
+      "en": "Violation of a legal right without measurable financial loss. Actionable in law because infringement of the right itself constitutes injury (for example, wrongful obstruction from voting).",
+      "ur": "مالی نقصان کے بغیر قانونی حق کی پامالی۔ حق کی خلاف ورزی بذاتِ خود قابلِ دعویٰ ہے، چاہے فوری مالی نقصان ثابت نہ ہو۔"
+    },
+    {
+      "number": "Maxim 10",
+      "title": "Doli Incapax",
+      "en": "Incapable of committing a crime. Protects young children who lack the maturity to form criminal intent, with statutory age thresholds governing prosecution.",
+      "ur": "جرم کا اہل نہ ہونا۔ انتہائی کم عمر بچوں کو تحفظ دیتا ہے جو جرم کی نیت سمجھنے کی اہلیت نہیں رکھتے۔"
+    },
+    {
+      "number": "Maxim 11",
+      "title": "Volenti Non Fit Injuria",
+      "en": "To one who consents, no injury is done. Voluntary assumption of a known, lawful risk can bar or limit civil recovery, subject to statutory exceptions and coercion rules.",
+      "ur": "رضامندی سے نقصان کا دعویٰ نہیں۔ معلوم خطرے کو آزاد مرضی سے قبول کرنے پر دیوانی دعویٰ محدود یا ختم ہو سکتا ہے، بشرطیکہ جبر نہ ہو۔"
+    },
+    {
+      "number": "Maxim 12",
+      "title": "Parens Patriae",
+      "en": "Parent of the nation. Doctrine under which the state or constitutional courts act as guardian for minors, persons of unsound mind, or vulnerable wards lacking effective protection.",
+      "ur": "ریاست بطور سرپرست۔ اس اصول کے تحت عدالتیں نابالغوں، ذہنی طور پر کمزور افراد یا بے سہارا فریقین کے مفاد میں سرپرستی کا کردار ادا کرتی ہیں۔"
+    },
+    {
+      "number": "Maxim 13",
+      "title": "Pacta Sunt Servanda",
+      "en": "Agreements must be kept. Foundational rule of contract and international law requiring parties to honour valid obligations in good faith.",
+      "ur": "معاہدوں کا پاس رکھنا۔ معاہداتی اور بین الاقوامی قانون کا بنیادی اصول کہ فریقین نیک نیتی سے جائز وعدوں کی پابندی کریں۔"
+    },
+    {
+      "number": "Maxim 14",
+      "title": "Nemo Dat Quod Non Habet",
+      "en": "No one can give what they do not have. A transferor generally cannot pass a better title to property than they themselves possess, subject to recognized exceptions.",
+      "ur": "کوئی وہ چیز منتقل نہیں کر سکتا جو اس کے پاس ہی نہ ہو۔ عام طور پر منتقل کنندہ خریدار کو اپنے حق سے بہتر ملکیت نہیں دے سکتا۔"
+    },
+    {
+      "number": "Term 15",
+      "title": "Locus Standi",
+      "en": "Standing to sue. The legal right or sufficient interest of a party to bring a suit or petition before a court.",
+      "ur": "استحقاقِ سماعت۔ کسی فریق کا وہ قانونی حق یا مفاد جس کی بنیاد پر وہ عدالت میں دعویٰ یا درخواست دائر کر سکے۔"
+    },
+    {
+      "number": "Term 16",
+      "title": "Cause of Action",
+      "en": "The bundle of material facts that a plaintiff must prove to obtain a favourable judgment, including the existence of a right and its infringement.",
+      "ur": "وجہِ دعویٰ۔ وہ بنیادی حقائق جن کا ثابت ہونا مدعی کے حق میں فیصلے کے لیے ضروری ہو، بشمول حق اور اس کی خلاف ورزی۔"
+    },
+    {
+      "number": "Term 17",
+      "title": "Prima Facie",
+      "en": "At first sight / on the face of it. Evidence or a case sufficient to raise a presumption or justify interim relief unless rebutted at trial.",
+      "ur": "ظاہری طور پر / بادی النظر۔ ایسا ابتدائی کیس یا ثبوت جو برعکس ثبوت آنے تک عبوری ریلیف یا مزید کارروائی کے لیے کافی سمجھا جائے۔"
+    },
+    {
+      "number": "Term 18",
+      "title": "Ex Parte",
+      "en": "On the application of one party only, in the absence of the other. Used for urgent interim orders or where a served party fails to appear.",
+      "ur": "یکطرفہ کارروائی۔ دوسرے فریق کی غیر موجودگی میں ہونے والی سماعت یا حکم، جو ہنگامی صورت یا عدم حاضری پر دیا جاتا ہے۔"
+    },
+    {
+      "number": "Term 19",
+      "title": "Ultra Vires & Intra Vires",
+      "en": "Ultra vires means beyond legal power or authority (invalid); intra vires means within lawful powers granted by the Constitution or statute.",
+      "ur": "ماورائے اختیار اور دائرہ اختیار میں۔ آئین یا قانون سے باہر کیا گیا عمل کالعدم ہوتا ہے، جبکہ دائرہ اختیار کے اندر کیا گیا عمل جائز۔"
+    },
+    {
+      "number": "Term 20",
+      "title": "Stare Decisis",
+      "en": "To stand by decided matters. Doctrine of judicial precedent under which lower courts follow binding principles laid down by higher courts.",
+      "ur": "نظائر کی پابندی۔ وہ اصول جس کے تحت ماتحت عدالتیں اعلیٰ عدالتوں کے طے شدہ قانونی اصولوں کی پابندی کرتی ہیں۔"
+    }
+  ]
+}
