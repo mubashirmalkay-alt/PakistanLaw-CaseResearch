@@ -1,0 +1,109 @@
+{
+  "id": "constitution_part04",
+  "group": "constitution",
+  "partNumber": 4,
+  "title": "3. Constitution of Pakistan — Part IV: The Provinces (Art. 101–140A)",
+  "shortTopics": [
+    {
+      "name": "The Governors (Articles 101–105)",
+      "en": "Appointed by the President for each Province on advice of the Prime Minister; acts as constitutional head and generally follows advice of the Chief Minister/Cabinet.",
+      "ur": "ہر صوبے کے گورنر کا تقرر وزیراعظم کے مشورے پر صدر کرتے ہیں؛ عموماً وزیراعلیٰ اور کابینہ کے مشورے پر عمل کرتے ہیں۔"
+    },
+    {
+      "name": "Provincial Assemblies (Articles 106–128)",
+      "en": "Unicameral provincial legislatures with general seats, reserved seats for women, and non-Muslim seats; five-year term unless dissolved earlier.",
+      "ur": "صوبائی اسمبلیاں یک ایوانی ہوتی ہیں جن میں عمومی، خواتین اور اقلیتوں کی نشستیں ہوتی ہیں؛ مدت پانچ سال ہے۔"
+    },
+    {
+      "name": "Provincial Governments & Local Government (Articles 129–140A)",
+      "en": "Executive authority exercised by the Provincial Government headed by the Chief Minister; Article 140A mandates devolved political, administrative, and financial local governments.",
+      "ur": "صوبائی حکومت وزیراعلیٰ کی سربراہی میں کام کرتی ہے؛ آرٹیکل 140A کے تحت مقامی حکومتوں کو سیاسی، انتظامی اور مالی اختیارات دینا لازمی ہے۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Article 101",
+      "title": "Appointment of Governors",
+      "en": "There shall be a Governor for each Province, appointed by the President on the advice of the Prime Minister; must be qualified for election to the National Assembly and at least 35 years old.",
+      "ur": "ہر صوبے کے لیے گورنر کا تقرر وزیراعظم کے مشورے پر صدر کریں گے؛ عمر کم از کم 35 سال اور قومی اسمبلی کی اہلیت ضروری ہے۔"
+    },
+    {
+      "number": "Article 105",
+      "title": "Governor to act on advice, etc.",
+      "en": "In the performance of his functions, the Governor acts on and in accordance with the advice of the Cabinet or Chief Minister, subject to constitutional provisos.",
+      "ur": "گورنر اپنے فرائض کابینہ یا وزیراعلیٰ کے مشورے کے مطابق انجام دیتے ہیں، سوائے آئینی استثناء کے۔"
+    },
+    {
+      "number": "Article 106",
+      "title": "Composition of Provincial Assemblies",
+      "en": "Each Provincial Assembly consists of general seats, seats reserved for women, and non-Muslim seats as specified in the Constitution.",
+      "ur": "ہر صوبائی اسمبلی میں عمومی نشستیں، خواتین کی مخصوص نشستیں اور غیر مسلم نشستیں شامل ہیں۔"
+    },
+    {
+      "number": "Article 107",
+      "title": "Duration of Provincial Assembly",
+      "en": "Five years from the day of its first meeting, unless sooner dissolved in accordance with the Constitution.",
+      "ur": "صوبائی اسمبلی کی مدت پہلے اجلاس سے پانچ سال ہو گی، جب تک پہلے تحلیل نہ کر دی جائے۔"
+    },
+    {
+      "number": "Article 108",
+      "title": "Speaker and Deputy Speaker",
+      "en": "Elected by the Provincial Assembly from among its members after a general election to preside over proceedings.",
+      "ur": "عام انتخابات کے بعد صوبائی اسمبلی اپنے ارکان میں سے اسپیکر اور ڈپٹی اسپیکر منتخب کرتی ہے۔"
+    },
+    {
+      "number": "Article 112",
+      "title": "Dissolution of Provincial Assembly",
+      "en": "Governor dissolves the Provincial Assembly if so advised by the Chief Minister (automatic dissolution after 48 hours if not dissolved), or in specified cases.",
+      "ur": "وزیراعلیٰ کے مشورے پر گورنر صوبائی اسمبلی تحلیل کرتے ہیں (48 گھنٹے میں نہ کرنے پر خود بخود تحلیل تصور ہو گی)۔"
+    },
+    {
+      "number": "Article 114–117",
+      "title": "Provincial legislative procedure & Money Bills",
+      "en": "Governs introduction, passage, Governor's assent or return of Provincial Bills, and Money Bills within provincial legislative competence.",
+      "ur": "صوبائی بلز پیش کرنے، منظوری یا واپسی، اور صوبائی مالیاتی بلز کا طریقہ کار۔"
+    },
+    {
+      "number": "Article 128",
+      "title": "Power of Governor to promulgate Ordinances",
+      "en": "When the Provincial Assembly is not in session and immediate action is required, the Governor may promulgate Ordinances subject to constitutional duration and limits.",
+      "ur": "جب صوبائی اسمبلی اجلاس میں نہ ہو اور فوری اقدام درکار ہو تو گورنر آئینی حدود میں آرڈیننس جاری کر سکتے ہیں۔"
+    },
+    {
+      "number": "Article 129–132",
+      "title": "Provincial Government & Cabinet",
+      "en": "Executive authority exercised by the Provincial Government consisting of the Chief Minister and Provincial Ministers, collectively responsible to the Assembly.",
+      "ur": "صوبائی حکومت وزیراعلیٰ اور صوبائی وزراء پر مشتمل ہوتی ہے اور اسمبلی کو اجتماعی طور پر جوابدہ ہے۔"
+    },
+    {
+      "number": "Article 130",
+      "title": "The Chief Minister",
+      "en": "Elected by the Provincial Assembly by majority vote; appoints Provincial Ministers on the Chief Minister's advice.",
+      "ur": "صوبائی اسمبلی اکثریتی ووٹ سے وزیراعلیٰ منتخب کرتی ہے؛ صوبائی وزراء وزیراعلیٰ کے مشورے پر مقرر ہوتے ہیں۔"
+    },
+    {
+      "number": "Article 136",
+      "title": "Vote of no-confidence against Chief Minister",
+      "en": "Resolution moved by at least 20% of total membership of the Provincial Assembly and passed by a majority of total membership.",
+      "ur": "وزیراعلیٰ کے خلاف عدم اعتماد کی قرارداد کل ارکان کی کم از کم 20 فیصد حمایت سے آتی ہے اور اکثریت سے منظور ہوتی ہے۔"
+    },
+    {
+      "number": "Article 139",
+      "title": "Conduct of business of Provincial Government",
+      "en": "Rules of business govern allocation and transaction of provincial executive work and formal authentication of orders.",
+      "ur": "صوبائی حکومت کے قواعدِ کار محکموں کی تقسیم اور احکامات کی تصدیق کا طریقہ طے کرتے ہیں۔"
+    },
+    {
+      "number": "Article 140",
+      "title": "Advocate-General for a Province",
+      "en": "Appointed by the Governor (qualified to be a Judge of a High Court); advises the Provincial Government on legal matters and represents it in court.",
+      "ur": "گورنر ایڈووکیٹ جنرل مقرر کرتے ہیں (جو ہائی کورٹ کا جج بننے کا اہل ہو)؛ صوبائی حکومت کو قانونی مشورہ اور نمائندگی دیتے ہیں۔"
+    },
+    {
+      "number": "Article 140A",
+      "title": "Local Government",
+      "en": "Each Province shall, by law, establish a local government system and devolve political, administrative, and financial responsibility and authority to the elected representatives of the local governments; elections conducted by the Election Commission of Pakistan.",
+      "ur": "ہر صوبہ قانون کے ذریعے مقامی حکومت کا نظام قائم کرے گا اور منتخب نمائندوں کو سیاسی، انتظامی اور مالی اختیارات منتقل کرے گا؛ انتخابات الیکشن کمیشن کراتا ہے۔"
+    }
+  ]
+}
