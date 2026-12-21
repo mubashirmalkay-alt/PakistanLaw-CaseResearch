@@ -1,0 +1,60 @@
+{
+  "id": "drafting",
+  "group": "drafting",
+  "title": "4. Case & Legal Drafting (Pakistan)",
+  "shortTopics": [
+    {
+      "name": "Civil Pleadings (CPC)",
+      "en": "Core structure of a Plaint, Written Statement, rejoinder, and interlocutory applications under Order VI & VII CPC, with accurate parties, cause of action, jurisdiction, and prayer.",
+      "ur": "دیوانی دعوے (Plaint)، تحریری جواب (Written Statement) اور عبوری درخواستوں کا بنیادی ڈھانچہ، فریقین، وجہِ استدعا، دائرہ اختیار اور استدعا کے ساتھ۔"
+    },
+    {
+      "name": "Criminal Petitions & Bail",
+      "en": "Drafting pre-arrest and post-arrest bail applications (ss. 497/498 CrPC), quashment petitions, and grounds emphasizing absence of prima facie link or mala fide.",
+      "ur": "ضمانت قبل از گرفتاری و بعد از گرفتاری (CrPC)، مقدمہ خارج کرنے کی درخواستیں اور بنیادی نکات۔"
+    },
+    {
+      "name": "Constitutional Writs & Legal Notices",
+      "en": "Article 199 High Court petitions (aggrieved party, no alternate remedy, specific prayer) and statutory legal notices prior to suit or recovery.",
+      "ur": "آرٹیکل 199 کے تحت ہائی کورٹ کی رٹ پٹیشنز اور دعوے یا وصولی سے پہلے قانونی نوٹسز۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "Draft 1",
+      "title": "Plaint (Civil Suit — Order VII CPC)",
+      "en": "Heading & Court title -> Suit nature & valuation -> Parties (Plaintiff vs. Defendant) -> Facts & Cause of Action -> Jurisdiction & Limitation -> Prayer clause -> Verification & Counsel signature.",
+      "ur": "عدالت کا عنوان -> نوعیت و مالیتِ دعویٰ -> فریقین -> حقائق و وجہِ استدعا -> دائرہ اختیار و میعاد -> استدعا -> تصدیق و وکیل کے دستخط۔"
+    },
+    {
+      "number": "Draft 2",
+      "title": "Written Statement (Order VIII CPC)",
+      "en": "Preliminary objections (maintainability, limitation, jurisdiction) -> Paragraph-wise reply (specific denial, not evasive) -> Additional pleas -> Verification.",
+      "ur": "ابتدائی اعتراضات -> پیراگراف وار جواب (واضح انکار) -> اضافی دفاع -> تصدیق۔"
+    },
+    {
+      "number": "Draft 3",
+      "title": "Application for Temporary Injunction (Order XXXIX Rules 1–2)",
+      "en": "Must establish three ingredients: prima facie case, balance of convenience, and irreparable loss/injury, supported by affidavit.",
+      "ur": "عارضی حکمِ امتناعی کے لیے تین شرائط: بادی النظر کیس، سہولت کا توازن، اور ناقابلِ تلافی نقصان (حلف نامے کے ساتھ)۔"
+    },
+    {
+      "number": "Draft 4",
+      "title": "Bail Application (Section 497 / 498 CrPC)",
+      "en": "FIR details & offence sections -> Grounds (further inquiry, delay in FIR, no recovery, mala fide/rule of consistency) -> Undertaking to join trial & surety.",
+      "ur": "ایف آئی آر کی تفصیل -> ضمانت کے نکات (مزید تفتیش، تاخیر، برآمدگی نہ ہونا) -> ٹرائل میں حاضری اور ضمانت کی یقین دہانی۔"
+    },
+    {
+      "number": "Draft 5",
+      "title": "Legal Notice (Pre-Litigation)",
+      "en": "Sender/recipient details -> Factual summary & breach/demand -> Specific timeline (e.g., 15 days) -> Warning of civil/criminal/recovery proceedings.",
+      "ur": "مرسل و مرسل الیہ -> حقائق و مطالبہ -> مقررہ مہلت (مثلاً 15 دن) -> قانونی کارروائی کی تنبیہ۔"
+    },
+    {
+      "number": "Draft 6",
+      "title": "Constitutional Petition (Article 199)",
+      "en": "Memo of parties -> Brief facts -> Grounds (violation of Fundamental Rights, excess of jurisdiction, no adequate alternate remedy) -> Interim relief & final prayer.",
+      "ur": "فریقین کی فہرست -> مختصر حقائق -> بنیادی حقوق کی خلاف ورزی و دائرہ اختیار کے نکات -> عبوری و حتمی استدعا۔"
+    }
+  ]
+}
