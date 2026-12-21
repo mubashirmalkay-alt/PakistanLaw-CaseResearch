@@ -66,7 +66,7 @@
     .modal {
       background: white;
       width: 100%;
-      max-width: 600px;
+      max-width: 640px;
       max-height: 85vh;
       overflow-y: auto;
       border-radius: 12px;
@@ -272,54 +272,162 @@
     const modalUrdu = document.getElementById("modalUrdu");
     const modalPoints = document.getElementById("modalPoints");
 
-    topics.forEach(item => {
+    async function fetchJsonSafe(path) {
+      const res = await fetch(`${path}?v=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`${path} -> ${res.status}`);
+      return res.json();
+    }
+
+    async function loadCoreFourModules() {
+      const partPaths = Array.from({ length: 12 }, (_, i) =>
+        `data/constitution_part${String(i + 1).padStart(2, "0")}.json`
+      );
+
+      const [terms, llb, drafting, constitutionParts] = await Promise.all([
+        fetchJsonSafe("data/terms.json"),
+        fetchJsonSafe("data/llb.json"),
+        fetchJsonSafe("data/drafting.json"),
+        Promise.all(partPaths.map(fetchJsonSafe))
+      ]);
+
+      constitutionParts.sort((a, b) => (a.partNumber || 0) - (b.partNumber || 0));
+
+      const constitution = {
+        id: "constitution",
+        group: "constitution",
+        title: "3. Constitution of Pakistan (Parts I–XII)",
+        parts: constitutionParts,
+        shortTopics: constitutionParts.flatMap((p) => p.shortTopics || []),
+        sections: constitutionParts.flatMap((p) =>
+          (p.sections || []).map((s) => ({
+            ...s,
+            partNumber: p.partNumber,
+            partTitle: p.title
+          }))
+        )
+      };
+
+      return { terms, llb, constitution, drafting };
+    }
+
+    let coreFourCache = null;
+
+    async function getCoreFourData() {
+      if (!coreFourCache) {
+        coreFourCache = await loadCoreFourModules();
+      }
+      return coreFourCache;
+    }
+
+    function pickText(obj) {
+      if (!obj) return "";
+      if (typeof obj === "string") return obj;
+      return obj.en || obj.text || obj.desc || obj.summary || "";
+    }
+
+    function pickUrdu(obj) {
+      if (!obj) return "";
+      if (typeof obj === "string") return "";
+      return obj.ur || obj.urdu || "";
+    }
+
+    function mapModuleToModal(mod, fallbackItem) {
+      if (!mod) return fallbackItem;
+
+      const points = [];
+      let urduParts = [];
+
+      if (Array.isArray(mod.shortTopics)) {
+        mod.shortTopics.forEach((t) => {
+          const label = t.name || t.title || "";
+          const text = pickText(t);
+          const ur = pickUrdu(t);
+          if (label || text) points.push(label ? `${label}: ${text}` : text);
+          if (ur) urduParts.push(label ? `${label}: ${ur}` : ur);
+        });
+      }
+
+      if (Array.isArray(mod.sections)) {
+        mod.sections.forEach((s) => {
+          const label = [s.number, s.title].filter(Boolean).join(" — ");
+          const text = pickText(s);
+          const ur = pickUrdu(s);
+          if (label || text) points.push(label ? `${label}: ${text}` : text);
+          if (ur) urduParts.push(label ? `${label}: ${ur}` : ur);
+        });
+      }
+
+      if (Array.isArray(mod.terms)) {
+        mod.terms.forEach((t) => {
+          const label = t.term || t.title || "";
+          const text = pickText(t);
+          const ur = pickUrdu(t);
+          if (label || text) points.push(label ? `${label}: ${text}` : text);
+          if (ur) urduParts.push(label ? `${label}: ${ur}` : ur);
+        });
+      }
+
+      if (Array.isArray(mod.items)) {
+        mod.items.forEach((it) => {
+          const label = it.title || it.question || "";
+          const text = pickText(it);
+          const ur = pickUrdu(it);
+          if (label || text) points.push(label ? `${label}: ${text}` : text);
+          if (ur) urduParts.push(label ? `${label}: ${ur}` : ur);
+        });
+      }
+
+      const firstTopic = mod.shortTopics?.[0] || mod.sections?.[0] || mod.terms?.[0] || mod.items?.[0] || {};
+      const desc = mod.description || mod.desc || pickText(firstTopic) || fallbackItem.desc;
+      const urdu = urduParts.length ? urduParts.slice(0, 6).join(" | ") : (pickUrdu(firstTopic) || fallbackItem.urdu);
+
+      return {
+        title: mod.title || fallbackItem.title,
+        desc,
+        urdu,
+        points: points.length ? points : fallbackItem.points || []
+      };
+    }
+
+    topics.forEach((item, index) => {
       const card = document.createElement("div");
       card.className = "card";
       card.innerHTML = `<h3>${item.title}</h3><p>${item.subtitle}</p>`;
-      card.addEventListener("click", () => {
-        modalTitle.textContent = item.title;
-        modalDesc.textContent = item.desc;
-        modalUrdu.textContent = item.urdu;
-        modalPoints.innerHTML = item.points.map(p => `<li>${p}</li>`).join("");
+      card.addEventListener("click", async () => {
+        let viewItem = item;
+
+        if (index >= 0 && index <= 3) {
+          modalTitle.textContent = item.title;
+          modalDesc.textContent = "Loading module data...";
+          modalUrdu.textContent = "ڈیٹا لوڈ ہو رہا ہے...";
+          modalPoints.innerHTML = "";
+          overlay.classList.add("open");
+
+          try {
+            const coreData = await getCoreFourData();
+            const moduleMap = {
+              0: coreData.terms,
+              1: coreData.llb,
+              2: coreData.constitution,
+              3: coreData.drafting
+            };
+            viewItem = mapModuleToModal(moduleMap[index], item);
+          } catch (err) {
+            console.warn("Falling back to static item:", err);
+            viewItem = {
+              ...item,
+              desc: `${item.desc} (Note: Could not load JSON data — check console/file path.)`
+            };
+          }
+        }
+
+        modalTitle.textContent = viewItem.title;
+        modalDesc.textContent = viewItem.desc;
+        modalUrdu.textContent = viewItem.urdu;
+        modalPoints.innerHTML = (viewItem.points || []).map((p) => `<li>${p}</li>`).join("");
         overlay.classList.add("open");
       });
-      grid.appendChild(card);async function fetchJsonSafe(path) {
-  const res = await fetch(`${path}?v=${Date.now()}`, { cache: 'no-store' });
-  if (!res.ok) throw new Error(`${path} -> ${res.status}`);
-  return res.json();
-}
-
-async function loadCoreFourModules() {
-  const partPaths = Array.from({ length: 12 }, (_, i) =>
-    `data/constitution_part${String(i + 1).padStart(2, '0')}.json`
-  );
-
-  const [terms, llb, drafting, constitutionParts] = await Promise.all([
-    fetchJsonSafe('data/terms.json'),
-    fetchJsonSafe('data/llb.json'),
-    fetchJsonSafe('data/drafting.json'),
-    Promise.all(partPaths.map(fetchJsonSafe))
-  ]);
-
-  constitutionParts.sort((a, b) => (a.partNumber || 0) - (b.partNumber || 0));
-
-  const constitution = {
-    id: 'constitution',
-    group: 'constitution',
-    title: '3. Constitution of Pakistan (Parts I–XII)',
-    parts: constitutionParts,
-    shortTopics: constitutionParts.flatMap((p) => p.shortTopics || []),
-    sections: constitutionParts.flatMap((p) =>
-      (p.sections || []).map((s) => ({
-        ...s,
-        partNumber: p.partNumber,
-        partTitle: p.title
-      }))
-    )
-  };
-
-  return { terms, llb, constitution, drafting };
-}
+      grid.appendChild(card);
     });
 
     document.getElementById("closeModal").addEventListener("click", () => {
@@ -330,9 +438,9 @@ async function loadCoreFourModules() {
       if (e.target === overlay) overlay.classList.remove("open");
     });
 
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js');
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js");
       });
     }
   </script>
