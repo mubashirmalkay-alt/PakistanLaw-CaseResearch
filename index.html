@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,9 +7,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PakistanLaw & Case Research</title>
   <link rel="manifest" href="./manifest.json">
-  <meta name="theme-color" content="#0f5132"> 
+  <meta name="theme-color" content="#0f5132">
   <link rel="icon" type="image/svg+xml" href="./logo.svg">
-<link rel="apple-touch-icon" href="./logo.svg">
+  <link rel="apple-touch-icon" href="./logo.svg">
   <style>
     * { box-sizing: border-box; }
     body {
@@ -17,18 +18,48 @@
       background: #f4f6f9;
       color: #1a202c;
     }
-    <header>
-    <div style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;">
-      <img src="./logo.svg" alt="PK Law Logo" width="48" height="48" style="border-radius:12px;border:1px solid #d4af37;flex-shrink:0;">
-      <div style="text-align:left;">
-        <h1 style="margin:0;">PakistanLaw &amp; Case Research</h1>
-        <p style="margin:2px 0 0;">Bilingual Legal Reference App (English &amp; Urdu)</p>
-      </div>
-    </div>
-    <p style="margin-top:8px;font-size:12px;color:#f5dc82;letter-spacing:0.4px;">
-      Crafted by <strong>Mubashir Malkay</strong> • Legal Tech Initiative
-    </p>
-  </header> { margin: 0; font-size: 13px; opacity: 0.9; }
+    .app-header {
+      background: linear-gradient(135deg, #072b1c, #0f5132);
+      color: #ffffff;
+      padding: 18px 16px;
+      border-bottom: 3px solid #d4af37;
+      text-align: center;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      border: 1px solid #d4af37;
+      flex-shrink: 0;
+      background: #072b1c;
+    }
+    .brand-text {
+      text-align: left;
+    }
+    .brand-text h1 {
+      margin: 0;
+      font-size: 22px;
+      color: #ffffff;
+    }
+    .brand-text p {
+      margin: 3px 0 0;
+      font-size: 13px;
+      color: #e8f5e9;
+      opacity: 0.92;
+    }
+    .creator-credit {
+      margin: 10px 0 0;
+      font-size: 12px;
+      color: #f5dc82;
+      letter-spacing: 0.4px;
+    }
     .container {
       max-width: 960px;
       margin: 20px auto;
@@ -184,17 +215,23 @@
 </head>
 <body>
 
-  <header>
-    <h1>PakistanLaw & Case Research</h1>
-    <p>Bilingual Legal Reference App (English & Urdu)</p>
+  <header class="app-header">
+    <div class="brand-row">
+      <img src="./logo.svg" alt="PK Law Logo" class="brand-logo" width="52" height="52">
+      <div class="brand-text">
+        <h1>PakistanLaw &amp; Case Research</h1>
+        <p>Bilingual Legal Reference App (English &amp; Urdu)</p>
+      </div>
+    </div>
+    <p class="creator-credit">
+      Crafted by <strong>Mubashir Malkay</strong> • Legal Tech Initiative
+    </p>
   </header>
 
   <div class="container">
     <div class="grid" id="cardGrid"></div>
     <p class="disclaimer">
       Created &amp; Maintained by <strong>Mubashir Malkay</strong> • Educational reference only. Always verify from official gazette / court copy.
-    </p>
-      Educational reference only. Always verify from official gazette / court copy.
     </p>
   </div>
 
