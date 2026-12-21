@@ -1,0 +1,36 @@
+{
+  "id": "contract",
+  "group": "contract",
+  "title": "11. Contract Act (1872) — Principles of Contract Law",
+  "shortTopics": [
+    {
+      "name": "Formation, Consideration & Capacity",
+      "en": "Proposal, acceptance, communication, revocation, lawful consideration, free consent, and competency of contracting parties.",
+      "ur": "پیشکش، قبولیت، منسوخی، جائز معاوضہ، آزاد رضامندی اور معاہدہ کرنے کی اہلیت۔"
+    },
+    {
+      "name": "Void, Voidable & Contingent Contracts",
+      "en": "Coercion, undue influence, fraud, misrepresentation, mistake, unlawful objects, agreements in restraint, and frustration.",
+      "ur": "اکراہ، ناجائز اثر، دھوکہ، غلط بیانی، غلطی، غیر قانونی مقاصد اور معاہدے کا ناکام ہو جانا۔"
+    },
+    {
+      "name": "Performance, Breach & Special Contracts",
+      "en": "Discharge by performance, damages for breach, indemnity, guarantee, bailment, pledge, and agency.",
+      "ur": "معاہدے کی تکمیل، خلاف ورزی پر ہرجانہ، ضمانت، رہن، امانت اور ایجنسی کے اصول۔"
+    }
+  ],
+  "sections": [
+    { "number": "Section 2", "title": "Interpretative Clauses (Proposal, Acceptance, Agreement, Contract)", "en": "Defines proposal (2a), acceptance (2b), consideration (2d), agreement (2e), reciprocal promises (2f), void agreement (2g), contract (2h), and voidable contract (2i).", "ur": "پیشکش، قبولیت، معاوضہ، معاہدہ، باطل اور قابلِ ابطال معاہدے کی بنیادی تعریفات۔" },
+    { "number": "Section 10", "title": "What Agreements Are Contracts", "en": "Agreements made by free consent of competent parties, for a lawful consideration and with a lawful object, not expressly declared void.", "ur": "وہ معاہدے جو اہل فریقین کی آزاد رضامندی، جائز معاوضے اور جائز مقصد کے ساتھ ہوں۔" },
+    { "number": "Section 11–12", "title": "Competency to Contract & Sound Mind", "en": "Majority age, sound mind, and not disqualified by law; sound mind assessed by ability to understand and form rational judgment.", "ur": "بالغ ہونا، ذہنی توازن اور قانوناً نااہل نہ ہونا۔" },
+    { "number": "Section 13–19", "title": "Free Consent & Vitiating Factors", "en": "Consent is free unless caused by coercion (s. 15), undue influence (s. 16), fraud (s. 17), misrepresentation (s. 18), or mistake (ss. 20–22).", "ur": "اکراہ، ناجائز اثر، دھوکہ، غلط بیانی یا غلطی سے متاثر رضامندی معاہدے کو قابلِ ابطال یا باطل بناتی ہے۔" },
+    { "number": "Section 23–24", "title": "Lawful Consideration & Objects", "en": "Forbidden by law, defeats statutory provision, fraudulent, involves injury to person/property, or opposed to public policy is unlawful.", "ur": "قانون کے خلاف، دھوکہ دہی پر مبنی یا عوامی مفاد کے منافی مقصد غیر قانونی ہے۔" },
+    { "number": "Section 26–30", "title": "Agreements in Restraint & Wagering", "en": "Restraint of marriage, trade (with statutory exceptions), legal proceedings, uncertainty, and wagering agreements.", "ur": "نکاح، تجارت یا قانونی کارروائی پر پابندی اور مبہم/شرطیہ معاہدے۔" },
+    { "number": "Section 37–39", "title": "Obligation of Parties & Refusal to Perform", "en": "Parties must perform or offer to perform respective promises unless dispensed or excused under law.", "ur": "فریقین پر اپنے وعدے پورے کرنے کی ذمہ داری۔" },
+    { "number": "Section 56", "title": "Agreement to Do Impossible Act (Frustration)", "en": "Agreement to do an impossible act is void; contract becoming impossible or unlawful after formation becomes void.", "ur": "ناممکن کام کا معاہدہ باطل ہے؛ بعد میں ناممکن ہو جائے تو معاہدہ ختم ہو جاتا ہے۔" },
+    { "number": "Section 73–75", "title": "Compensation for Breach & Liquidated Damages", "en": "General/natural damages for breach, reasonable compensation where sum is named in contract, and party rightfully rescinding gets compensation.", "ur": "معاہدے کی خلاف ورزی پر نقصان کا معاوضہ اور طے شدہ ہرجانے کے اصول۔" },
+    { "number": "Section 124–126", "title": "Contract of Indemnity & Guarantee", "en": "Indemnity protects against loss caused by promisor/other; guarantee is promise to perform/discharge liability of third person on default.", "ur": "تلافیِ نقصان (Indemnity) اور ضمانت (Guarantee) کے معاہدے۔" },
+    { "number": "Section 148 & 172", "title": "Bailment & Pledge", "en": "Delivery of goods for specific purpose upon return/disposal (bailment); bailment as security for debt/promise (pledge).", "ur": "خاص مقصد کے لیے مال کی حوالگی (امانت) اور قرض کی ضمانت کے طور پر رہن۔" },
+    { "number": "Section 182", "title": "Agent and Principal Defined", "en": "Agent is a person employed to do any act for another or represent another in dealings with third persons.", "ur": "دوسرے کی نمائندگی یا اس کے لیے کام کرنے والا شخص ایجنٹ کہلاتا ہے۔" }
+  ]
+}
