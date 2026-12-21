@@ -283,7 +283,43 @@
         modalPoints.innerHTML = item.points.map(p => `<li>${p}</li>`).join("");
         overlay.classList.add("open");
       });
-      grid.appendChild(card);
+      grid.appendChild(card);async function fetchJsonSafe(path) {
+  const res = await fetch(`${path}?v=${Date.now()}`, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`${path} -> ${res.status}`);
+  return res.json();
+}
+
+async function loadCoreFourModules() {
+  const partPaths = Array.from({ length: 12 }, (_, i) =>
+    `data/constitution_part${String(i + 1).padStart(2, '0')}.json`
+  );
+
+  const [terms, llb, drafting, constitutionParts] = await Promise.all([
+    fetchJsonSafe('data/terms.json'),
+    fetchJsonSafe('data/llb.json'),
+    fetchJsonSafe('data/drafting.json'),
+    Promise.all(partPaths.map(fetchJsonSafe))
+  ]);
+
+  constitutionParts.sort((a, b) => (a.partNumber || 0) - (b.partNumber || 0));
+
+  const constitution = {
+    id: 'constitution',
+    group: 'constitution',
+    title: '3. Constitution of Pakistan (Parts I–XII)',
+    parts: constitutionParts,
+    shortTopics: constitutionParts.flatMap((p) => p.shortTopics || []),
+    sections: constitutionParts.flatMap((p) =>
+      (p.sections || []).map((s) => ({
+        ...s,
+        partNumber: p.partNumber,
+        partTitle: p.title
+      }))
+    )
+  };
+
+  return { terms, llb, constitution, drafting };
+}
     });
 
     document.getElementById("closeModal").addEventListener("click", () => {
