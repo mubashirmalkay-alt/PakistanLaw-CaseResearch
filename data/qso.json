@@ -1,0 +1,44 @@
+{
+  "id": "qso",
+  "group": "qso",
+  "title": "8. Qanun-e-Shahadat Order (1984) — Law of Evidence",
+  "shortTopics": [
+    {
+      "name": "Relevancy, Admissions & Confessions",
+      "en": "Facts in issue and relevant facts, res gestae, admissions, confessions before police vs. Magistrate, dying declarations, and judgments of courts.",
+      "ur": "متنازعہ اور متعلقہ حقائق، اقرار، پولیس کے سامنے اعترافِ جرم کی حدود، نزاعی بیان (Dying Declaration) اور عدالتی فیصلوں کی حیثیت۔"
+    },
+    {
+      "name": "Documentary Evidence & Exclusion of Oral Evidence",
+      "en": "Primary and secondary evidence, proof of execution, public vs. private documents, presumptions, and bar on oral varying of written contracts.",
+      "ur": "اصل اور ثانوی شہادت، دستاویز کا ثبوت، سرکاری و نجی دستاویزات، قیاسات اور تحریری معاہدے میں زبانی تبدیلی کی ممانعت۔"
+    },
+    {
+      "name": "Burden of Proof, Estoppel & Witnesses",
+      "en": "Burden of proof, alibi, estoppel, competency of witnesses (including Tazkiyah-al-Shahood), privileged communications, examination, and hostile witnesses.",
+      "ur": "بارِ ثبوت، عدمِ موجودگی کا دفاع (Alibi)، استثنائے انکار (Estoppel)، گواہوں کی اہلیت، جرح اور منحرف گواہ۔"
+    }
+  ],
+  "sections": [
+    { "number": "Article 2", "title": "Definitions (Evidence, Fact, Document, Proved)", "en": "Defines oral and documentary evidence, facts in issue, relevant facts, and standards of proved, disproved, and not proved.", "ur": "زبانی و تحریری شہادت، متنازعہ حقائق اور ثابت/غیر ثابت ہونے کی تعریفات۔" },
+    { "number": "Article 3", "title": "Who May Testify (Competency of Witnesses)", "en": "All persons are competent to testify unless court considers they are prevented from understanding questions or giving rational answers.", "ur": "ہر شخص گواہی کا اہل ہے جب تک عدالت یہ نہ سمجھے کہ وہ سوالات سمجھنے یا مناسب جواب دینے سے قاصر ہے۔" },
+    { "number": "Article 4–12", "title": "Privileged Communications & Judges/Magistrates", "en": "Protects marital communications, state affairs, official information, and professional legal advice between client and advocate.", "ur": "میاں بیوی کی بات چیت، سرکاری راز اور وکیل و مؤکل کے درمیان قانونی مشاورت کا تحفظ۔" },
+    { "number": "Article 17", "title": "Competence and Number of Witnesses", "en": "In Hudood cases governed by Islamic law; in financial/future obligations, two men or one man and two women (or as prescribed); in other matters, one man or one woman may suffice.", "ur": "حدود کے علاوہ مالی و مستقبل کے معاہدات میں دو مرد یا ایک مرد و دو عورتیں؛ دیگر معاملات میں گواہوں کے اصول۔" },
+    { "number": "Article 18–29", "title": "Relevancy of Facts & Res Gestae", "en": "Facts forming part of same transaction, occasion/cause/effect, motive/preparation/conduct, conspiracy, and facts inconsistent with fact in issue.", "ur": "ایک ہی واقعے کا حصہ حقائق، محرک، رویہ، سازش اور متنازعہ حقیقت کے منافی حقائق۔" },
+    { "number": "Article 30–36", "title": "Admissions", "en": "Statement suggesting inference as to fact in issue/relevant fact; admissible against maker or person authorized, not generally in maker's favour.", "ur": "متنازعہ یا متعلقہ حقیقت کے بارے میں اقرار، جو عموماً اقرار کرنے والے کے خلاف قابلِ قبول ہوتا ہے۔" },
+    { "number": "Article 37–43", "title": "Confessions", "en": "Confession to police officer inadmissible unless in Magistrate's presence; confession in custody barred unless recorded by Magistrate; joint trial considerations.", "ur": "پولیس کے سامنے اقبالِ جرم عموماً ناقابلِ قبول جب تک مجسٹریٹ کے سامنے ریکارڈ نہ ہو۔" },
+    { "number": "Article 46", "title": "Dying Declaration & Statements by Unavailable Persons", "en": "Statements as to cause of death or circumstances of transaction resulting in death, course of business, or against pecuniary/proprietary interest.", "ur": "موت کی وجہ یا حالات سے متعلق بیان (Dying Declaration) اور کاروباری/مالی بیانات۔" },
+    { "number": "Article 47–53", "title": "Statements Under Special Circumstances & Judgments", "en": "Entries in books of account, public records, maps/charts, and admissibility of previous judgments (in rem vs. in personam).", "ur": "کھاتہ جات، سرکاری ریکارڈ، نقشے اور سابقہ عدالتی فیصلوں کی حیثیت۔" },
+    { "number": "Article 59–65", "title": "Opinions of Experts & Character", "en": "Foreign law, science/art, handwriting, digital/finger impressions; good character generally relevant, bad character restricted.", "ur": "ماہرین کی رائے (تحریر، سائنس، فن) اور کردار سے متعلق شہادت کے اصول۔" },
+    { "number": "Article 70–78", "title": "Proof of Contents & Primary / Secondary Evidence", "en": "Contents proved by primary (original) or secondary evidence (certified copies, counterparts, oral accounts in specified cases).", "ur": "دستاویز کا ثبوت اصل (Primary) یا ثانوی (Secondary) شہادت کے ذریعے۔" },
+    { "number": "Article 79", "title": "Proof of Execution of Document Required by Law to Be Attested", "en": "Requires at least two attesting witnesses if alive, subject to process, and capable of giving evidence (subject to exceptions).", "ur": "قانوناً تصدیق شدہ دستاویز کے لیے کم از کم دو گواہوں سے ثبوت۔" },
+    { "number": "Article 84–101", "title": "Public & Private Documents and Presumptions", "en": "Distinguishes public vs. private documents, certified copies, and presumptions as to genuineness of documents over 30 years old.", "ur": "سرکاری و نجی دستاویزات، مصدقہ نقول اور 30 سال پرانی دستاویزات کے قیاسات۔" },
+    { "number": "Article 102–103", "title": "Exclusion of Oral by Documentary Evidence", "en": "Terms of contracts/grants reduced to writing cannot be proved or varied by oral evidence except under statutory provisos.", "ur": "تحریری معاہدے کی شرائط کے خلاف زبانی شہادت پیش کرنے کی ممانعت۔" },
+    { "number": "Article 114", "title": "Estoppel", "en": "Person prevented by declaration, act, or omission from denying truth of a thing he caused another to believe and act upon.", "ur": "اپنے قول یا فعل سے پیدا شدہ تاثر کے خلاف انکار سے روکنے کا اصول (Estoppel)۔" },
+    { "number": "Article 117–121", "title": "Burden of Proof", "en": "He who asserts a fact must prove it; burden in civil/criminal cases, specific exceptions, and burden of proving fact especially within knowledge.", "ur": "جو دعویٰ کرے ثبوت اسی کے ذمے؛ خاص علم میں موجود حقیقت کا ثبوت۔" },
+    { "number": "Article 129", "title": "Court May Presume Existence of Certain Facts", "en": "Discretionary presumptions from common course of natural events, human conduct, and public/private business (e.g., stolen goods).", "ur": "قدرتی واقعات اور معمول کے کاروبار کی بنیاد پر عدالت کے اختیاری قیاسات۔" },
+    { "number": "Article 130–136", "title": "Examination of Witnesses (Chief, Cross, Re-Examination)", "en": "Order of examination, leading questions, refresh memory, refreshing from contemporaneous notes, and impeachment of credit.", "ur": "گواہ کا بنیادی بیان، جرح، دوبارہ معائنہ، رہنما سوالات اور ساکھ پر اعتراض۔" },
+    { "number": "Article 150", "title": "Question Lawful in Cross-Examination (Hostile Witness)", "en": "Party may, with court permission, put questions in nature of cross-examination to its own witness who turns adverse/hostile.", "ur": "عدالت کی اجازت سے اپنے ہی منحرف گواہ پر جرح کے سوالات کرنا۔" },
+    { "number": "Article 161–164", "title": "Judge's Power & Production of Documents", "en": "Court's authority to ask questions/order production to discover truth; modern devices/electronic evidence admissibility.", "ur": "سچ تک پہنچنے کے لیے عدالت کے سوالات اور جدید آلات/الیکٹرانک شہادت۔" }
+  ]
+}
