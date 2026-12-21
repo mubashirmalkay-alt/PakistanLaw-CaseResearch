@@ -1,0 +1,58 @@
+{
+  "id": "crpc",
+  "group": "crpc",
+  "title": "7. CrPC (1898) — Code of Criminal Procedure",
+  "shortTopics": [
+    {
+      "name": "Information, Arrest & Investigation",
+      "en": "FIR registration (s. 154), police investigation powers, arrest without warrant, remand, witness statements (s. 161), confessions (s. 164), and challan (s. 173).",
+      "ur": "ایف آئی آر کا اندراج (دفعہ 154)، تفتیش، گرفتاری، ریمانڈ، بیانات (161/164) اور چالان (173)۔"
+    },
+    {
+      "name": "Cognizance, Trial & Acquittal",
+      "en": "Taking cognizance, framing of charge, examination of accused (s. 342), acquittal before judgment (ss. 249-A / 265-K), and judgment.",
+      "ur": "سماعت کا آغاز، فردِ جرم، بیانِ ملزم (دفعہ 342)، فیصلے سے پہلے بریت (249-A / 265-K) اور فیصلہ۔"
+    },
+    {
+      "name": "Bail, Appeals, Revision & Inherent Powers",
+      "en": "Post-arrest bail (s. 497), pre-arrest bail (s. 498), appeals, revisional jurisdiction, and High Court inherent powers (s. 561-A).",
+      "ur": "بعد از گرفتاری ضمانت (497)، قبل از گرفتاری ضمانت (498)، اپیل، ریویژن اور ہائی کورٹ کے اختیارات (561-A)۔"
+    }
+  ],
+  "sections": [
+    { "number": "Section 4", "title": "Definitions (Cognizable, Non-Cognizable, Bailable, Complaint)", "en": "Distinguishes cognizable vs. non-cognizable offences, bailable vs. non-bailable offences, inquiry, investigation, and judicial proceedings.", "ur": "قابلِ دست اندازی پولیس، ناقابلِ دست اندازی، قابلِ ضمانت، ناقابلِ ضمانت اور استغاثہ کی تعریفات۔" },
+    { "number": "Section 54", "title": "When Police May Arrest Without Warrant", "en": "Authorizes arrest without magistrate order/warrant in cognizable offences, credible suspicion, proclaimed offenders, or stolen property.", "ur": "وارنٹ کے بغیر گرفتاری کے حالات (قابلِ دست اندازی جرم، اشتہاری یا چوری شدہ مال)۔" },
+    { "number": "Section 61", "title": "Person Arrested Not to Be Detained More Than 24 Hours", "en": "Police cannot detain an arrested person beyond 24 hours without special magistrate order under s. 167.", "ur": "مجسٹریٹ کے حکم کے بغیر ملزم کو 24 گھنٹے سے زائد حراست میں نہیں رکھا جا سکتا۔" },
+    { "number": "Section 87–88", "title": "Proclamation & Attachment of Property of Absconder", "en": "Procedure to declare an absconding accused a proclaimed offender and attach movable/immovable property.", "ur": "مفرور ملزم کو اشتہاری قرار دینے اور اس کی جائیداد کی قرقی کا طریقہ۔" },
+    { "number": "Section 107 / 145", "title": "Security for Keeping Peace & Dispute Over Immovable Property", "en": "Preventive proceedings for breach of peace and preliminary orders regarding possession of land/water disputes.", "ur": "امن برقرار رکھنے کی ضمانت اور اراضی/قبضے کے تنازع پر عبوری حکم۔" },
+    { "number": "Section 154", "title": "First Information Report (FIR)", "en": "Information relating to commission of a cognizable offence reduced to writing, read over, signed, and entered in FIR register.", "ur": "قابلِ دست اندازی جرم کی ابتدائی اطلاع (ایف آئی آر) کا اندراج۔" },
+    { "number": "Section 155", "title": "Information in Non-Cognizable Cases & Investigation", "en": "Officer enters substance in daily diary and refers informant to Magistrate; no investigation without Magistrate order.", "ur": "ناقابلِ دست اندازی جرم میں مجسٹریٹ کے حکم کے بغیر تفتیش نہیں ہو سکتی۔" },
+    { "number": "Section 156", "title": "Police Officer's Power to Investigate Cognizable Cases", "en": "Station House Officer may investigate cognizable cases within jurisdiction without Magistrate order.", "ur": "ایس ایچ او کو قابلِ دست اندازی مقدمات میں تفتیش کا اختیار۔" },
+    { "number": "Section 161", "title": "Examination of Witnesses by Police", "en": "Investigating officer may orally examine persons acquainted with facts; statements are not signed and have limited evidentiary value.", "ur": "تفتیشی افسر کا گواہوں سے زبانی بیان لینا (دفعہ 161)۔" },
+    { "number": "Section 164", "title": "Recording of Confessions and Statements", "en": "Magistrate records voluntary confessions or statements after statutory warnings and satisfaction of voluntariness.", "ur": "مجسٹریٹ کے سامنے رضاکارانہ اقبالِ جرم یا بیان کا اندراج۔" },
+    { "number": "Section 167", "title": "Procedure When Investigation Cannot Be Completed in 24 Hours", "en": "Remand proceedings before Magistrate (physical/judicial remand) with reasons recorded in case diary.", "ur": "24 گھنٹے میں تفتیش مکمل نہ ہونے پر مجسٹریٹ کے سامنے ریمانڈ کی کارروائی۔" },
+    { "number": "Section 169 / 170", "title": "Release When Evidence Deficient / Forwarding to Magistrate", "en": "Discharge/release on bond if insufficient evidence, or forwarding accused/challan to Magistrate when evidence suffices.", "ur": "شواہد ناکافی ہوں تو رہائی، ورنہ چالان اور ملزم مجسٹریٹ کو بھیجنا۔" },
+    { "number": "Section 173", "title": "Report of Police Officer (Challan)", "en": "Final or interim investigation report submitted to court summarizing facts, witnesses, and opinion.", "ur": "تفتیش مکمل ہونے پر حتمی یا عبوری رپورٹ (چالان) عدالت میں پیش کرنا۔" },
+    { "number": "Section 190", "title": "Cognizance of Offences by Magistrates", "en": "Taking cognizance upon police report, complaint, or personal knowledge/information.", "ur": "پولیس رپورٹ، استغاثہ یا ذاتی علم کی بنیاد پر مقدمے کی سماعت کا آغاز۔" },
+    { "number": "Section 195-A", "title": "Complaint for Offences Relating to Witnesses", "en": "Special provision addressing intimidation or inducement of witnesses in criminal trials.", "ur": "گواہوں کو ڈرانے دھمکانے یا لالچ دینے سے متعلق کارروائی۔" },
+    { "number": "Section 200–203", "title": "Examination of Complainant & Dismissal of Complaint", "en": "Preliminary inquiry on private complaint and dismissal where no sufficient ground for proceeding exists.", "ur": "نجی استغاثہ پر مستغیث کا بیان اور جواز نہ ہونے پر خارج کرنا۔" },
+    { "number": "Section 221–227", "title": "Charge (Framing, Particulars & Alteration)", "en": "Specific statement of offence charged; court may alter or add to charge before judgment.", "ur": "فردِ جرم (Charge) عائد کرنا اور فیصلے سے پہلے اس میں ترمیم۔" },
+    { "number": "Section 249-A / 265-K", "title": "Power to Acquit at Any Stage", "en": "Magistrate (249-A) or Sessions/High Court (265-K) may acquit accused at any stage if charge is groundless or no probability of conviction.", "ur": "کسی بھی مرحلے پر سزا کا امکان نہ ہونے پر ملزم کو بری کرنے کا اختیار۔" },
+    { "number": "Section 288", "title": "Transfer of Statement Recorded Under Section 164", "en": "Use of previously recorded statements in trial proceedings subject to statutory conditions.", "ur": "دفعہ 164 کے تحت ریکارڈ شدہ بیان کا ٹرائل میں استعمال۔" },
+    { "number": "Section 340(2)", "title": "Accused as Competent Witness on Oath", "en": "Accused may opt to give evidence on oath in disproof of charges against him.", "ur": "ملزم اپنے دفاع میں حلف پر گواہی دے سکتا ہے۔" },
+    { "number": "Section 342", "title": "Power to Examine the Accused", "en": "Court questions accused after prosecution evidence to explain incriminating circumstances; not on oath.", "ur": "استغاثہ کی شہادت کے بعد ملزم سے وضاحت لینے کا بیان (بغیر حلف)۔" },
+    { "number": "Section 353 / 361", "title": "Recording Evidence & Interpretation to Accused", "en": "Evidence taken in presence of accused; explained in language understood by accused.", "ur": "ملزم کی موجودگی میں شہادت کا اندراج اور ترجمہ۔" },
+    { "number": "Section 366–367", "title": "Judgment (Language, Contents & Pronouncement)", "en": "Points for determination, decision, reasons, offence section, and sentence awarded.", "ur": "فیصلے کے نکات، وجوہات اور سزا کا اعلان۔" },
+    { "number": "Section 382-B", "title": "Period of Detention to Be Considered While Awarding Sentence", "en": "Court considers undertrial detention period when sentencing convict.", "ur": "سزا سناتے وقت زیرِ سماعت حراست کے عرصے کو مدنظر رکھنا۔" },
+    { "number": "Section 403", "title": "Person Once Convicted or Acquitted Not to Be Tried Again", "en": "Statutory double jeopardy bar (autrefois convict / autrefois acquit) for same offence on same facts.", "ur": "ایک ہی جرم پر دوبارہ مقدمہ نہ چلنے کا اصول (Double Jeopardy)۔" },
+    { "number": "Section 410 / 417", "title": "Appeals (Conviction & Acquittal)", "en": "Right of appeal against conviction; appeal against acquittal subject to statutory leave/conditions.", "ur": "سزا کے خلاف اپیل اور بریت کے خلاف اپیل۔" },
+    { "number": "Section 423 / 426", "title": "Appellate Powers & Suspension of Sentence Pending Appeal", "en": "Confirming, reversing, altering, or remanding; suspending execution of sentence pending appeal.", "ur": "اپیل میں سزا برقرار/تبدیل کرنا اور اپیل کے دوران سزا معطل کرنا۔" },
+    { "number": "Section 435 / 439", "title": "Revisional Powers of Sessions & High Court", "en": "Calling for record to examine correctness, legality, or propriety of proceedings/orders.", "ur": "ریکارڈ طلب کر کے احکامات کی قانونی درستی کا جائزہ۔" },
+    { "number": "Section 496", "title": "Bail in Bailable Offences", "en": "Bail is a matter of right in bailable offences upon furnishing surety or bond.", "ur": "قابلِ ضمانت جرائم میں ضمانت حق کے طور پر ملتی ہے۔" },
+    { "number": "Section 497", "title": "Bail in Non-Bailable Offences (Post-Arrest)", "en": "Discretionary bail; further inquiry rule, prohibitionary clause exceptions, sick/infirm/woman/minor considerations.", "ur": "ناقابلِ ضمانت جرائم میں گرفتاری کے بعد ضمانت (مزید تفتیش کے اصول کے ساتھ)۔" },
+    { "number": "Section 498", "title": "Pre-Arrest Bail (Protective / Anticipatory Bail)", "en": "High Court or Court of Session may grant bail before arrest upon showing mala fide, ulterior motive, or humiliation.", "ur": "بد نیتی یا بے عزتی کے خدشے پر گرفتاری سے پہلے ضمانت۔" },
+    { "number": "Section 514", "title": "Procedure on Forfeiture of Bond", "en": "Notice to accused/surety and recovery of penalty upon breach of bail/appearance bond.", "ur": "ضمانتی مچلکے کی خلاف ورزی پر جرمانے کی وصولی۔" },
+    { "number": "Section 540", "title": "Power to Summon Material Witness or Examine Person Present", "en": "Court may summon or recall any witness whose evidence appears essential to just decision.", "ur": "انصاف کے لیے ضروری گواہ کو طلب کرنے یا دوبارہ بلانے کا اختیار۔" },
+    { "number": "Section 561-A", "title": "Saving of Inherent Power of High Court", "en": "High Court may make orders to give effect to CrPC orders, prevent abuse of process, or secure ends of justice (including quashment of FIR).", "ur": "عدالتی عمل کا غلط استعمال روکنے اور انصاف کے لیے ہائی کورٹ کے اختیارات (ایف آئی آر خارج کرنا)۔" }
+  ]
+}
