@@ -1,4 +1,4 @@
-const CACHE_NAME = 'paklaw-v2';
+const CACHE_NAME = 'pak-law-pwa-v4';
 const ASSETS = [
   './',
   './index.html',
