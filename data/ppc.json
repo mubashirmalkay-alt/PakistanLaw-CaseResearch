@@ -1,0 +1,69 @@
+{
+  "id": "ppc",
+  "group": "ppc",
+  "title": "5. PPC (1860) — Pakistan Penal Code",
+  "shortTopics": [
+    {
+      "name": "General Explanations & Exceptions (Ch. II & IV)",
+      "en": "Definitions, joint liability, right of private defence, mistake of fact, and acts of minors or unsound mind.",
+      "ur": "تعریفات، مشترکہ ذمہ داری، حقِ دفاعِ خودی، غلطیِ فہمی اور نابالغ/غیر متوازن ذہن کے استثنیٰ۔"
+    },
+    {
+      "name": "Offences Affecting Life & Body (Ch. XVI)",
+      "en": "Qatl-i-Amd, Qatl-e-Shibh-i-Amd, Qatl-e-Khata, Qatl-bis-Sabab, Hurt, Itlaf-i-Udw, Shajjah, Jurh, Qisas, Diyat, Arsh, and Daman.",
+      "ur": "قتلِ عمد، قتلِ شبہِ عمد، قتلِ خطا، قتل بسبب، جرح، شجّہ، قصاص، دیت، ارش اور دامن۔"
+    },
+    {
+      "name": "Offences Against Property & Fraud (Ch. XVII & XVIII)",
+      "en": "Theft, extortion, robbery, dacoity, criminal misappropriation, breach of trust, cheating, and forgery.",
+      "ur": "سرقہ، بھتہ خوری، رہزنی، ڈکیتی، خیانتِ مجرمانہ، دھوکہ دہی اور جعل سازی۔"
+    }
+  ],
+  "sections": [
+    { "number": "Section 29", "title": "Document", "en": "Any matter expressed or described upon any substance by means of letters, figures, or marks intended to be used as evidence.", "ur": "کوئی بھی تحریر، عدد یا نشان جو شہادت کے طور پر استعمال ہو سکے۔" },
+    { "number": "Section 30", "title": "Valuable Security", "en": "A document creating, extending, transferring, restricting, extinguishing, or releasing any legal right or liability.", "ur": "ایسی دستاویز جو کسی قانونی حق یا ذمہ داری کو بنائے، منتقل کرے یا ختم کرے۔" },
+    { "number": "Section 34", "title": "Common Intention", "en": "When a criminal act is done by several persons in furtherance of common intention, each is liable as if done by him alone.", "ur": "مشترکہ نیت سے کیے گئے جرم میں ہر شریکِ جرم برابر کا ذمہ دار ہے۔" },
+    { "number": "Section 76–79", "title": "Mistake of Fact / Law", "en": "Act done by a person bound or justified by law or under bona fide mistake of fact is not an offence; ignorance of law is no excuse.", "ur": "قانون کے پابند یا نیک نیتی کی غلطی پر مبنی فعل جرم نہیں؛ قانون سے لاعلمی عذر نہیں۔" },
+    { "number": "Section 82–83", "title": "Act of Child", "en": "Nothing is an offence done by a child under 7; mature understanding required between 7 and 12 (subject to special statutes).", "ur": "7 سال سے کم عمر بچے کا فعل جرم نہیں؛ 7 سے 12 میں شعور کا جائزہ۔" },
+    { "number": "Section 84", "title": "Unsoundness of Mind", "en": "Act of a person incapable of knowing the nature or wrongfulness of the act due to unsoundness of mind.", "ur": "ذہنی عدم توازن کے باعث جرم کی نوعیت نہ سمجھنے والے شخص کا فعل۔" },
+    { "number": "Section 96–106", "title": "Right of Private Defence", "en": "Right to defend body and property against offences, extending to causing death only under statutory conditions.", "ur": "جسم اور مال کے دفاع کا حق؛ خاص حالات میں قتل تک جا سکتا ہے۔" },
+    { "number": "Section 107–109", "title": "Abetment & Punishment", "en": "Instigation, conspiracy, or intentional aid to commit an offence; abettor generally faces the offence's punishment.", "ur": "جرم پر اکسانا، سازش یا مدد؛ اکسانے والے کو عموماً وہی سزا۔" },
+    { "number": "Section 120-A / 120-B", "title": "Criminal Conspiracy", "en": "Agreement between two or more persons to do an illegal act or legal act by illegal means.", "ur": "دو یا زیادہ افراد کا غیر قانونی کام یا غلط طریقے سے کام کرنے کا معاہدہ۔" },
+    { "number": "Section 141 / 147 / 148", "title": "Unlawful Assembly & Rioting", "en": "Assembly of 5 or more persons with common unlawful object; use of force or deadly weapons aggravates punishment.", "ur": "5 یا زائد افراد کا غیر قانونی مقصد کے لیے اجتماع؛ تشدد یا ہتھیار پر سخت سزا۔" },
+    { "number": "Section 161–165", "title": "Public Servant Bribery", "en": "Taking or offering gratification other than legal remuneration in connection with official acts.", "ur": "سرکاری فرائض کے سلسلے میں رشوت لینا یا دینا۔" },
+    { "number": "Section 171-E / 171-F", "title": "Election Bribery & Undue Influence", "en": "Offences corrupting electoral processes through bribery or coercion.", "ur": "انتخابات میں رشوت یا ناجائز دباؤ ڈالنے کے جرائم۔" },
+    { "number": "Section 182", "title": "False Information to Public Servant", "en": "Giving false information intending a public servant to use lawful power to another's injury.", "ur": "سرکاری افسر کو غلط اطلاع دینا تاکہ کسی کو نقصان پہنچے۔" },
+    { "number": "Section 191–193", "title": "Giving / Fabricating False Evidence", "en": "Intentional falsehood in judicial proceedings or fabricating evidence; severe imprisonment.", "ur": "عدالتی کارروائی میں جھوٹی شہادت دینا یا ثبوت گھڑنا۔" },
+    { "number": "Section 212 / 216", "title": "Harbouring an Offender", "en": "Concealing or sheltering an offender to screen him from legal punishment.", "ur": "مجرم کو سزا سے بچانے کے لیے پناہ دینا یا چھپانا۔" },
+    { "number": "Section 268 / 290", "title": "Public Nuisance", "en": "Act causing common injury, danger, or annoyance to the public or neighbours.", "ur": "ایسا فعل جس سے عوام یا ہمسایوں کو تکلیف یا خطرہ ہو۔" },
+    { "number": "Section 295 / 295-A / 295-B / 295-C", "title": "Offences Relating to Religion", "en": "Defiling places of worship, deliberate outrage of religious feelings, desecration of Holy Quran, and derogatory remarks.", "ur": "عبادت گاہ کی بے حرمتی، مذہبی جذبات کو ٹھیس، قرآن پاک کی بے ادبی اور توہین سے متعلق دفعات۔" },
+    { "number": "Section 299 / 300", "title": "Qatl & Qatl-i-Amd", "en": "Causing death of a human being; Qatl-i-Amd is intentional death or death by act imminently dangerous.", "ur": "انسان کو ہلاک کرنا؛ ارادے یا یقینی خطرے کے فعل سے قتلِ عمد۔" },
+    { "number": "Section 302", "title": "Punishment of Qatl-i-Amd", "en": "Qisas, death (Ta'zir), imprisonment for life (Ta'zir), or up to 25 years where Qisas is not enforceable.", "ur": "قتلِ عمد کی سزا: قصاص، سزائے موت، عمر قید یا 25 سال تک قید۔" },
+    { "number": "Section 315 / 316", "title": "Qatl-e-Shibh-i-Amd", "en": "Causing death by an act intended to harm a person or thing, not to cause death; Diyat plus up to 14 years.", "ur": "قتل نہ کرنے کے ارادے سے چوٹ لگا کر موت؛ دیت اور 14 سال تک قید۔" },
+    { "number": "Section 318 / 319", "title": "Qatl-e-Khata", "en": "Causing death without intention by mistake of fact or rash/negligent act; Diyat plus imprisonment in rash driving.", "ur": "بغیر ارادے کے غلطی یا لاپرواہی سے قتل؛ دیت اور قید۔" },
+    { "number": "Section 321 / 322", "title": "Qatl-bis-Sabab", "en": "Causing death indirectly via an unlawful act not amounting to other Qatl categories; liable to Diyat.", "ur": "غیر قانونی فعل کے ذریعے بالواسطہ موت؛ دیت واجب۔" },
+    { "number": "Section 332–336", "title": "Hurt Categories (Itlaf & Shajjah)", "en": "Itlaf-i-Udw (severing organ), Itlaf-i-Salahiyat-i-Udw (impairing function), Shajjah (head/face wounds).", "ur": "عضو ضائع کرنا، عضو کی صلاحیت ختم کرنا اور سر/چہرے کے زخم (شجّہ)۔" },
+    { "number": "Section 337 / 337-A to 337-F", "title": "Jurh & Damani Injuries", "en": "Bodily injuries other than Shajjah, classified by depth and healing, carrying Arsh or Daman.", "ur": "شجّہ کے علاوہ جسم کے زخم، ارش یا دامن کے ساتھ۔" },
+    { "number": "Section 337-H / 337-J", "title": "Hurt by Rash Act / Administering Poison", "en": "Causing hurt by rash/negligent act or administering stupefying/poisonous substance.", "ur": "لاپرواہی سے چوٹ پہنچانا یا نشہ آور/زہریلی شے پلانا۔" },
+    { "number": "Section 351–354", "title": "Assault & Criminal Force", "en": "Gesture/preparation causing apprehension of force; s. 354 covers assault/criminal force to outrage modesty.", "ur": "حملے کا اشارہ یا طاقت کا استعمال؛ دفعہ 354 عصمت دری کی نیت سے حملہ۔" },
+    { "number": "Section 363–365", "title": "Kidnapping & Abduction", "en": "Taking a minor from lawful guardianship (kidnapping) or compelling movement by force/deceit (abduction).", "ur": "نابالغ کو سرپرست سے الگ کرنا (اغوا) یا زبردستی/دھوکے سے لے جانا۔" },
+    { "number": "Section 375 / 376", "title": "Rape & Punishment", "en": "Sexual intercourse against will, without consent, or under statutory conditions; severe imprisonment or death.", "ur": "مرضی یا رضامندی کے بغیر جنسی زیادتی؛ سخت قید یا سزائے موت۔" },
+    { "number": "Section 378 / 379", "title": "Theft", "en": "Dishonestly moving movable property out of possession without consent; up to 3 years imprisonment, fine, or both.", "ur": "بغیر رضامندی منقولہ مال بے ایمانی سے ہٹانا؛ 3 سال تک قید۔" },
+    { "number": "Section 383 / 384", "title": "Extortion", "en": "Putting a person in fear of injury to dishonestly induce delivery of property or security.", "ur": "نقصان کے خوف میں ڈال کر مال یا دستاویز وصول کرنا (بھتہ)۔" },
+    { "number": "Section 390 / 392", "title": "Robbery", "en": "Theft or extortion accompanied by fear of instant death, hurt, or wrongful restraint; up to 10–14 years.", "ur": "فوری موت، چوٹ یا روک ٹوک کے خوف کے ساتھ سرقہ/بھتہ (رہزنی)۔" },
+    { "number": "Section 391 / 395", "title": "Dacoity", "en": "Robbery committed conjointly by 5 or more persons; imprisonment for life or rigorous imprisonment.", "ur": "5 یا زائد افراد کی مل کر رہزنی (ڈکیتی)؛ عمر قید یا سخت قید۔" },
+    { "number": "Section 403 / 404", "title": "Dishonest Misappropriation", "en": "Appropriating or converting movable property to one's own use dishonestly.", "ur": "منقولہ مال کو بے ایمانی سے اپنے استعمال میں لانا۔" },
+    { "number": "Section 405 / 406", "title": "Criminal Breach of Trust", "en": "Dishonest use or disposal of entrusted property; s. 406 punishable up to 7 years imprisonment.", "ur": "امانت میں خیانت؛ دفعہ 406 کے تحت 7 سال تک قید۔" },
+    { "number": "Section 411", "title": "Dishonestly Receiving Stolen Property", "en": "Retaining or receiving property known or having reason to believe to be stolen.", "ur": "چوری شدہ مال کو علم یا شک کے باوجود رکھنا یا لینا۔" },
+    { "number": "Section 415 / 420", "title": "Cheating & Dishonest Delivery", "en": "Deceiving to induce delivery of property or alteration of security; s. 420 up to 7 years and fine.", "ur": "دھوکہ دے کر مال یا دستاویز حاصل کرنا؛ دفعہ 420 میں 7 سال تک قید۔" },
+    { "number": "Section 425 / 427", "title": "Mischief", "en": "Causing destruction or diminution in value of property; s. 427 covers damage of Rs. 50 or more.", "ur": "مال کو نقصان پہنچانا یا اس کی قدر کم کرنا۔" },
+    { "number": "Section 441 / 447 / 448", "title": "Criminal Trespass & House-Trespass", "en": "Entering property to commit offence or intimidate; entering a building used as human dwelling.", "ur": "جرم یا دھمکی کے ارادے سے کسی کی ملکیت یا گھر میں داخل ہونا۔" },
+    { "number": "Section 463 / 464 / 468 / 471", "title": "Forgery & Using Forged Document", "en": "Making false documents with intent to cause damage or fraud; forgery for cheating; using as genuine.", "ur": "نقصان یا دھوکے کے لیے جعلی دستاویز بنانا یا اسے اصلی ظاہر کر کے چلانا۔" },
+    { "number": "Section 489-F", "title": "Dishonestly Issuing a Cheque", "en": "Issuing a cheque dishonestly towards repayment of loan or fulfilment of obligation; up to 3 years.", "ur": "قرض یا ذمہ داری کی ادائیگی کے لیے بد نیتی سے چیک دینا؛ 3 سال تک قید۔" },
+    { "number": "Section 496-A / 496-B / 496-C", "title": "Marriage & Fornication Offences", "en": "Enticing/taking away woman with criminal intent, fornication, and false accusation of Zina.", "ur": "بد نیتی سے عورت کو لے جانا، زنا بالرضا اور جھوٹا الزام۔" },
+    { "number": "Section 499 / 500", "title": "Defamation", "en": "Imputing anything harming reputation by words, signs, or visible representations.", "ur": "الفاظ، اشاروں یا تحریر سے کسی کی عزت و شہرت کو نقصان پہنچانا۔" },
+    { "number": "Section 506", "title": "Criminal Intimidation", "en": "Threatening injury to person, reputation, or property; enhanced penalty for death/grievous hurt threats.", "ur": "جان، عزت یا مال کو نقصان پہنچانے کی دھمکی۔" },
+    { "number": "Section 509", "title": "Insulting Modesty / Harassment", "en": "Words, gestures, or acts intruding on privacy or insulting modesty of a woman.", "ur": "عورت کی عزتِ نفس یا رازداری میں مداخلت کرنے والے الفاظ یا افعال۔" },
+    { "number": "Section 511", "title": "Attempt to Commit Offences", "en": "Attempting an offence punishable with imprisonment/transportation where no express provision exists.", "ur": "ایسے جرم کی کوشش جس کی الگ سزا مقرر نہ ہو۔" }
+  ]
+}
