@@ -1,0 +1,57 @@
+{
+  "id": "cpc",
+  "group": "cpc",
+  "title": "6. CPC (1908) — Code of Civil Procedure",
+  "shortTopics": [
+    {
+      "name": "Jurisdiction, Res Judicata & Bars to Suit",
+      "en": "Civil court jurisdiction, pecuniary/territorial limits, stay of suit (s. 10), res judicata (s. 11), and bar to fresh suit (s. 12).",
+      "ur": "دیوانی عدالت کا دائرہ اختیار، مقدمہ روکنا (دفعہ 10)، رس جوڈیکاٹا (دفعہ 11) اور نیا دعویٰ روکنے کے اصول۔"
+    },
+    {
+      "name": "Pleadings, Parties & Interim Relief",
+      "en": "Plaint, written statement, amendment of pleadings, joinder/misjoinder, temporary injunctions, attachment, and receivers.",
+      "ur": "دعویٰ، تحریری جواب، ترمیمِ دعویٰ، عارضی حکمِ امتناعی (Stay Order)، قرقی اور رسیور۔"
+    },
+    {
+      "name": "Decrees, Execution, Appeals & Revision",
+      "en": "Judgment and decree, execution proceedings, appeals from decrees/orders, review, and High Court revisional jurisdiction.",
+      "ur": "فیصلہ و ڈگری، عملدرآمدِ ڈگری، اپیل، نظرِ ثانی (Review) اور ہائی کورٹ کی ریویژن۔"
+    }
+  ],
+  "sections": [
+    { "number": "Section 9", "title": "Courts to Try All Civil Suits Unless Barred", "en": "Civil courts have jurisdiction over all suits of a civil nature except those expressly or impliedly barred.", "ur": "دیوانی عدالتیں تمام دیوانی نوعیت کے مقدمات سن سکتی ہیں جب تک قانوناً منع نہ ہوں۔" },
+    { "number": "Section 10", "title": "Stay of Suit (Res Sub Judice)", "en": "Court shall not proceed with a suit where the matter in issue is directly and substantially in issue in a previously instituted suit.", "ur": "جہاں وہی تنازع پہلے سے دائر مقدمے میں زیرِ سماعت ہو، نیا مقدمہ روک دیا جاتا ہے۔" },
+    { "number": "Section 11", "title": "Res Judicata", "en": "Bars re-litigating an issue or suit already heard and finally decided by a competent court between the same parties.", "ur": "مجاز عدالت سے پہلے ہی حتمی طے شدہ معاملے پر دوبارہ مقدمہ نہیں ہو سکتا۔" },
+    { "number": "Section 12(2)", "title": "Bar to Further Suit & Challenge on Fraud/Lack of Jurisdiction", "en": "Party may apply to the court that passed the final judgment/order to set it aside on grounds of fraud, misrepresentation, or lack of jurisdiction.", "ur": "فراڈ، غلط بیانی یا عدمِ اختیار کی بنیاد پر حتمی فیصلے/ڈگری کو منسوخ کرانے کی درخواست۔" },
+    { "number": "Section 15–20", "title": "Pecuniary & Territorial Jurisdiction", "en": "Suits instituted in lowest grade court competent to try; territorial rules for immovable property, compensation, and defendant's residence.", "ur": "مالیت اور علاقائی حدود کے مطابق مناسب دیوانی عدالت میں دعویٰ دائر کرنا۔" },
+    { "number": "Section 24", "title": "General Power of Transfer & Withdrawal", "en": "High Court or District Court may transfer or withdraw suits, appeals, or proceedings at any stage.", "ur": "ہائی کورٹ یا ڈسٹرکٹ کورٹ کسی بھی مرحلے پر مقدمہ یا اپیل منتقل کر سکتی ہے۔" },
+    { "number": "Section 35 / 35-A", "title": "Costs & Compensatory Costs", "en": "Discretion of court to award costs and special compensatory costs for false or vexatious claims/defences.", "ur": "عدالت کے اخراجات اور جھوٹے یا تنگ کرنے والے دعوے/دفاع پر ہرجانہ۔" },
+    { "number": "Section 47", "title": "Questions to Be Determined by Executing Court", "en": "All questions arising between parties to the suit relating to execution, discharge, or satisfaction of decree.", "ur": "ڈگری کے عملدرآمد یا تکمیل سے متعلق سوالات ایگزیکیوٹنگ کورٹ طے کرتی ہے۔" },
+    { "number": "Section 75–78", "title": "Commissions", "en": "Power to issue commissions to examine witnesses, make local investigations, examine accounts, or partition property.", "ur": "گواہوں کے بیان، مقامی معائنے یا جائیداد کی تقسیم کے لیے کمیشن مقرر کرنا۔" },
+    { "number": "Section 80", "title": "Notice Before Suit Against Government", "en": "Statutory prior notice requirement before instituting a suit against federal/provincial government or public officer (subject to exceptions).", "ur": "حکومت یا سرکاری افسر کے خلاف دعوے سے پہلے قانونی نوٹس۔" },
+    { "number": "Section 94–95", "title": "Supplemental Proceedings & Compensation", "en": "Arrest before judgment, attachment before judgment, temporary injunctions, receivers, and compensation for insufficient grounds.", "ur": "فیصلے سے پہلے گرفتاری/قرقی، عبوری حکمِ امتناعی اور رسیور کی تقرری۔" },
+    { "number": "Section 96", "title": "Appeal from Original Decree", "en": "Appeal lies from every decree passed by any court exercising original jurisdiction unless barred.", "ur": "اصل ڈگری کے خلاف اپیل کا حق (جب تک قانوناً روکا نہ گیا ہو)۔" },
+    { "number": "Section 100", "title": "Second Appeal", "en": "Appeal to High Court on substantial questions of law in applicable decrees.", "ur": "قانونی سوالات پر ہائی کورٹ میں دوسری اپیل۔" },
+    { "number": "Section 104 / Order 43", "title": "Appeals from Orders", "en": "Lists appealable interlocutory/procedural orders such as injunctions, receivers, and remand orders.", "ur": "قابلِ اپیل عبوری احکامات کی فہرست (جیسے انجکشن یا رسیور کے احکام)۔" },
+    { "number": "Section 114 / Order 47", "title": "Review", "en": "Review of decree/order on discovery of new important evidence, error apparent on face of record, or sufficient reason.", "ur": "نئے ثبوت یا ریکارڈ پر واضح غلطی کی بنا پر نظرِ ثانی (Review)۔" },
+    { "number": "Section 115", "title": "Revision", "en": "High Court/District Court revisional power where subordinate court exercises jurisdiction not vested, fails to exercise, or acts illegally/with material irregularity.", "ur": "ماتحت عدالت کے دائرہ اختیار یا قانونی غلطی پر ریویژن کا اختیار۔" },
+    { "number": "Section 148 / 149", "title": "Enlargement of Time & Court Fees", "en": "Power to enlarge period fixed/granted by court and make up deficiency in court fees.", "ur": "مقررہ مہلت میں توسیع اور کورٹ فیس کی کمی پوری کرنے کا اختیار۔" },
+    { "number": "Section 151", "title": "Inherent Powers of Court", "en": "Saves power to make orders necessary for ends of justice or to prevent abuse of court process.", "ur": "انصاف کے تقاضوں اور عدالتی عمل کے غلط استعمال کو روکنے کے لیے ذاتی اختیارات۔" },
+    { "number": "Order I", "title": "Parties to Suits (Joinder, Misjoinder, Representative Suit)", "en": "Who may be joined as plaintiffs/defendants; Order I Rule 8 governs representative suits on behalf of numerous persons.", "ur": "مدعی و مدعا علیہ کی شمولیت اور نمائندہ دعویٰ (Rule 8)۔" },
+    { "number": "Order II", "title": "Frame of Suit & Relinquishment", "en": "Suit to include whole claim; Order II Rule 2 bars omitting part of claim without leave.", "ur": "دعوے کی ترتیب اور دعوے کا حصہ چھوڑ دینے پر پابندی (Rule 2)۔" },
+    { "number": "Order V", "title": "Issue & Service of Summons", "en": "Personal service, substituted service, and electronic/registered modes to notify defendant.", "ur": "سمن کا اجراء اور تعمیل (ذاتی، متبادل یا رجسٹرڈ طریقے سے)۔" },
+    { "number": "Order VI", "title": "Pleadings Generally & Amendment", "en": "Material facts, signed/verified pleadings; Order VI Rule 17 permits necessary amendments.", "ur": "عرضداشت و تحریری جواب کے اصول اور ترمیم (Rule 17)۔" },
+    { "number": "Order VII", "title": "Plaint & Rejection (Rule 11)", "en": "Mandatory particulars of plaint; Rule 11 grounds for rejection (no cause of action, undervalued, barred by law, etc.).", "ur": "دعوے کی شرائط اور رول 11 کے تحت دعویٰ خارج کرنے کی وجوہات۔" },
+    { "number": "Order VIII", "title": "Written Statement, Set-Off & Counter-Claim", "en": "Defendant's reply, specific denial, equitable/legal set-off, and consequence of non-filing.", "ur": "تحریری جواب، واضح انکار، سیٹ آف اور عدمِ پیشی کے نتائج۔" },
+    { "number": "Order IX", "title": "Appearance of Parties & Ex-Parte Proceedings", "en": "Dismissal for non-prosecution, ex-parte decree, and setting aside ex-parte decree under Rule 13.", "ur": "عدمِ پیروی پر خارج، یکطرفہ ڈگری اور رول 13 کے تحت منسوخی۔" },
+    { "number": "Order X", "title": "Examination of Parties by Court", "en": "Ascertaining admissions/denials and framing issues at early hearing.", "ur": "ابتدائی سماعت میں فریقین سے اقرار و انکار کی تصدیق۔" },
+    { "number": "Order XIV", "title": "Settlement of Issues", "en": "Framing issues of fact and law upon which parties are at variance.", "ur": "متنازعہ حقائق اور قانونی نکات (Issues) مرتب کرنا۔" },
+    { "number": "Order XVII", "title": "Adjournments", "en": "Granting adjournments on sufficient cause and consequences of party's failure to produce evidence.", "ur": "مناسب وجہ پر سماعت کا التواء اور شہادت نہ دینے کے نتائج۔" },
+    { "number": "Order XVIII", "title": "Hearing of Suit & Examination of Witnesses", "en": "Right to begin, examination-in-chief, cross-examination, and re-examination.", "ur": "مقدمے کی سماعت، جرح اور گواہوں کے بیانات۔" },
+    { "number": "Order XX", "title": "Judgment & Decree", "en": "Pronouncement of judgment, contents, and preparation of decree.", "ur": "فیصلہ سنانا، اس کے اجزاء اور ڈگری کی تیاری۔" },
+    { "number": "Order XXI", "title": "Execution of Decrees & Orders", "en": "Attachment and sale of property, arrest/detention in civil prison, objections (Rule 103), and delivery of possession.", "ur": "ڈگری کا عملدرآمد، جائیداد کی قرقی/نیلامی اور قبضے کی حوالگی۔" },
+    { "number": "Order XXXIX", "title": "Temporary Injunctions & Interlocutory Orders", "en": "Rules 1–2 govern stay orders on prima facie case, balance of convenience, and irreparable loss; Rule 2-A covers disobedience.", "ur": "عارضی حکمِ امتناعی (Stay Order) کی شرائط اور خلاف ورزی پر کارروائی۔" },
+    { "number": "Order XLI", "title": "Appeals from Original Decrees", "en": "Memorandum of appeal, stay of execution pending appeal, powers of appellate court, and remand.", "ur": "اصل ڈگری کی اپیل، اپیل کے دوران عملدرآمد کی معطلی اور ریمانڈ۔" }
+  ]
+}
