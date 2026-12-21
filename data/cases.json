@@ -1,0 +1,78 @@
+{
+  "id": "cases",
+  "group": "cases",
+  "title": "10. Case Research — Law Reports & Citations",
+  "shortTopics": [
+    {
+      "name": "Pakistani Law Reporters & Abbreviations",
+      "en": "How to decode PLD, SCMR, CLC, PCrLJ, YLR, MLD, PTD, and PLC citations across Supreme Court, High Courts, and tribunals.",
+      "ur": "سپریم کورٹ، ہائی کورٹس اور ٹریبونلز کے فیصلوں کے مخففات (PLD، SCMR، CLC، PCrLJ، YLR، MLD وغیرہ) سمجھنے کا طریقہ۔"
+    },
+    {
+      "name": "Reading Judgments: Ratio vs. Obiter",
+      "en": "Distinguishing binding ratio decidendi from persuasive obiter dicta, facts, issues, arguments, and holding.",
+      "ur": "فیصلے میں بنیادی قانونی اصول (Ratio Decidendi) اور ضمنی رائے (Obiter Dicta) میں فرق۔"
+    },
+    {
+      "name": "Research Workflow for Exams & Courts",
+      "en": "Searching by statute/section, checking subsequent overruled/distinguished status, and pinpointing exact paragraph citations.",
+      "ur": "قانون یا دفعہ کے مطابق کیس تلاش کرنا، بعد کے فیصلوں میں اس کی حیثیت چیک کرنا اور درست حوالہ دینا۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "PLD",
+      "title": "Pakistan Legal Decisions",
+      "en": "Flagship reporter covering Supreme Court, Federal Shariat Court, High Courts, and selected foreign/privy council precedents.",
+      "ur": "پاکستان کا قدیم اور بنیادی قانونی رسالہ جس میں سپریم کورٹ، وفاقی شرعی عدالت اور ہائی کورٹس کے فیصلے شائع ہوتے ہیں۔"
+    },
+    {
+      "number": "SCMR",
+      "title": "Supreme Court Monthly Review",
+      "en": "Dedicated reporter for Supreme Court of Pakistan judgments, constitutional petitions, appeals, and review orders.",
+      "ur": "سپریم کورٹ آف پاکستان کے فیصلوں، آئینی درخواستوں اور اپیلوں کے لیے مخصوص رسالہ۔"
+    },
+    {
+      "number": "CLC",
+      "title": "Civil Law Cases",
+      "en": "Focuses on civil litigation, property, tenancy, contract, family, and commercial disputes before High Courts.",
+      "ur": "دیوانی مقدمات، جائیداد، کرایہ داری، معاہدوں اور خاندانی تنازعات کے فیصلوں کا رسالہ۔"
+    },
+    {
+      "number": "PCrLJ",
+      "title": "Pakistan Criminal Law Journal",
+      "en": "Covers criminal appeals, bail orders, quashment petitions, trials, and evidentiary rulings.",
+      "ur": "فوجداری اپیلوں، ضمانتوں، ایف آئی آر خارج کرنے اور شواہد سے متعلق فیصلوں کا رسالہ۔"
+    },
+    {
+      "number": "YLR",
+      "title": "Yearly Law Reporter",
+      "en": "Compiles High Court judgments across civil, criminal, revenue, and writ jurisdictions.",
+      "ur": "ہائی کورٹس کے دیوانی، فوجداری، ریونیو اور رٹ فیصلوں کا مجموعہ۔"
+    },
+    {
+      "number": "MLD",
+      "title": "Monthly Law Digest",
+      "en": "Supplementary reporter featuring notable High Court and appellate rulings.",
+      "ur": "ہائی کورٹس اور اپیلیٹ عدالتوں کے اہم فیصلوں کا رسالہ۔"
+    },
+    {
+      "number": "PTD",
+      "title": "Pakistan Tax Decisions",
+      "en": "Specializes in income tax, sales tax, customs, and appellate tribunal rulings.",
+      "ur": "انکم ٹیکس، سیلز ٹیکس، کسٹمز اور ٹیکس ٹریبونل کے فیصلوں کا رسالہ۔"
+    },
+    {
+      "number": "PLC",
+      "title": "Pakistan Labour Cases",
+      "en": "Covers service matters, labour courts, industrial relations, and civil service tribunals.",
+      "ur": "ملازمت، لیبر کورٹس اور سروس ٹریبونلز سے متعلق فیصلوں کا رسالہ۔"
+    },
+    {
+      "number": "Citation Format",
+      "title": "How to Write a Complete Citation",
+      "en": "Example: 2024 SCMR 123 or PLD 2023 Lahore 45 — Year, Reporter, Volume/Court (where applicable), Starting Page, and pinpoint paragraph.",
+      "ur": "مثال: 2024 SCMR 123 یا PLD 2023 Lahore 45 — سال، رسالے کا نام، عدالت اور صفحہ نمبر۔"
+    }
+  ]
+}
