@@ -1,0 +1,90 @@
+{
+  "id": "family",
+  "group": "family",
+  "title": "9. Family Law — Pakistan Family Statutes",
+  "shortTopics": [
+    {
+      "name": "Marriage, Dower & Maintenance",
+      "en": "Registration of Nikah, Nikahnama columns, Haq Mehr (prompt and deferred), and wife/children maintenance obligations.",
+      "ur": "نکاح کی رجسٹریشن، نکاح نامہ، حق مہر (معجل و مؤجل)، اور بیوی و بچوں کا نان نفقہ۔"
+    },
+    {
+      "name": "Divorce, Talaq Notice & Khula",
+      "en": "Procedure for Talaq notice to Arbitration Council, 90-day iddat period, reconciliation, and judicial dissolution via Khula.",
+      "ur": "طلاق کا نوٹس، ثالثی کونسل، 90 دن کی عدت، صلح کی کوشش اور خلع کے ذریعے تنسیخِ نکاح۔"
+    },
+    {
+      "name": "Custody (Hizanat), Guardianship & Court Procedure",
+      "en": "Welfare of the minor principle, mother's Hizanat rights, father's guardianship, and summary/expedited Family Court proceedings.",
+      "ur": "بچے کی بہبود کا اصول، ماں کا حقِ حضانت، باپ کی ولایت اور فیملی کورٹ کا طریقہ کار۔"
+    }
+  ],
+  "sections": [
+    {
+      "number": "MFLO s. 5",
+      "title": "Registration of Marriages (Muslim Family Laws Ordinance, 1961)",
+      "en": "Every marriage solemnized under Muslim law must be registered by a Nikah Registrar licensed by Union Council; failure carries penalty, though validity is examined on facts.",
+      "ur": "مسلم قانون کے تحت ہر نکاح کا یونین کونسل سے لائسنس یافتہ نکاح رجسٹرار کے ذریعے اندراج۔"
+    },
+    {
+      "number": "MFLO s. 6",
+      "title": "Polygamy & Prior Permission of Arbitration Council",
+      "en": "During subsistence of an existing marriage, contracting another marriage requires written permission of Arbitration Council after notice to existing wife(s).",
+      "ur": "موجودہ نکاح کے ہوتے ہوئے دوسرے نکاح کے لیے موجودہ بیوی کو نوٹس اور ثالثی کونسل کی تحریری اجازت۔"
+    },
+    {
+      "number": "MFLO s. 7",
+      "title": "Talaq Notice & Effectiveness After 90 Days",
+      "en": "Husband pronouncing Talaq must send written notice to Chairman Union Council and copy to wife; Arbitration Council constitutes reconciliation body; ineffective until 90 days expire.",
+      "ur": "طلاق کے بعد چیئرمین یونین کونسل کو تحریری نوٹس اور بیوی کو نقل؛ 90 دن مکمل ہونے تک طلاق مؤثر نہیں ہوتی۔"
+    },
+    {
+      "number": "MFLO s. 8",
+      "title": "Dissolution of Marriage Otherwise Than by Talaq",
+      "en": "Applies reconciliation and 90-day notice procedure where right to pronounce Talaq is delegated (Tafweez-e-Talaq) or mutually agreed.",
+      "ur": "تفویضِ طلاق یا باہمی رضامندی سے علیحدگی کی صورت میں بھی نوٹس اور صلح کا طریقہ۔"
+    },
+    {
+      "number": "MFLO s. 9",
+      "title": "Maintenance",
+      "en": "If husband fails to maintain wife properly, or one of several wives is not maintained equitably, wife may apply to Arbitration Council for certificate specifying amount.",
+      "ur": "نان نفقہ کی عدم ادائیگی پر بیوی ثالثی کونسل سے سرٹیفکیٹ کے لیے درخواست دے سکتی ہے۔"
+    },
+    {
+      "number": "MFLO s. 10",
+      "title": "Dower (Haq Mehr)",
+      "en": "Where no details about mode of payment are specified in Nikahnama, entire dower is presumed payable on demand.",
+      "ur": "اگر نکاح نامہ میں ادائیگی کا طریقہ واضح نہ ہو تو پورا حق مہر مطالبے پر واجب الادا سمجھا جاتا ہے۔"
+    },
+    {
+      "number": "FCA s. 5 & Schedule",
+      "title": "Exclusive Jurisdiction of Family Courts (Family Courts Act, 1964)",
+      "en": "Covers dissolution of marriage (including Khula), dower, maintenance, restitution of conjugal rights, custody of children, and dowry articles.",
+      "ur": "تنسیخِ نکاح (بشمول خلع)، حق مہر، نان نفقہ، حقوقِ زوجیت کی بحالی، حضانت اور جہیز کے مقدمات۔"
+    },
+    {
+      "number": "FCA s. 10 & 12",
+      "title": "Pre-Trial, Post-Trial Reconciliation & Disposal",
+      "en": "Mandatory reconciliation attempts at pre-trial and post-trial stages; court can grant Khula upon wife's statement of hatred/incompatibility.",
+      "ur": "مقدمے سے پہلے اور بعد صلح کی کوشش؛ ناپسندیدگی کے بیان پر خلع کی ڈگری۔"
+    },
+    {
+      "number": "FCA s. 14",
+      "title": "Appeals in Family Matters",
+      "en": "Appeal generally lies to District Court / High Court within prescribed period against Family Court decisions (subject to statutory bars such as certain maintenance/interim orders).",
+      "ur": "فیملی کورٹ کے فیصلوں کے خلاف مقررہ مدت میں اپیل کا طریقہ۔"
+    },
+    {
+      "number": "DMMA s. 2",
+      "title": "Grounds for Dissolution (Dissolution of Muslim Marriages Act, 1939)",
+      "en": "Whereabouts of husband unknown for 4 years, failure to maintain for 2 years, imprisonment for 7 years, failure in marital obligations for 3 years, impotence, cruelty, etc.",
+      "ur": "شوہر کا 4 سال لاپتہ ہونا، 2 سال نان نفقہ نہ دینا، 7 سال قید، ظلم یا نامردی کی بنا پر تنسیخِ نکاح۔"
+    },
+    {
+      "number": "GWA s. 7, 17 & 25",
+      "title": "Custody & Welfare of Minor (Guardians and Wards Act, 1890)",
+      "en": "Paramount consideration is welfare of the minor; age, sex, religion, character, and wishes of child (when mature) are weighed alongside personal law rules.",
+      "ur": "بچے کی بہبود سب سے اہم اصول ہے؛ عمر، جنس، کردار اور ذاتی قانون کو مدنظر رکھا جاتا ہے۔"
+    }
+  ]
+}
