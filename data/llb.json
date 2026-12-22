@@ -1,88 +1,33 @@
 {
-  "id": "llb",
   "title": "2. LLB Study & Quiz",
   "shortTopics": [
     {
-      "name": "5-Year LLB Core Subjects Overview",
-      "en": "A structured LLB degree combines foundational theory (Jurisprudence, Constitutional Law), substantive codes (PPC, Contract Act), procedural laws (CPC, CrPC), evidence (Qanun-e-Shahadat), drafting, and alternative dispute resolution.",
-      "ur": "پانچ سالہ ایل ایل بی میں بنیادی نظریات (اصولِ قانون، آئینی قانون)، موضوعاتی قوانین (تعزیراتِ پاکستان، قانونِ معاہدہ)، طریقہ کار (ضابطہ دیوانی و فوجداری)، شہادت، ڈرافٹنگ اور متبادل حلِ تنازعات شامل ہیں۔"
-    },
-    {
-      "name": "IRAC Method for Problem Questions",
-      "en": "Structure legal problem answers as Issue (exact legal question), Rule (relevant statute/article/maxim), Application (apply rule to the facts of the problem), and Conclusion (clear outcome and relief).",
-      "ur": "قانونی سوالات کے جوابات کو آئی آر اے سی (Issue, Rule, Application, Conclusion) کے مطابق لکھیں: پہلے مسئلہ، پھر متعلقہ دفعہ/اصول، پھر واقعات پر اطلاق، اور آخر میں حتمی نتیجہ۔"
-    },
-    {
-      "name": "20-Mark Exam Answer Blueprint",
-      "en": "Start with a crisp definition and historical context, break headings into statutory ingredients, cite relevant precedents or articles, add a brief comparison/exception note, and close with a balanced conclusion.",
-      "ur": "طویل سوال کے جواب میں تعریف اور پس منظر سے آغاز کریں، ذیلی سرخیوں میں قانونی شرائط لکھیں، متعلقہ دفعات یا نظائر دیں، استثناء واضح کریں اور متوازن نتیجے پر ختم کریں۔"
-    },
-    {
-      "name": "Case Brief & Citation Habit",
-      "en": "For every reported judgment, record Court, Citation (PLD/SCMR/CLC/PCrLJ), Material Facts, Legal Issue, Ratio Decidendi (binding principle), and Final Order.",
-      "ur": "ہر عدالتی فیصلے کے نوٹس میں عدالت، حوالہ (PLD/SCMR/CLC/PCrLJ)، بنیادی حقائق، قانونی سوال، بنیادی اصول (Ratio) اور حتمی حکم ضرور لکھیں۔"
+      "title": "Exam Prep Overview",
+      "en": "Practice bilingual MCQs across Constitutional Law, PPC, and CPC with instant feedback.",
+      "ur": "آئینِ پاکستان، پی پی سی اور سی پی سی کے سوالات کی فوری نتیجے کے ساتھ مشق کریں۔"
     }
   ],
-  "sections": [
+  "quiz": [
     {
-      "number": "Module 1",
-      "title": "Jurisprudence (Schools & Core Concepts)",
-      "en": "Covers Analytical Positivism, Historical School, Sociological Jurisprudence, Natural Law, sources of law (legislation, custom, precedent), legal rights and duties, ownership vs. possession, and legal personality.",
-      "ur": "اس حصے میں تحلیلی، تاریخی، عمرانی اور فطری مکاتبِ فکر، قانون کے ذرائع (قانون سازی، رواج، نظیر)، حقوق و فرائض، ملکیت بمقابلہ قبضہ اور قانونی شخصیت شامل ہیں۔"
+      "question": "Under the Constitution of Pakistan (1973), which Article guarantees the right to fair trial?",
+      "options": ["Article 4", "Article 10A", "Article 19", "Article 25"],
+      "answer": 1,
+      "explanationEn": "Article 10A was inserted by the 18th Amendment to guarantee due process and fair trial.",
+      "explanationUr": "آرٹیکل 10A اٹھارویں ترمیم کے ذریعے منصفانہ ٹرائل کے حق کے لیے شامل کیا گیا۔"
     },
     {
-      "number": "Module 2",
-      "title": "Constitutional Law of Pakistan",
-      "en": "Focuses on parliamentary federalism, separation of powers, Fundamental Rights (Articles 8–28), federal/provincial legislative lists, judicial review, and High Court writ jurisdiction under Article 199.",
-      "ur": "اس میں پارلیمانی وفاقیت، اختیارات کی تقسیم، بنیادی حقوق (آرٹیکل 8 تا 28)، وفاقی و صوبائی فہرستیں، عدالتی نظرِ ثانی اور آرٹیکل 199 کے تحت رٹ دائرہ اختیار شامل ہے۔"
+      "question": "In PPC (1860), what is the general age of criminal responsibility (doli incapax)?",
+      "options": ["Under 7 years", "Under 10 years", "Under 12 years", "Under 14 years"],
+      "answer": 1,
+      "explanationEn": "Under Section 82 PPC, nothing is an offence done by a child under ten years of age.",
+      "explanationUr": "دفعہ 82 پی پی سی کے تحت دس سال سے کم عمر بچے کا فعل جرم نہیں۔"
     },
     {
-      "number": "Module 3",
-      "title": "Law of Contract & Specific Relief",
-      "en": "Examines offer, acceptance, consideration, free consent, void vs. voidable agreements, frustration, discharge, damages, and equitable remedies like specific performance, injunctions, and declaratory suits.",
-      "ur": "اس میں پیشکش، قبولیت، عوض، آزاد رضامندی، باطل و قابلِ تنسیخ معاہدے، معاوضہ، اور مخصوص کارروائی، حکمِ امتناعی و استقرارِ حق جیسے علاج شامل ہیں۔"
-    },
-    {
-      "number": "Module 4",
-      "title": "Criminal Law & Procedure (PPC, CrPC, QSO)",
-      "en": "Connects substantive offences and defences with FIR registration, arrest, remand, bail, framing of charge, trial procedure, burden of proof, admissions, dying declarations, and appreciation of evidence.",
-      "ur": "اس میں جرائم و دفاع کو ایف آئی آر، گرفتاری، ریمانڈ، ضمانت، فردِ جرم، ٹرائل، بارِ ثبوت، اقرار اور شہادت کی جانچ کے ساتھ جوڑ کر سمجھا جاتا ہے۔"
-    },
-    {
-      "number": "Module 5",
-      "title": "Civil Litigation & Limitation",
-      "en": "Covers jurisdiction, pleadings, plaint rejection (Order 7 Rule 11), interim injunctions (Order 39), issues, evidence, decrees, appeals, revisions, execution, and limitation periods.",
-      "ur": "اس میں دائرہ اختیار، استغاثہ/دعویٰ، دعوے کی مستردی، عبوری حکمِ امتناعی، نکاتِ طلبی، ڈگری، اپیل، نظرِ ثانی، عملدرآمد اور میعادِ سماعت شامل ہیں۔"
-    },
-    {
-      "number": "Quiz Q1",
-      "title": "MCQ: Which provision governs High Court writs in Pakistan?",
-      "en": "Answer: Article 199 of the Constitution of Pakistan, 1973. Key point: Covers mandamus, prohibition, certiorari, habeas corpus, and quo warranto subject to statutory remedies.",
-      "ur": "جواب: آئینِ پاکستان 1973 کا آرٹیکل 199۔ اہم نکتہ: اس میں مختلف رٹس شامل ہیں بشرطیکہ متبادل مؤثر قانونی چارہ موجود نہ ہو۔"
-    },
-    {
-      "number": "Quiz Q2",
-      "title": "MCQ: Difference between Void Agreement and Voidable Contract",
-      "en": "Answer: A void agreement has no legal effect from inception (Section 2(g)), whereas a voidable contract remains enforceable unless repudiated by the aggrieved party whose consent was defective (Section 2(i)).",
-      "ur": "جواب: باطل معاہدہ شروع سے بے اثر ہوتا ہے، جبکہ قابلِ تنسیخ معاہدہ اس وقت تک نافذ رہتا ہے جب تک متاثرہ فریق اسے منسوخ نہ کر دے۔"
-    },
-    {
-      "number": "Quiz Q3",
-      "title": "MCQ: What is the standard of proof in criminal trials?",
-      "en": "Answer: Proof beyond reasonable doubt rests primarily on the prosecution; any genuine doubt generally benefits the accused.",
-      "ur": "جواب: فوجداری مقدمات میں معقول شبہ سے بالاتر ثبوت استغاثہ کی ذمہ داری ہے اور حقیقی شک کا فائدہ عموماً ملزم کو ملتا ہے۔"
-    },
-    {
-      "number": "Flashcard 1",
-      "title": "Ratio Decidendi vs. Obiter Dicta",
-      "en": "Ratio decidendi is the binding legal principle necessary to the decision; obiter dicta are passing remarks or observations that are persuasive rather than strictly binding.",
-      "ur": "ریشیو ڈیسڈینڈی فیصلے کا لازمی و پابند اصول ہوتا ہے، جبکہ اوبیٹر ڈکٹا ضمنی یا مشاہداتی رائے ہوتی ہے جو صرف ترغیبی حیثیت رکھتی ہے۔"
-    },
-    {
-      "number": "Flashcard 2",
-      "title": "Appeal vs. Revision",
-      "en": "Appeal is a statutory continuation re-examining law and often facts; revision is supervisory, mainly correcting jurisdictional errors, material irregularity, or failure to exercise jurisdiction.",
-      "ur": "اپیل میں قانون اور اکثر حقائق کا دوبارہ جائزہ ہوتا ہے، جبکہ نظرِ ثانی نگرانی کا اختیار ہے جو دائرہ اختیار یا ضابطے کی بڑی غلطی درست کرتی ہے۔"
+      "question": "Which section of CPC (1908) deals with Res Judicata?",
+      "options": ["Section 9", "Section 10", "Section 11", "Section 115"],
+      "answer": 2,
+      "explanationEn": "Section 11 CPC bars a court from trying any suit or issue already decided between the same parties.",
+      "explanationUr": "دفعہ 11 سی پی سی کے تحت پہلے سے طے شدہ مقدمے یا معاملے پر دوبارہ سماعت نہیں ہو سکتی۔"
     }
   ]
 }
