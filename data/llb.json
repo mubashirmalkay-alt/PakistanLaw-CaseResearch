@@ -3,8 +3,8 @@
   "shortTopics": [
     {
       "title": "Exam Prep Overview",
-      "en": "Practice bilingual MCQs across Constitutional Law, PPC, and CPC with instant feedback.",
-      "ur": "آئینِ پاکستان، پی پی سی اور سی پی سی کے سوالات کی فوری نتیجے کے ساتھ مشق کریں۔"
+      "en": "Practice 30 bilingual MCQs across Constitutional Law, PPC, CPC, CrPC, QSO, Contract Act, Family Law, and Jurisprudence.",
+      "ur": "آئینِ پاکستان، پی پی سی، سی پی سی، سی آر پی سی، قانونِ شہادت، قانونِ معاہدہ، فیملی لاء اور اصولِ فقہ کے 30 سوالات کی مشق کریں۔"
     }
   ],
   "quiz": [
@@ -28,6 +28,687 @@
       "answer": 2,
       "explanationEn": "Section 11 CPC bars a court from trying any suit or issue already decided between the same parties.",
       "explanationUr": "دفعہ 11 سی پی سی کے تحت پہلے سے طے شدہ مقدمے یا معاملے پر دوبارہ سماعت نہیں ہو سکتی۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan, which Article protects equality of citizens?",
+      "options": ["Article 9", "Article 14", "Article 18", "Article 25"],
+      "answer": 3,
+      "explanationEn": "Article 25 provides that all citizens are equal before law and are entitled to equal protection of law.",
+      "explanationUr": "آرٹیکل 25 کے مطابق تمام شہری قانون کی نظر میں برابر ہیں اور مساوی تحفظ کے حقدار ہیں۔"
+    },
+    {
+      "question": "Under CrPC (1898), what is an FIR primarily regulated by?",
+      "options": ["Section 154", "Section 161", "Section 169", "Section 173"],
+      "answer": 0,
+      "explanationEn": "Section 154 CrPC deals with information in cognizable cases (First Information Report).",
+      "explanationUr": "دفعہ 154 سی آر پی سی قابلِ دست اندازی پولیس مقدمات میں ابتدائی اطلاع (ایف آئی آر) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), which Article deals with dying declaration?",
+      "options": ["Article 30", "Article 46", "Article 59", "Article 71"],
+      "answer": 1,
+      "explanationEn": "Article 46 of QSO 1984 covers statements by persons who cannot be called as witnesses, including dying declarations.",
+      "explanationUr": "قانونِ شہادت آرڈر 1984 کا آرٹیکل 46 ایسے افراد کے بیانات سے متعلق ہے جو گواہ کے طور پر پیش نہ ہو سکیں۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), an agreement enforceable by law is called a:",
+      "options": ["Proposal", "Promise", "Contract", "Consideration"],
+      "answer": 2,
+      "explanationEn": "Section 2(h) of the Contract Act 1872 defines a contract as an agreement enforceable by law.",
+      "explanationUr": "ایکٹِ معاہدہ 1872 کی دفعہ 2(h) کے مطابق ایسا معاہدہ جو قانوناً قابلِ نفاذ ہو، معاہدہ کہلاتا ہے۔"
+    },
+    {
+      "question": "Which Article of the Constitution of Pakistan guarantees freedom of speech?",
+      "options": ["Article 15", "Article 17", "Article 19", "Article 23"],
+      "answer": 2,
+      "explanationEn": "Article 19 guarantees freedom of speech and expression subject to reasonable restrictions by law.",
+      "explanationUr": "آرٹیکل 19 قانون کے تحت معقول پابندیوں کے ساتھ آزادیِ اظہار کی ضمانت دیتا ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), which section deals with revisionary jurisdiction of High Court?",
+      "options": ["Section 96", "Section 100", "Section 114", "Section 115"],
+      "answer": 3,
+      "explanationEn": "Section 115 CPC empowers the High Court to call for the record of any case decided by a subordinate court.",
+      "explanationUr": "دفعہ 115 سی پی سی ہائی کورٹ کو ماتحت عدالت کے مقدمے کا ریکارڈ طلب کر کے نظرِ ثانی کا اختیار دیتی ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), Qatl-i-Amd is defined under which section?",
+      "options": ["Section 299", "Section 300", "Section 302", "Section 315"],
+      "answer": 1,
+      "explanationEn": "Section 300 PPC defines Qatl-i-Amd (intentional murder), while Section 302 provides its punishment.",
+      "explanationUr": "دفعہ 300 پی پی سی میں قتلِ عمد کی تعریف ہے جبکہ دفعہ 302 میں اس کی سزا بیان کی گئی ہے۔"
+    },
+    {
+      "question": "Which Article of the Constitution of Pakistan guarantees security of person?",
+      "options": ["Article 8", "Article 9", "Article 12", "Article 16"],
+      "answer": 1,
+      "explanationEn": "Article 9 states that no person shall be deprived of life or liberty save in accordance with law.",
+      "explanationUr": "آرٹیکل 9 کے مطابق کسی شخص کو قانون کے بغیر جان یا آزادی سے محروم نہیں کیا جا سکتا۔"
+    },
+    {
+      "question": "Which Article of the Constitution of Pakistan deals with constitutional petitions before High Courts?",
+      "options": ["Article 184", "Article 185", "Article 199", "Article 203"],
+      "answer": 2,
+      "explanationEn": "Article 199 confers writ/constitutional jurisdiction on the High Courts of Pakistan.",
+      "explanationUr": "آرٹیکل 199 ہائی کورٹس کو آئینی رٹ دائرہ اختیار دیتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan, how many Articles were originally in the 1973 Constitution?",
+      "options": ["260", "270", "280", "295"],
+      "answer": 2,
+      "explanationEn": "The 1973 Constitution originally contained 280 Articles divided into 12 Parts and Schedules.",
+      "explanationUr": "آئینِ پاکستان 1973 میں ابتدا میں 280 آرٹیکلز اور 12 حصے تھے۔"
+    },
+    {
+      "question": "Under PPC (1860), theft is defined under which section?",
+      "options": ["Section 378", "Section 379", "Section 383", "Section 390"],
+      "answer": 0,
+      "explanationEn": "Section 378 PPC defines theft, while Section 379 prescribes its punishment.",
+      "explanationUr": "دفعہ 378 پی پی سی میں سرقہ (چوری) کی تعریف ہے اور دفعہ 379 میں سزا۔"
+    },
+    {
+      "question": "Under PPC (1860), what is the punishment for extortion (Bhatta)?",
+      "options": ["Section 383", "Section 384", "Section 385", "Section 386"],
+      "answer": 1,
+      "explanationEn": "Section 383 defines extortion and Section 384 prescribes punishment up to three years, fine, or both.",
+      "explanationUr": "دفعہ 383 میں بھتہ خوری کی تعریف اور دفعہ 384 میں اس کی سزا بیان کی گئی ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), criminal breach of trust is defined in:",
+      "options": ["Section 403", "Section 405", "Section 406", "Section 420"],
+      "answer": 1,
+      "explanationEn": "Section 405 PPC defines criminal breach of trust; Section 406 provides punishment.",
+      "explanationUr": "دفعہ 405 پی پی سی میں مجرمانہ اعتماد شکنی کی تعریف ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), which section deals with stay of suit (Res Subjudice)?",
+      "options": ["Section 9", "Section 10", "Section 11", "Section 12"],
+      "answer": 1,
+      "explanationEn": "Section 10 CPC bars a court from proceeding with a suit where the same matter is already pending in a competent court.",
+      "explanationUr": "دفعہ 10 سی پی سی کے تحت زیرِ سماعت مقدمے میں دوسری عدالت کارروائی روک دیتی ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), temporary injunctions are governed by:",
+      "options": ["Order 7", "Order 21", "Order 39", "Order 41"],
+      "answer": 2,
+      "explanationEn": "Order XXXIX Rules 1 and 2 CPC deal with temporary injunctions and interlocutory orders.",
+      "explanationUr": "آرڈر 39 سی پی سی عارضی امتناعی احکامات (اسٹے آرڈر) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), appeals from original decrees lie under:",
+      "options": ["Section 96", "Section 100", "Section 104", "Section 114"],
+      "answer": 0,
+      "explanationEn": "Section 96 CPC provides for appeals from decrees passed by courts exercising original jurisdiction.",
+      "explanationUr": "دفعہ 96 سی پی سی ابتدائی ڈگریوں کے خلاف اپیل کا حق دیتی ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), a police officer may arrest without warrant in cognizable cases under:",
+      "options": ["Section 54", "Section 61", "Section 167", "Section 497"],
+      "answer": 0,
+      "explanationEn": "Section 54 CrPC lists circumstances when police may arrest without a magistrate's warrant.",
+      "explanationUr": "دفعہ 54 سی آر پی سی پولیس کو بغیر وارنٹ گرفتاری کے اختیارات دیتی ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), maximum period for which an arrested person can be kept in police custody without magistrate order is:",
+      "options": ["12 hours", "24 hours", "48 hours", "72 hours"],
+      "answer": 1,
+      "explanationEn": "Section 61 CrPC (and Article 10(2) of the Constitution) limits detention without magistrate order to 24 hours.",
+      "explanationUr": "دفعہ 61 سی آر پی سی اور آئین کے مطابق بغیر مجسٹریٹ حکم 24 گھنٹے سے زائد حراست جائز نہیں۔"
+    },
+    {
+      "question": "Under CrPC (1898), bail in non-bailable offences is primarily dealt with under:",
+      "options": ["Section 496", "Section 497", "Section 498", "Section 561A"],
+      "answer": 1,
+      "explanationEn": "Section 497 CrPC governs bail in non-bailable offences, while Section 496 covers bailable offences.",
+      "explanationUr": "دفعہ 497 سی آر پی سی ناقابلِ ضمانت جرائم میں ضمانت سے متعلق ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), estoppel is dealt with under:",
+      "options": ["Article 17", "Article 70", "Article 114", "Article 117"],
+      "answer": 2,
+      "explanationEn": "Article 114 QSO 1984 states the rule of estoppel preventing a person from denying what they previously led another to believe.",
+      "explanationUr": "قانونِ شہادت کا آرٹیکل 114 اصولِ استرداد (Estoppel) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), burden of proof generally lies under:",
+      "options": ["Article 114", "Article 117", "Article 120", "Article 132"],
+      "answer": 1,
+      "explanationEn": "Article 117 QSO places the burden of proof on the person who desires a court to give judgment on a fact.",
+      "explanationUr": "آرٹیکل 117 کے مطابق ثبوت کا بوجھ اس فریق پر ہوتا ہے جو دعویٰ کرتا ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), a contract without consideration is generally:",
+      "options": ["Voidable", "Void", "Valid", "Contingent"],
+      "answer": 1,
+      "explanationEn": "Section 25 of the Contract Act 1872 states that an agreement without consideration is void, subject to exceptions.",
+      "explanationUr": "ایکٹِ معاہدہ کی دفعہ 25 کے تحت بغیر عوض معاہدہ عموماً باطل (Void) ہوتا ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), what is the age of majority for entering into a contract in Pakistan?",
+      "options": ["16 years", "18 years", "21 years", "25 years"],
+      "answer": 1,
+      "explanationEn": "Under Section 11 of the Contract Act read with the Majority Act, a person must be 18 years old to be competent.",
+      "explanationUr": "پاکستان میں معاہدہ کرنے کے لیے بالغ ہونا (18 سال عمر) ضروری ہے۔"
+    },
+    {
+      "question": "Under Muslim Family Laws Ordinance (1961), notice of Talaq must be sent to:",
+      "options": ["Family Court", "Chairman Arbitration Council", "Deputy Commissioner", "NADRA"],
+      "answer": 1,
+      "explanationEn": "Section 7 requires written notice of Talaq to the Chairman of the Union Council / Arbitration Council.",
+      "explanationUr": "مسلم فیملی لاز آرڈیننس کی دفعہ 7 کے تحت طلاق کا نوٹس چیئرمین ثالثی کونسل کو بھیجا جاتا ہے۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Ignorantia juris non excusat' means:",
+      "options": ["Law is above king", "Ignorance of law is no excuse", "No crime without intent", "Justice delayed is justice denied"],
+      "answer": 1,
+      "explanationEn": "The maxim establishes that a person cannot escape liability merely by claiming they did not know the law.",
+      "explanationUr": "اس کلیے کا مطلب ہے کہ قانون سے ناواقفیت کوئی عذر نہیں ہے۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Audi alteram partem' means:",
+      "options": ["Let the buyer beware", "Hear the other side", "A thing speaks for itself", "Act of God"],
+      "answer": 1,
+      "explanationEn": "It is a fundamental principle of natural justice that no one should be condemned unheard.",
+      "explanationUr": "اصولِ قدرتی انصاف کے مطابق دوسرے فریق کو سنے بغیر فیصلہ نہیں ہونا چاہیے۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Res ipsa loquitur' literally translates to:",
+      "options": ["The thing speaks for itself", "Beyond reasonable doubt", "In good faith", "By the law itself"],
+      "answer": 0,
+      "explanationEn": "It is an evidentiary rule in tort law inferring negligence from the very nature of the accident.",
+      "explanationUr": "اس کا مطلب ہے کہ واقعہ بذاتِ خود غفلت کا ثبوت ہے۔"
+    }
+  ]
+},
+{
+      "question": "Under the Constitution of Pakistan (1973), which Article deals with protection against retrospective punishment?",
+      "options": ["Article 10", "Article 12", "Article 13", "Article 14"],
+      "answer": 1,
+      "explanationEn": "Article 12 protects citizens against laws that punish acts retroactively or impose greater penalties than at the time of commission.",
+      "explanationUr": "آرٹیکل 12 ماضی کے اطلاق سے سزا کے خلاف تحفظ فراہم کرتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), protection against double punishment and self-incrimination is in:",
+      "options": ["Article 12", "Article 13", "Article 14", "Article 15"],
+      "answer": 1,
+      "explanationEn": "Article 13 provides that no person shall be prosecuted or punished for the same offence more than once.",
+      "explanationUr": "آرٹیکل 13 کے تحت کسی شخص کو ایک ہی جرم پر دوبارہ سزا یا استغاثہ کا سامنا نہیں کرنا پڑے گا۔"
+    },
+    {
+      "question": "Which Article of the Constitution of Pakistan protects dignity of man and privacy of home?",
+      "options": ["Article 13", "Article 14", "Article 15", "Article 16"],
+      "answer": 1,
+      "explanationEn": "Article 14 guarantees the inviolability of dignity of man and, subject to law, privacy of home.",
+      "explanationUr": "آرٹیکل 14 انسانی وقار اور قانون کے تحت گھر کی خلوت کا تحفظ کرتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), freedom of association is guaranteed under:",
+      "options": ["Article 16", "Article 17", "Article 18", "Article 19A"],
+      "answer": 1,
+      "explanationEn": "Article 17 guarantees every citizen the right to form associations or unions, subject to reasonable restrictions.",
+      "explanationUr": "آرٹیکل 17 شہریوں کو انجمن یا یونین بنانے کی آزادی دیتا ہے۔"
+    },
+    {
+      "question": "Which Article was inserted by the 18th Amendment to guarantee the right to information?",
+      "options": ["Article 10A", "Article 19A", "Article 25A", "Article 37A"],
+      "answer": 1,
+      "explanationEn": "Article 19A grants every citizen the right to have access to information in all matters of public importance.",
+      "explanationUr": "آرٹیکل 19A اٹھارویں ترمیم کے ذریعے عوامی اہمیت کے معاملات میں معلومات تک رسائی کے حق کے لیے شامل کیا گیا۔"
+    },
+    {
+      "question": "Which Article of the Constitution of Pakistan makes free and compulsory education a fundamental right?",
+      "options": ["Article 24", "Article 25", "Article 25A", "Article 26"],
+      "answer": 2,
+      "explanationEn": "Article 25A obligates the State to provide free and compulsory education to children aged five to sixteen years.",
+      "explanationUr": "آرٹیکل 25A کے تحت پانچ سے سولہ سال تک کے بچوں کو مفت اور لازمی تعلیم ریاست کی ذمہ داری ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan, who is the Commander-in-Chief of the Armed Forces?",
+      "options": ["Prime Minister", "Chief of Army Staff", "President", "Defence Minister"],
+      "answer": 2,
+      "explanationEn": "Under Article 243(1), the President is the Supreme Commander of the Armed Forces.",
+      "explanationUr": "آرٹیکل 243(1) کے مطابق صدرِ مملکت مسلح افواج کے سپریم کمانڈر ہیں۔"
+    },
+    {
+      "question": "Under PPC (1860), wrongful restraint is defined in:",
+      "options": ["Section 339", "Section 340", "Section 341", "Section 342"],
+      "answer": 0,
+      "explanationEn": "Section 339 PPC defines wrongful restraint; Section 340 defines wrongful confinement.",
+      "explanationUr": "دفعہ 339 پی پی سی میں ناجائز رکاوٹ (Wrongful Restraint) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), hurt is classified under which sections?",
+      "options": ["Sections 332–338H", "Sections 350–358", "Sections 378–382", "Sections 405–409"],
+      "answer": 0,
+      "explanationEn": "Sections 332 to 338H of PPC deal with offences relating to hurt, including Itlaf-i-Udw and Shajjah.",
+      "explanationUr": "دفعات 332 سے 338H پی پی سی ایذا رسانی (Hurt) کے جرائم سے متعلق ہیں۔"
+    },
+    {
+      "question": "Under PPC (1860), kidnapping from Pakistan is defined under:",
+      "options": ["Section 359", "Section 360", "Section 361", "Section 363"],
+      "answer": 1,
+      "explanationEn": "Section 360 PPC defines kidnapping from Pakistan; Section 361 defines kidnapping from lawful guardianship.",
+      "explanationUr": "دفعہ 360 پی پی سی میں پاکستان سے اغوا کی تعریف بیان کی گئی ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), cheating and dishonestly inducing delivery of property is punishable under:",
+      "options": ["Section 415", "Section 417", "Section 420", "Section 425"],
+      "answer": 2,
+      "explanationEn": "Section 420 PPC provides punishment up to seven years imprisonment and fine for cheating involving property.",
+      "explanationUr": "دفعہ 420 پی پی سی دھوکہ دہی سے مال ہتھیانے کی سزا سے متعلق ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), criminal trespass is defined in:",
+      "options": ["Section 441", "Section 442", "Section 447", "Section 452"],
+      "answer": 0,
+      "explanationEn": "Section 441 PPC defines criminal trespass; Section 447 prescribes its punishment.",
+      "explanationUr": "دفعہ 441 پی پی سی میں مجرمانہ مداخلت (Criminal Trespass) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), defamation is dealt with under:",
+      "options": ["Sections 499–502", "Sections 503–508", "Sections 509–510", "Sections 120A–120B"],
+      "answer": 0,
+      "explanationEn": "Sections 499 to 502 PPC govern defamation (alongside separate statutory defamation frameworks).",
+      "explanationUr": "دفعات 499 سے 502 پی پی سی ہتکِ عزت (Defamation) سے متعلق ہیں۔"
+    },
+    {
+      "question": "Under CPC (1908), which section deals with jurisdiction of civil courts to try all civil suits unless barred?",
+      "options": ["Section 6", "Section 9", "Section 12", "Section 20"],
+      "answer": 1,
+      "explanationEn": "Section 9 CPC states that civil courts have jurisdiction to try all suits of a civil nature except those expressly or impliedly barred.",
+      "explanationUr": "دفعہ 9 سی پی سی سول عدالتوں کے دائرہ اختیار کا بنیادی اصول بیان کرتی ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), rejection of plaint is governed by:",
+      "options": ["Order VII Rule 10", "Order VII Rule 11", "Order IX Rule 9", "Order XIII Rule 1"],
+      "answer": 1,
+      "explanationEn": "Order VII Rule 11 CPC lists grounds for rejecting a plaint, such as non-disclosure of cause of action or undervaluation.",
+      "explanationUr": "آرڈر 7 رول 11 سی پی سی کے تحت دعویٰ (Plaint) مسترد کیا جا سکتا ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), ex-parte decree setting-aside application is filed under:",
+      "options": ["Order IX Rule 7", "Order IX Rule 13", "Order XXI Rule 90", "Order XLVII Rule 1"],
+      "answer": 1,
+      "explanationEn": "Order IX Rule 13 CPC allows a defendant to apply to set aside an ex-parte decree on sufficient cause.",
+      "explanationUr": "آرڈر 9 رول 13 سی پی سی یکطرفہ ڈگری منسوخ کرانے کے لیے ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), review of judgment is provided under:",
+      "options": ["Section 113", "Section 114", "Section 115", "Section 151"],
+      "answer": 1,
+      "explanationEn": "Section 114 and Order XLVII CPC govern review of a decree or order by the same court.",
+      "explanationUr": "دفعہ 114 اور آرڈر 47 سی پی سی فیصلے پر نظرِ ثانی (Review) سے متعلق ہیں۔"
+    },
+    {
+      "question": "Under CPC (1908), inherent powers of a civil court are saved by:",
+      "options": ["Section 148", "Section 149", "Section 151", "Section 152"],
+      "answer": 2,
+      "explanationEn": "Section 151 CPC preserves inherent powers necessary to meet the ends of justice or prevent abuse of process.",
+      "explanationUr": "دفعہ 151 سی پی سی عدالت کے موروثی اختیارات (Inherent Powers) کو محفوظ رکھتی ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), a cognizable offence is defined in:",
+      "options": ["Section 4(1)(f)", "Section 4(1)(n)", "Section 154", "Section 190"],
+      "answer": 0,
+      "explanationEn": "Section 4(1)(f) CrPC defines a cognizable offence as one in which police may arrest without warrant.",
+      "explanationUr": "دفعہ 4(1)(f) سی آر پی سی قابلِ دست اندازی جرم کی تعریف کرتی ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), recording of statement before a Magistrate during investigation is under:",
+      "options": ["Section 161", "Section 164", "Section 169", "Section 173"],
+      "answer": 1,
+      "explanationEn": "Section 164 CrPC empowers a Magistrate to record confessions and statements during investigation.",
+      "explanationUr": "دفعہ 164 سی آر پی سی تفتیش کے دوران مجسٹریٹ کے سامنے بیان یا اعتراف قلمبند کرنے سے متعلق ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), police report (Challan) is submitted under:",
+      "options": ["Section 164", "Section 167", "Section 170", "Section 173"],
+      "answer": 3,
+      "explanationEn": "Section 173 CrPC requires the officer-in-charge to forward the completion report (challan) to the Magistrate.",
+      "explanationUr": "دفعہ 173 سی آر پی سی کے تحت پولیس چالان/تکمیلی رپورٹ عدالت میں پیش کرتی ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), pre-arrest (protective) bail is exercised by High Court and Court of Session under:",
+      "options": ["Section 496", "Section 497", "Section 498", "Section 540"],
+      "answer": 2,
+      "explanationEn": "Section 498 CrPC confers jurisdiction to grant bail, including anticipatory/pre-arrest bail in appropriate cases.",
+      "explanationUr": "دفعہ 498 سی آر پی سی کے تحت قبل از گرفتاری ضمانت کی درخواست دی جاتی ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), inherent powers of the High Court are preserved under:",
+      "options": ["Section 498", "Section 526", "Section 540", "Section 561A"],
+      "answer": 3,
+      "explanationEn": "Section 561A CrPC saves the High Court's inherent powers to prevent abuse of court process or secure justice.",
+      "explanationUr": "دفعہ 561A سی آر پی سی ہائی کورٹ کے موروثی اختیارات سے متعلق ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), who is competent to testify as a witness?",
+      "options": ["Only adults", "Only literate persons", "All persons unless prevented from understanding questions", "Only male citizens"],
+      "answer": 2,
+      "explanationEn": "Article 3 QSO provides that all persons are competent to testify unless the court considers them incapable of understanding.",
+      "explanationUr": "آرٹیکل 3 کے مطابق ہر شخص گواہی کا اہل ہے جب تک کہ وہ سوالات سمجھنے سے قاصر نہ ہو۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), confession to a police officer is generally:",
+      "options": ["Admissible", "Inadmissible under Article 38", "Conclusive proof", "Valid if written"],
+      "answer": 1,
+      "explanationEn": "Article 38 QSO states that no confession made to a police officer shall be proved as against a person accused of an offence.",
+      "explanationUr": "آرٹیکل 38 کے تحت پولیس افسر کے سامنے کیا گیا اعترافِ جرم ملزم کے خلاف قابلِ قبول نہیں۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), secondary evidence is dealt with under:",
+      "options": ["Article 73", "Article 74", "Article 76", "Article 85"],
+      "answer": 2,
+      "explanationEn": "Article 74 defines primary evidence, while Article 76 specifies cases in which secondary evidence may be given.",
+      "explanationUr": "آرٹیکل 76 ثانوی شہادت (Secondary Evidence) کے حالات بیان کرتا ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), communication of acceptance is complete against the proposer when:",
+      "options": ["It is read by proposer", "It is put in course of transmission beyond acceptor's control", "Contract is signed", "Money is paid"],
+      "answer": 1,
+      "explanationEn": "Under Section 4, communication of acceptance is complete as against the proposer when put in transmission out of the acceptor's power.",
+      "explanationUr": "دفعہ 4 کے مطابق منظوری کی اطلاع پیش کش کرنے والے کے خلاف اس وقت مکمل ہوتی ہے جب وہ ترسیل میں ڈال دی جائے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), an agreement in restraint of trade is generally:",
+      "options": ["Void to that extent", "Voidable", "Valid", "Illegal"],
+      "answer": 0,
+      "explanationEn": "Section 27 renders agreements restraining lawful profession, trade, or business void to that extent, with statutory exceptions.",
+      "explanationUr": "دفعہ 27 کے تحت تجارت یا پیشے پر پابندی کا معاہدہ اس حد تک باطل (Void) ہوتا ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), wagering agreements are:",
+      "options": ["Voidable", "Void", "Enforceable in civil court", "Valid"],
+      "answer": 1,
+      "explanationEn": "Section 30 declares agreements by way of wager void and bars suits for recovering anything won.",
+      "explanationUr": "دفعہ 30 کے تحت شرط بازی کے معاہدے باطل (Void) ہوتے ہیں۔"
+    },
+    {
+      "question": "Under the Dissolution of Muslim Marriages Act (1939), which section provides grounds for a wife to seek divorce?",
+      "options": ["Section 2", "Section 5", "Section 7", "Section 9"],
+      "answer": 0,
+      "explanationEn": "Section 2 enumerates the grounds on which a woman married under Muslim law may obtain a decree for dissolution of marriage.",
+      "explanationUr": "دفعہ 2 میں وہ وجوہات بیان کی گئی ہیں جن کی بنیاد پر بیوی تنسیخِ نکاح کی ڈگری حاصل کر سکتی ہے۔"
+    },
+    {
+      "question": "Under West Pakistan Family Courts Act (1964), which court has exclusive jurisdiction over family disputes?",
+      "options": ["Civil Court", "Family Court", "Session Court", "High Court"],
+      "answer": 1,
+      "explanationEn": "The Family Court has exclusive jurisdiction to entertain, hear, and adjudicate matters listed in the Schedule.",
+      "explanationUr": "فیملی کورٹ کو شیڈول میں درج خاندانی تنازعات کی سماعت کا خصوصی دائرہ اختیار حاصل ہے۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Nemo judex in causa sua' means:",
+      "options": ["No one should be a judge in their own cause", "Law is certain", "Rights follow remedies", "Consent cures error"],
+      "answer": 0,
+      "explanationEn": "It is a core rule of natural justice prohibiting bias or conflict of interest in adjudication.",
+      "explanationUr": "اس اصول کا مطلب ہے کہ کوئی شخص اپنے ہی مقدمے میں منصف نہیں ہو سکتا۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Ubi jus ibi remedium' means:",
+      "options": ["Where there is a right, there is a remedy", "No crime without law", "State is supreme", "Fact prevails over law"],
+      "answer": 0,
+      "explanationEn": "The maxim signifies that whenever the law recognizes a right, it also provides a legal remedy for its infringement.",
+      "explanationUr": "جہاں حق ہوتا ہے وہاں اس کا قانونی علاج (Remedy) بھی موجود ہوتا ہے۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Actus non facit reum nisi mens sit rea' means:",
+      "options": ["Act alone does not make guilt without guilty mind", "Ignorance excuses crime", "Punishment must be severe", "Proof lies on accused"],
+      "answer": 0,
+      "explanationEn": "Criminal liability generally requires both a prohibited act (actus reus) and a guilty intention (mens rea).",
+      "explanationUr": "مجرمانہ نیت (Mens Rea) کے بغیر محض فعل جرم ثابت نہیں کرتا۔"
+    },
+    {
+      "question": "In Legal Drafting, a written statement is filed by the:",
+      "options": ["Plaintiff", "Defendant", "Witness", "Judge"],
+      "answer": 1,
+      "explanationEn": "In civil procedure, the defendant files a written statement in response to the plaintiff's plaint.",
+      "explanationUr": "دیوانی مقدمے میں مدعا علیہ (Defendant) دعوے کے جواب میں تحریری بیان (Written Statement) داخل کرتا ہے۔"
+    },
+{
+      "question": "Under the Constitution of Pakistan (1973), which Article deals with the Objectives Resolution as a substantive part?",
+      "options": ["Article 2", "Article 2A", "Article 3", "Article 5"],
+      "answer": 1,
+      "explanationEn": "Article 2A makes the principles and provisions set out in the Objectives Resolution a substantive part of the Constitution.",
+      "explanationUr": "آرٹیکل 2A قراردادِ مقاصد کو آئین کا مستقل اور مؤثر حصہ بناتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), which Article requires loyalty to the State and obedience to the Constitution?",
+      "options": ["Article 4", "Article 5", "Article 6", "Article 7"],
+      "answer": 1,
+      "explanationEn": "Article 5(1) declares loyalty to the State to be the basic duty of every citizen, and obedience to the Constitution is binding everywhere in Pakistan.",
+      "explanationUr": "آرٹیکل 5 کے تحت ریاست سے وفاداری ہر شہری کا بنیادی فرض اور آئین کی اطاعت لازم ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), high treason is dealt with under:",
+      "options": ["Article 5", "Article 6", "Article 8", "Article 10"],
+      "answer": 1,
+      "explanationEn": "Article 6 defines and penalizes high treason for abrogating, subverting, or suspending the Constitution by force or unconstitutional means.",
+      "explanationUr": "آرٹیکل 6 آئین کو معطل یا منسوخ کرنے کی صورت میں سنگین غداری سے متعلق ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), any law inconsistent with Fundamental Rights is:",
+      "options": ["Voidable", "Void to the extent of inconsistency", "Valid until amended", "Suspended for 6 months"],
+      "answer": 1,
+      "explanationEn": "Article 8(1) provides that any law inconsistent with Fundamental Rights shall, to the extent of such inconsistency, be void.",
+      "explanationUr": "آرٹیکل 8 کے تحت بنیادی حقوق سے متصادم قانون اس حد تک کالعدم (Void) ہوگا۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), safeguards as to arrest and detention are in:",
+      "options": ["Article 9", "Article 10", "Article 11", "Article 12"],
+      "answer": 1,
+      "explanationEn": "Article 10 sets out constitutional safeguards regarding arrest, grounds of detention, legal counsel, and production before a magistrate.",
+      "explanationUr": "آرٹیکل 10 گرفتاری اور حراست کے خلاف آئینی ضمانتیں فراہم کرتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), slavery, forced labour, and trafficking in human beings are prohibited under:",
+      "options": ["Article 10A", "Article 11", "Article 14", "Article 15"],
+      "answer": 1,
+      "explanationEn": "Article 11 prohibits slavery and all forms of forced labour, and bars employment of children under fourteen in factories or mines.",
+      "explanationUr": "آرٹیکل 11 غلامی، جبری مشقت اور انسانی سمگلنگ کو ممنوع قرار دیتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), freedom of movement is guaranteed by:",
+      "options": ["Article 14", "Article 15", "Article 16", "Article 17"],
+      "answer": 1,
+      "explanationEn": "Article 15 guarantees every citizen the right to remain in and enter Pakistan, and to move freely throughout the country.",
+      "explanationUr": "آرٹیکل 15 شہریوں کو ملک بھر میں نقل و حرکت کی آزادی دیتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), freedom of assembly is protected under:",
+      "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+      "answer": 1,
+      "explanationEn": "Article 16 protects the right to assemble peacefully and without arms, subject to reasonable restrictions imposed by law.",
+      "explanationUr": "آرٹیکل 16 پرامن اجتماع کی آزادی کا تحفظ کرتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), freedom of trade, business, or profession is in:",
+      "options": ["Article 17", "Article 18", "Article 19", "Article 20"],
+      "answer": 1,
+      "explanationEn": "Article 18 guarantees citizens the right to enter upon any lawful profession or occupation and conduct any lawful trade or business.",
+      "explanationUr": "آرٹیکل 18 جائز پیشہ، کاروبار یا تجارت اختیار کرنے کی آزادی دیتا ہے۔"
+    },
+    {
+      "question": "Under the Constitution of Pakistan (1973), original jurisdiction of the Supreme Court regarding inter-governmental disputes is in:",
+      "options": ["Article 184", "Article 185", "Article 186", "Article 187"],
+      "answer": 0,
+      "explanationEn": "Article 184(1) gives exclusive original jurisdiction in federal/provincial disputes, and 184(3) covers enforcement of Fundamental Rights.",
+      "explanationUr": "آرٹیکل 184 سپریم کورٹ کے ابتدائی دائرہ اختیار اور بنیادی حقوق کے نفاذ سے متعلق ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), common intention of several persons is governed by:",
+      "options": ["Section 34", "Section 107", "Section 120A", "Section 149"],
+      "answer": 0,
+      "explanationEn": "Section 34 PPC provides that when a criminal act is done by several persons in furtherance of common intention, each is liable as if done alone.",
+      "explanationUr": "دفعہ 34 پی پی سی مشترکہ نیت (Common Intention) سے کیے گئے جرم کی ذمہ داری طے کرتی ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), abetment of a thing is defined under:",
+      "options": ["Section 34", "Section 107", "Section 141", "Section 149"],
+      "answer": 1,
+      "explanationEn": "Section 107 PPC defines abetment by instigation, conspiracy, or intentional aiding.",
+      "explanationUr": "دفعہ 107 پی پی سی میں معاونتِ جرم (Abetment) کی تعریف بیان کی گئی ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), an unlawful assembly requires at least how many persons?",
+      "options": ["Three", "Four", "Five", "Seven"],
+      "answer": 2,
+      "explanationEn": "Section 141 PPC defines an unlawful assembly as an assembly of five or more persons having a common unlawful object.",
+      "explanationUr": "دفعہ 141 پی پی سی کے مطابق غیر قانونی مجمع کے لیے کم از کم پانچ افراد ضروری ہیں۔"
+    },
+    {
+      "question": "Under PPC (1860), rioting is defined in:",
+      "options": ["Section 141", "Section 146", "Section 147", "Section 149"],
+      "answer": 1,
+      "explanationEn": "Section 146 PPC states that whenever force or violence is used by an unlawful assembly, every member is guilty of rioting.",
+      "explanationUr": "دفعہ 146 پی پی سی میں بلوا (Rioting) کی تعریف بیان کی گئی ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), robbery is defined under:",
+      "options": ["Section 378", "Section 383", "Section 390", "Section 395"],
+      "answer": 2,
+      "explanationEn": "Section 390 PPC defines robbery as an aggravated form of theft or extortion involving fear or hurt.",
+      "explanationUr": "دفعہ 390 پی پی سی میں راہزنی/ڈکیتی (Robbery) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under PPC (1860), dacoity requires the involvement of at least how many persons?",
+      "options": ["Three", "Four", "Five", "Ten"],
+      "answer": 2,
+      "explanationEn": "Section 391 PPC defines dacoity as robbery committed by five or more persons conjointly.",
+      "explanationUr": "دفعہ 391 پی پی سی کے مطابق ڈکیتی کے لیے کم از کم پانچ افراد کا شریک ہونا ضروری ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), a 'decree' is defined in:",
+      "options": ["Section 2(2)", "Section 2(9)", "Section 2(14)", "Section 9"],
+      "answer": 0,
+      "explanationEn": "Section 2(2) CPC defines a decree as the formal expression of an adjudication which conclusively determines the rights of the parties.",
+      "explanationUr": "دفعہ 2(2) سی پی سی میں ڈگری (Decree) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), a 'judgment' is defined in:",
+      "options": ["Section 2(2)", "Section 2(9)", "Section 2(14)", "Section 11"],
+      "answer": 1,
+      "explanationEn": "Section 2(9) CPC defines a judgment as the statement given by the Judge on the grounds of a decree or order.",
+      "explanationUr": "دفعہ 2(9) سی پی سی میں ججمنٹ (Judgment) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), framing of issues is governed by:",
+      "options": ["Order VII", "Order VIII", "Order XIV", "Order XX"],
+      "answer": 2,
+      "explanationEn": "Order XIV CPC governs framing of issues of fact and law arising from the pleadings.",
+      "explanationUr": "آرڈر 14 سی پی سی مقدمے کے نکاتِ تنازع (Issues) طے کرنے سے متعلق ہے۔"
+    },
+    {
+      "question": "Under CPC (1908), execution of decrees and orders is regulated by:",
+      "options": ["Order XVIII", "Order XXI", "Order XXXIX", "Order XLIII"],
+      "answer": 1,
+      "explanationEn": "Order XXI CPC provides comprehensive rules for executing decrees, including attachment and sale.",
+      "explanationUr": "آرڈر 21 سی پی سی ڈگریوں اور احکامات کی تعمیل (Execution) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), a 'complaint' is defined in:",
+      "options": ["Section 4(1)(c)", "Section 4(1)(f)", "Section 4(1)(h)", "Section 154"],
+      "answer": 2,
+      "explanationEn": "Section 4(1)(h) CrPC defines a complaint as an allegation made orally or in writing to a Magistrate for action under the Code.",
+      "explanationUr": "دفعہ 4(1)(h) سی آر پی سی میں استغاثہ/شکایت (Complaint) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), remand procedure during investigation is provided under:",
+      "options": ["Section 154", "Section 161", "Section 167", "Section 173"],
+      "answer": 2,
+      "explanationEn": "Section 167 CrPC governs remand when investigation cannot be completed within 24 hours.",
+      "explanationUr": "دفعہ 167 سی آر پی سی تفتیش کے دوران جسمانی یا جوڈیشل ریمانڈ سے متعلق ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), compounding of offences is dealt with under:",
+      "options": ["Section 249A", "Section 345", "Section 497", "Section 540"],
+      "answer": 1,
+      "explanationEn": "Section 345 CrPC specifies which offences may be compounded (compromised) with or without court permission.",
+      "explanationUr": "دفعہ 345 سی آر پی سی جرائم میں صلح/رازی نامہ (Compounding) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under CrPC (1898), power of a Magistrate to acquit an accused at any stage is in:",
+      "options": ["Section 249A", "Section 265K", "Section 342", "Section 403"],
+      "answer": 0,
+      "explanationEn": "Section 249A CrPC allows a Magistrate to acquit at any stage if the charge is groundless or there is no probability of conviction.",
+      "explanationUr": "دفعہ 249A سی آر پی سی مجسٹریٹ کو کسی بھی مرحلے پر بریت کا اختیار دیتی ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), leading questions are dealt with under:",
+      "options": ["Article 132", "Article 136", "Article 138", "Article 141"],
+      "answer": 2,
+      "explanationEn": "Article 138 QSO defines leading questions and explains when they may or may not be asked.",
+      "explanationUr": "آرٹیکل 138 قانونِ شہادت رہنما سوالات (Leading Questions) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), hostile witness cross-examination is covered by:",
+      "options": ["Article 133", "Article 150", "Article 151", "Article 155"],
+      "answer": 1,
+      "explanationEn": "Article 150 QSO allows a party, with the court's permission, to question its own witness who turns hostile.",
+      "explanationUr": "آرٹیکل 150 منحرف گواہ (Hostile Witness) سے جرح کے اختیار سے متعلق ہے۔"
+    },
+    {
+      "question": "Under Qanun-e-Shahadat Order (1984), refreshing memory is dealt with under:",
+      "options": ["Article 155", "Article 156", "Article 159", "Article 161"],
+      "answer": 0,
+      "explanationEn": "Article 155 QSO permits a witness to refresh memory by referring to contemporaneous writings under specified conditions.",
+      "explanationUr": "آرٹیکل 155 گواہ کی یادداشت تازہ کرنے کے طریقے بیان کرتا ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), coercion is defined in:",
+      "options": ["Section 14", "Section 15", "Section 16", "Section 17"],
+      "answer": 1,
+      "explanationEn": "Section 15 defines coercion; Section 16 defines undue influence; Section 17 defines fraud.",
+      "explanationUr": "دفعہ 15 ایکٹِ معاہدہ میں اکراہ (Coercion) کی تعریف ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), a contract induced by fraud is generally:",
+      "options": ["Void ab initio", "Voidable at the option of the aggrieved party", "Illegal", "Unenforceable only"],
+      "answer": 1,
+      "explanationEn": "Under Section 19, when consent to an agreement is caused by coercion, fraud, or misrepresentation, the contract is voidable.",
+      "explanationUr": "دفعہ 19 کے تحت دھوکہ دہی سے طے پانے والا معاہدہ متاثرہ فریق کی مرضی پر قابلِ تنسیخ (Voidable) ہوتا ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), frustration/impossibility of performance is dealt with under:",
+      "options": ["Section 39", "Section 55", "Section 56", "Section 73"],
+      "answer": 2,
+      "explanationEn": "Section 56 renders an agreement to do an impossible act void and addresses subsequent impossibility.",
+      "explanationUr": "دفعہ 56 ناممکن عمل یا بعد میں پیدا ہونے والی ناممکنیت (Frustration) سے متعلق ہے۔"
+    },
+    {
+      "question": "Under the Contract Act (1872), compensation for loss or damage caused by breach of contract is in:",
+      "options": ["Section 65", "Section 70", "Section 73", "Section 74"],
+      "answer": 2,
+      "explanationEn": "Section 73 codifies damages for breach of contract on principles akin to Hadley v Baxendale.",
+      "explanationUr": "دفعہ 73 معاہدے کی خلاف ورزی پر ہرجانے (Damages) کے اصول بیان کرتی ہے۔"
+    },
+    {
+      "question": "Under Muslim Family Laws Ordinance (1961), registration of Nikah is mandatory under:",
+      "options": ["Section 4", "Section 5", "Section 6", "Section 7"],
+      "answer": 1,
+      "explanationEn": "Section 5 requires every marriage solemnized under Muslim law to be registered by a licensed Nikah Registrar.",
+      "explanationUr": "دفعہ 5 کے تحت نکاح کی رجسٹریشن لازمی ہے۔"
+    },
+    {
+      "question": "Under Muslim Family Laws Ordinance (1961), polygamy without permission of Arbitration Council is regulated by:",
+      "options": ["Section 5", "Section 6", "Section 7", "Section 8"],
+      "answer": 1,
+      "explanationEn": "Section 6 requires prior written permission of the Arbitration Council before contracting another marriage during subsistence of an existing one.",
+      "explanationUr": "دفعہ 6 موجودہ نکاح کے ہوتے ہوئے دوسری شادی کے لیے ثالثی کونسل کی اجازت لازم قرار دیتی ہے۔"
+    },
+    {
+      "question": "In Jurisprudence, 'Ratio decidendi' refers to:",
+      "options": ["Passing remark of a judge", "Binding legal principle of a case", "Dissenting opinion", "Court fee receipt"],
+      "answer": 1,
+      "explanationEn": "Ratio decidendi is the legal reasoning essential to a decision that carries precedential weight, unlike obiter dicta.",
+      "explanationUr": "ریشیو ڈیسائیڈینڈائی (Ratio Decidendi) فیصلے کا وہ بنیادی قانونی اصول ہے جو نظیر (Precedent) بنتا ہے۔"
+    },
+    {
+      "question": "In Legal Drafting, a 'Caveat' is primarily filed to:",
+      "options": ["Withdraw a suit", "Receive notice before any ex-parte interim order is passed", "Appoint a receiver", "Amend a decree"],
+      "answer": 1,
+      "explanationEn": "A caveat alerts the court so that the caveator is notified before an adverse or ex-parte interim order is granted.",
+      "explanationUr": "کیویٹ (Caveat) اس لیے دائر کی جاتی ہے کہ یکطرفہ عبوری حکم سے پہلے متعلقہ فریق کو نوٹس ملے۔"
     }
   ]
 }
