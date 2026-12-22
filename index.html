@@ -211,6 +211,98 @@
       font-size: 14px;
       width: 100%;
     }
+    .quiz-toolbar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .quiz-tab-btn {
+      background: #e2e8f0;
+      color: #1a202c;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    .quiz-tab-btn.active {
+      background: #0f5132;
+      color: #ffffff;
+    }
+    .quiz-card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      border-top: 4px solid #d4af37;
+    }
+    .quiz-meta {
+      font-size: 12px;
+      color: #475569;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .quiz-q {
+      font-size: 16px;
+      color: #0f5132;
+      margin: 0 0 14px;
+      line-height: 1.5;
+    }
+    .quiz-option {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .quiz-option:hover:not(:disabled) {
+      border-color: #0f5132;
+      background: #f0fdf4;
+    }
+    .quiz-option.correct {
+      background: #dcfce7;
+      border-color: #15803d;
+      color: #14532d;
+      font-weight: bold;
+    }
+    .quiz-option.wrong {
+      background: #fee2e2;
+      border-color: #b91c1c;
+      color: #7f1d1d;
+      font-weight: bold;
+    }
+    .quiz-exp {
+      margin-top: 12px;
+      background: #f0fdf4;
+      border-right: 3px solid #0f5132;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 13.5px;
+    }
+    .quiz-exp .ur {
+      direction: rtl;
+      text-align: right;
+      margin-top: 6px;
+      color: #14532d;
+    }
+    .quiz-next-btn {
+      margin-top: 12px;
+      background: #072b1c;
+      color: #f5dc82;
+      border: 1px solid #d4af37;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -274,6 +366,11 @@
 
     const dataCache = {};
     let currentEntries = [];
+    let currentData = null;
+    let currentMode = "notes";
+    let quizIndex = 0;
+    let quizScore = 0;
+    let quizAnswered = false;
 
     async function fetchJsonSafe(path) {
       const res = await fetch(`${path}?v=${Date.now()}`, { cache: "no-store" });
@@ -409,6 +506,116 @@
       modalBody.innerHTML = html;
     }
 
+    function renderModuleView(mod) {
+      const hasQuiz = currentData && Array.isArray(currentData.quiz) && currentData.quiz.length > 0;
+
+      if (!hasQuiz) {
+        modalSearch.parentElement.style.display = "block";
+        renderEntries(currentEntries, modalSearch.value);
+        return;
+      }
+
+      const toolbarHtml = `
+        <div class="quiz-toolbar">
+          <button class="quiz-tab-btn ${currentMode === "notes" ? "active" : ""}" id="tabNotes">Notes & Topics</button>
+          <button class="quiz-tab-btn ${currentMode === "quiz" ? "active" : ""}" id="tabQuiz">Interactive Quiz (${currentData.quiz.length})</button>
+        </div>
+      `;
+
+      if (currentMode === "notes") {
+        modalSearch.parentElement.style.display = "block";
+        renderEntries(currentEntries, modalSearch.value);
+        modalBody.insertAdjacentHTML("afterbegin", toolbarHtml);
+      } else {
+        modalSearch.parentElement.style.display = "none";
+        modalBody.innerHTML = toolbarHtml + buildQuizHtml();
+        bindQuizEvents(mod);
+      }
+
+      document.getElementById("tabNotes")?.addEventListener("click", () => {
+        currentMode = "notes";
+        renderModuleView(mod);
+      });
+      document.getElementById("tabQuiz")?.addEventListener("click", () => {
+        currentMode = "quiz";
+        quizIndex = 0;
+        quizScore = 0;
+        quizAnswered = false;
+        renderModuleView(mod);
+      });
+    }
+
+    function buildQuizHtml() {
+      const list = currentData.quiz;
+      if (quizIndex >= list.length) {
+        return `
+          <div class="quiz-card">
+            <div class="quiz-meta">Quiz Complete</div>
+            <h3 class="quiz-q">Your Score: ${quizScore} / ${list.length}</h3>
+            <button class="quiz-next-btn" id="restartQuizBtn">Restart Quiz</button>
+          </div>
+        `;
+      }
+
+      const q = list[quizIndex];
+      const opts = (q.options || []).map((opt, idx) => {
+        let cls = "quiz-option";
+        if (quizAnswered) {
+          if (idx === q.answer) cls += " correct";
+          else if (idx === q._selected) cls += " wrong";
+        }
+        return `<button class="${cls}" data-idx="${idx}" ${quizAnswered ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
+      }).join("");
+
+      const expHtml = quizAnswered ? `
+        <div class="quiz-exp">
+          <div><strong>Explanation:</strong> ${escapeHtml(q.explanationEn || "")}</div>
+          ${q.explanationUr ? `<div class="ur">${escapeHtml(q.explanationUr)}</div>` : ""}
+        </div>
+        <button class="quiz-next-btn" id="nextQuizBtn">
+          ${quizIndex + 1 === list.length ? "Finish & See Score" : "Next Question"}
+        </button>
+      ` : "";
+
+      return `
+        <div class="quiz-card">
+          <div class="quiz-meta">Question ${quizIndex + 1} of ${list.length} • Score: ${quizScore}</div>
+          <h3 class="quiz-q">${escapeHtml(q.question)}</h3>
+          <div>${opts}</div>
+          ${expHtml}
+        </div>
+      `;
+    }
+
+    function bindQuizEvents(mod) {
+      const list = currentData.quiz;
+      document.querySelectorAll(".quiz-option").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (quizAnswered) return;
+          const idx = Number(btn.dataset.idx);
+          const q = list[quizIndex];
+          q._selected = idx;
+          quizAnswered = true;
+          if (idx === q.answer) quizScore += 1;
+          renderModuleView(mod);
+        });
+      });
+
+      document.getElementById("nextQuizBtn")?.addEventListener("click", () => {
+        quizIndex += 1;
+        quizAnswered = false;
+        renderModuleView(mod);
+      });
+
+      document.getElementById("restartQuizBtn")?.addEventListener("click", () => {
+        list.forEach((item) => delete item._selected);
+        quizIndex = 0;
+        quizScore = 0;
+        quizAnswered = false;
+        renderModuleView(mod);
+      });
+    }
+
     modules.forEach((mod) => {
       const card = document.createElement("div");
       card.className = "card";
@@ -422,8 +629,13 @@
         try {
           const data = await loadModuleData(mod);
           modalTitle.textContent = data.title || mod.title;
+          currentData = data;
           currentEntries = normalizeEntries(data);
-          renderEntries(currentEntries);
+          currentMode = "notes";
+          quizIndex = 0;
+          quizScore = 0;
+          quizAnswered = false;
+          renderModuleView(mod);
         } catch (err) {
           console.error(err);
           modalBody.innerHTML = `<div class="status-msg">Could not load ${escapeHtml(mod.file)}.<br>Check that the file exists in /data/ and has valid JSON.</div>`;
@@ -433,7 +645,11 @@
     });
 
     modalSearch.addEventListener("input", (e) => {
-      renderEntries(currentEntries, e.target.value);
+      if (currentMode === "notes") {
+        renderModuleView(modules.find((m) => m.title === modalTitle.textContent) || modules[0]);
+      } else {
+        renderEntries(currentEntries, e.target.value);
+      }
     });
 
     function closeModal() {
