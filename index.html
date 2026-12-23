@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -105,7 +104,7 @@
     .modal {
       background: #f8fafc;
       width: 100%;
-      max-width: 720px;
+      max-width: 760px;
       max-height: 88vh;
       display: flex;
       flex-direction: column;
@@ -160,9 +159,20 @@
       box-shadow: 0 1px 3px rgba(0,0,0,0.05);
     }
     .section-card h4 {
-      margin: 0 0 6px;
+      margin: 0 0 4px;
       color: #0f5132;
       font-size: 15px;
+    }
+    .badge-cat {
+      display: inline-block;
+      font-size: 11px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #f59e0b;
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      font-weight: bold;
     }
     .section-card .en {
       margin: 0 0 6px;
@@ -211,13 +221,14 @@
       font-size: 14px;
       width: 100%;
     }
-    .quiz-toolbar {
+    .toolbar-row {
       display: flex;
       gap: 8px;
       margin-bottom: 12px;
       flex-wrap: wrap;
+      align-items: center;
     }
-    .quiz-tab-btn {
+    .tab-btn {
       background: #e2e8f0;
       color: #1a202c;
       border: none;
@@ -227,9 +238,16 @@
       font-size: 13px;
       font-weight: bold;
     }
-    .quiz-tab-btn.active {
+    .tab-btn.active {
       background: #0f5132;
       color: #ffffff;
+    }
+    .quiz-select {
+      padding: 7px 10px;
+      border-radius: 7px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      font-size: 13px;
     }
     .quiz-card {
       background: #ffffff;
@@ -303,6 +321,80 @@
       font-weight: bold;
       width: 100%;
     }
+    .draft-box {
+      background: #ffffff;
+      border: 1px solid #d4af37;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+    .draft-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .draft-input, .draft-textarea, .draft-select {
+      width: 100%;
+      padding: 9px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      font-size: 13.5px;
+      font-family: inherit;
+      background: #fff;
+    }
+    .draft-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+    .btn-primary {
+      background: #0f5132;
+      color: #fff;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .btn-gold {
+      background: #b8860b;
+      color: #fff;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .btn-dark {
+      background: #1e293b;
+      color: #fff;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .draft-output {
+      white-space: pre-wrap;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 14px;
+      min-height: 190px;
+      line-height: 1.65;
+      font-size: 13.5px;
+      margin: 0;
+      font-family: inherit;
+    }
+    .draft-status {
+      font-size: 12.5px;
+      color: #0f5132;
+      font-weight: bold;
+      margin-left: auto;
+      align-self: center;
+    }
   </style>
 </head>
 <body>
@@ -333,7 +425,7 @@
         <h2 id="modalTitle">Loading...</h2>
         <button class="icon-close" id="closeIcon">✕</button>
       </div>
-      <div class="search-bar">
+      <div class="search-bar" id="searchBarWrap">
         <input type="text" id="modalSearch" placeholder="Search section, article, title, or Urdu..." />
       </div>
       <div class="modal-body" id="modalBody"></div>
@@ -348,7 +440,7 @@
       { id: "terms", title: "1. Legal Terms & Maxims", subtitle: "Latin maxims & definitions", file: "data/terms.json" },
       { id: "llb", title: "2. LLB Study & Quiz", subtitle: "MCQs, flashcards & notes", file: "data/llb.json" },
       { id: "constitution", title: "3. Constitution of Pakistan", subtitle: "Articles & fundamental rights (Parts I–XII)", file: "constitution" },
-      { id: "drafting", title: "4. Case & Legal Drafting", subtitle: "Applications & plaint templates", file: "data/drafting.json" },
+      { id: "drafting", title: "4. Case & Legal Drafting", subtitle: "Applications, templates & draft generator", file: "data/drafting.json" },
       { id: "ppc", title: "5. PPC (1860)", subtitle: "Pakistan Penal Code", file: "data/ppc.json" },
       { id: "cpc", title: "6. CPC (1908)", subtitle: "Code of Civil Procedure", file: "data/cpc.json" },
       { id: "crpc", title: "7. CrPC (1898)", subtitle: "Code of Criminal Procedure", file: "data/crpc.json" },
@@ -363,14 +455,31 @@
     const modalTitle = document.getElementById("modalTitle");
     const modalBody = document.getElementById("modalBody");
     const modalSearch = document.getElementById("modalSearch");
+    const searchBarWrap = document.getElementById("searchBarWrap");
 
     const dataCache = {};
+    let currentModule = null;
     let currentEntries = [];
     let currentData = null;
-    let currentMode = "notes";
+    let currentMode = "notes"; // "notes" | "quiz" | "generator"
+
+    // Quiz state
+    let quizSessionList = [];
+    let quizLimit = "all";
     let quizIndex = 0;
     let quizScore = 0;
     let quizAnswered = false;
+
+    // Draft generator state
+    let draftLang = "en";
+    let draftState = {
+      templateIdx: 0,
+      court: "",
+      party1: "",
+      party2: "",
+      facts: "",
+      prayer: ""
+    };
 
     async function fetchJsonSafe(path) {
       const res = await fetch(`${path}?v=${Date.now()}`, { cache: "no-store" });
@@ -409,12 +518,12 @@
     function pickText(obj) {
       if (!obj) return "";
       if (typeof obj === "string") return obj;
-      return obj.en || obj.text || obj.desc || obj.summary || "";
+      return obj.en || obj.text || obj.desc || obj.summary || obj.whenToUseEn || obj.sampleEn || "";
     }
 
     function pickUrdu(obj) {
       if (!obj || typeof obj === "string") return "";
-      return obj.ur || obj.urdu || "";
+      return obj.ur || obj.urdu || obj.whenToUseUr || obj.sampleUr || "";
     }
 
     function normalizeEntries(data) {
@@ -424,9 +533,22 @@
         data.shortTopics.forEach((t) => {
           entries.push({
             group: "Overview / Topics",
+            category: "Guide",
             heading: t.name || t.title || "Topic",
             en: pickText(t),
             ur: pickUrdu(t)
+          });
+        });
+      }
+
+      if (Array.isArray(data.templates)) {
+        data.templates.forEach((tpl) => {
+          entries.push({
+            group: "Drafting Templates",
+            category: tpl.category || "Template",
+            heading: `${tpl.title || "Template"}${tpl.titleUr ? ` — ${tpl.titleUr}` : ""}`,
+            en: `${tpl.whenToUseEn || ""}${tpl.sampleEn ? `\n\nSample:\n${tpl.sampleEn}` : ""}`.trim(),
+            ur: `${tpl.whenToUseUr || ""}${tpl.sampleUr ? `\n\nنمونہ:\n${tpl.sampleUr}` : ""}`.trim()
           });
         });
       }
@@ -436,6 +558,7 @@
           const title = [s.partLabel, s.number, s.title].filter(Boolean).join(" — ");
           entries.push({
             group: "Sections / Articles",
+            category: s.partLabel || "Section",
             heading: title || "Section",
             en: pickText(s),
             ur: pickUrdu(s)
@@ -447,6 +570,7 @@
         data.terms.forEach((t) => {
           entries.push({
             group: "Terms & Maxims",
+            category: "Maxim",
             heading: t.term || t.title || "Term",
             en: pickText(t),
             ur: pickUrdu(t)
@@ -458,6 +582,7 @@
         data.items.forEach((it) => {
           entries.push({
             group: "Items",
+            category: "Item",
             heading: it.title || it.question || "Item",
             en: pickText(it),
             ur: pickUrdu(it)
@@ -476,17 +601,16 @@
         .replace(/"/g, "&quot;");
     }
 
-    function renderEntries(entries, query = "") {
+    function buildEntriesHtml(entries, query = "") {
       const q = query.trim().toLowerCase();
       const filtered = q
         ? entries.filter((e) =>
-            `${e.heading} ${e.en} ${e.ur}`.toLowerCase().includes(q)
+            `${e.heading} ${e.category} ${e.en} ${e.ur}`.toLowerCase().includes(q)
           )
         : entries;
 
       if (!filtered.length) {
-        modalBody.innerHTML = `<div class="status-msg">No matching results found.</div>`;
-        return;
+        return `<div class="status-msg">No matching results found.</div>`;
       }
 
       let lastGroup = "";
@@ -497,62 +621,57 @@
           lastGroup = e.group;
         }
         html += `<div class="section-card">
+          ${e.category ? `<span class="badge-cat">${escapeHtml(e.category)}</span>` : ""}
           <h4>${escapeHtml(e.heading)}</h4>
-          ${e.en ? `<p class="en">${escapeHtml(e.en)}</p>` : ""}
-          ${e.ur ? `<p class="ur">${escapeHtml(e.ur)}</p>` : ""}
+          ${e.en ? `<p class="en" style="white-space:pre-line;">${escapeHtml(e.en)}</p>` : ""}
+          ${e.ur ? `<p class="ur" style="white-space:pre-line;">${escapeHtml(e.ur)}</p>` : ""}
         </div>`;
       });
-
-      modalBody.innerHTML = html;
+      return html;
     }
 
-    function renderModuleView(mod) {
-      const hasQuiz = currentData && Array.isArray(currentData.quiz) && currentData.quiz.length > 0;
-
-      if (!hasQuiz) {
-        modalSearch.parentElement.style.display = "block";
-        renderEntries(currentEntries, modalSearch.value);
-        return;
+    function prepareQuizSession(shuffle = false) {
+      const source = Array.isArray(currentData?.quiz) ? currentData.quiz.map((q) => ({ ...q })) : [];
+      if (shuffle) {
+        for (let i = source.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [source[i], source[j]] = [source[j], source[i]];
+        }
       }
-
-      const toolbarHtml = `
-        <div class="quiz-toolbar">
-          <button class="quiz-tab-btn ${currentMode === "notes" ? "active" : ""}" id="tabNotes">Notes & Topics</button>
-          <button class="quiz-tab-btn ${currentMode === "quiz" ? "active" : ""}" id="tabQuiz">Interactive Quiz (${currentData.quiz.length})</button>
-        </div>
-      `;
-
-      if (currentMode === "notes") {
-        modalSearch.parentElement.style.display = "block";
-        renderEntries(currentEntries, modalSearch.value);
-        modalBody.insertAdjacentHTML("afterbegin", toolbarHtml);
+      if (quizLimit !== "all") {
+        const n = Math.min(Number(quizLimit) || 10, source.length);
+        quizSessionList = source.slice(0, n);
       } else {
-        modalSearch.parentElement.style.display = "none";
-        modalBody.innerHTML = toolbarHtml + buildQuizHtml();
-        bindQuizEvents(mod);
+        quizSessionList = source;
       }
-
-      document.getElementById("tabNotes")?.addEventListener("click", () => {
-        currentMode = "notes";
-        renderModuleView(mod);
-      });
-      document.getElementById("tabQuiz")?.addEventListener("click", () => {
-        currentMode = "quiz";
-        quizIndex = 0;
-        quizScore = 0;
-        quizAnswered = false;
-        renderModuleView(mod);
-      });
+      quizIndex = 0;
+      quizScore = 0;
+      quizAnswered = false;
     }
 
     function buildQuizHtml() {
-      const list = currentData.quiz;
+      const list = quizSessionList;
+      if (!list.length) {
+        return `<div class="status-msg">No quiz questions available.</div>`;
+      }
+
+      const controlsHtml = `
+        <div class="toolbar-row">
+          <select id="quizLimitSelect" class="quiz-select">
+            <option value="all" ${quizLimit === "all" ? "selected" : ""}>All (${currentData.quiz.length})</option>
+            <option value="10" ${quizLimit === "10" ? "selected" : ""}>10 Questions</option>
+            <option value="20" ${quizLimit === "20" ? "selected" : ""}>20 Questions</option>
+          </select>
+          <button type="button" class="tab-btn" id="shuffleQuizBtn">Shuffle / Randomize</button>
+        </div>
+      `;
+
       if (quizIndex >= list.length) {
-        return `
+        return controlsHtml + `
           <div class="quiz-card">
             <div class="quiz-meta">Quiz Complete</div>
             <h3 class="quiz-q">Your Score: ${quizScore} / ${list.length}</h3>
-            <button class="quiz-next-btn" id="restartQuizBtn">Restart Quiz</button>
+            <button type="button" class="quiz-next-btn" id="restartQuizBtn">Restart Session</button>
           </div>
         `;
       }
@@ -564,7 +683,7 @@
           if (idx === q.answer) cls += " correct";
           else if (idx === q._selected) cls += " wrong";
         }
-        return `<button class="${cls}" data-idx="${idx}" ${quizAnswered ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
+        return `<button type="button" class="${cls}" data-idx="${idx}" ${quizAnswered ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
       }).join("");
 
       const expHtml = quizAnswered ? `
@@ -572,12 +691,12 @@
           <div><strong>Explanation:</strong> ${escapeHtml(q.explanationEn || "")}</div>
           ${q.explanationUr ? `<div class="ur">${escapeHtml(q.explanationUr)}</div>` : ""}
         </div>
-        <button class="quiz-next-btn" id="nextQuizBtn">
+        <button type="button" class="quiz-next-btn" id="nextQuizBtn">
           ${quizIndex + 1 === list.length ? "Finish & See Score" : "Next Question"}
         </button>
       ` : "";
 
-      return `
+      return controlsHtml + `
         <div class="quiz-card">
           <div class="quiz-meta">Question ${quizIndex + 1} of ${list.length} • Score: ${quizScore}</div>
           <h3 class="quiz-q">${escapeHtml(q.question)}</h3>
@@ -587,42 +706,243 @@
       `;
     }
 
-    function bindQuizEvents(mod) {
-      const list = currentData.quiz;
+    function composeDraftText(tpl, lang, state) {
+      const court = (state.court || "").trim() || "__________";
+      const p1 = (state.party1 || "").trim() || "__________";
+      const p2 = (state.party2 || "").trim() || "__________";
+      const facts = (state.facts || "").trim() || "__________";
+      const prayer = (state.prayer || "").trim() || "__________";
+
+      const raw = lang === "ur" ? (tpl.sampleUr || tpl.sampleEn || "") : (tpl.sampleEn || tpl.sampleUr || "");
+      return raw
+        .replaceAll("{{courtName}}", court)
+        .replaceAll("{{plaintiffName}}", p1)
+        .replaceAll("{{defendantName}}", p2)
+        .replaceAll("{{facts}}", facts)
+        .replaceAll("{{prayer}}", prayer);
+    }
+
+    function buildDraftGeneratorHtml() {
+      const templates = Array.isArray(currentData?.templates) ? currentData.templates : [];
+      if (!templates.length) {
+        return `<div class="status-msg">No drafting templates found in data/drafting.json.</div>`;
+      }
+
+      if (draftState.templateIdx >= templates.length) draftState.templateIdx = 0;
+      const tpl = templates[draftState.templateIdx];
+      const optionsHtml = templates
+        .map((t, i) => `<option value="${i}" ${i === draftState.templateIdx ? "selected" : ""}>${escapeHtml(t.category ? `[${t.category}] ` : "")}${escapeHtml(t.title)} ${t.titleUr ? `— ${escapeHtml(t.titleUr)}` : ""}</option>`)
+        .join("");
+
+      const whenText = draftLang === "ur" ? (tpl.whenToUseUr || tpl.whenToUseEn || "") : (tpl.whenToUseEn || tpl.whenToUseUr || "");
+      const draftText = composeDraftText(tpl, draftLang, draftState);
+
+      return `
+        <div class="draft-box">
+          <div class="toolbar-row" style="margin-bottom:10px;">
+            <button type="button" class="tab-btn ${draftLang === "en" ? "active" : ""}" id="dgLangEn">English Draft</button>
+            <button type="button" class="tab-btn ${draftLang === "ur" ? "active" : ""}" id="dgLangUr">اردو مسودہ</button>
+            <span class="draft-status" id="dgStatus"></span>
+          </div>
+
+          <label style="display:block;font-weight:bold;font-size:13px;margin-bottom:4px;">Select Legal Template / مسودہ منتخب کریں</label>
+          <select id="dgTemplate" class="draft-select" style="margin-bottom:8px;">${optionsHtml}</select>
+          <p style="font-size:12.5px;color:#475569;margin:0 0 10px;direction:${draftLang === "ur" ? "rtl" : "ltr"};text-align:${draftLang === "ur" ? "right" : "left"};">${escapeHtml(whenText)}</p>
+
+          <div class="draft-grid">
+            <input id="dgCourt" class="draft-input" type="text" placeholder="Court / City / Forum (e.g. Civil Judge, Lahore)" value="${escapeHtml(draftState.court)}" />
+            <input id="dgParty1" class="draft-input" type="text" placeholder="First Party (Plaintiff / Petitioner / Landlord)" value="${escapeHtml(draftState.party1)}" />
+            <input id="dgParty2" class="draft-input" type="text" placeholder="Second Party (Defendant / Respondent / Tenant)" value="${escapeHtml(draftState.party2)}" />
+          </div>
+
+          <textarea id="dgFacts" class="draft-textarea" rows="3" placeholder="Facts / Case Details / Grounds..." style="margin-bottom:8px;">${escapeHtml(draftState.facts)}</textarea>
+          <textarea id="dgPrayer" class="draft-textarea" rows="2" placeholder="Prayer / Relief / Agreed Terms...">${escapeHtml(draftState.prayer)}</textarea>
+
+          <div class="draft-actions">
+            <button type="button" class="btn-primary" id="dgGenerate">Generate / Refresh Draft</button>
+            <button type="button" class="btn-gold" id="dgCopy">Copy Draft</button>
+            <button type="button" class="btn-dark" id="dgPrint">Print / Save PDF</button>
+          </div>
+
+          <pre class="draft-output" id="dgOutput" dir="${draftLang === "ur" ? "rtl" : "ltr"}" style="text-align:${draftLang === "ur" ? "right" : "left"};">${escapeHtml(draftText)}</pre>
+        </div>
+      `;
+    }
+
+    function bindGeneratorEvents() {
+      const templates = Array.isArray(currentData?.templates) ? currentData.templates : [];
+      if (!templates.length) return;
+
+      const syncInputs = () => {
+        draftState.court = document.getElementById("dgCourt")?.value || "";
+        draftState.party1 = document.getElementById("dgParty1")?.value || "";
+        draftState.party2 = document.getElementById("dgParty2")?.value || "";
+        draftState.facts = document.getElementById("dgFacts")?.value || "";
+        draftState.prayer = document.getElementById("dgPrayer")?.value || "";
+      };
+
+      const updateOutputOnly = () => {
+        syncInputs();
+        const tpl = templates[draftState.templateIdx] || templates[0];
+        const out = document.getElementById("dgOutput");
+        if (out) {
+          out.textContent = composeDraftText(tpl, draftLang, draftState);
+          out.dir = draftLang === "ur" ? "rtl" : "ltr";
+          out.style.textAlign = draftLang === "ur" ? "right" : "left";
+        }
+      };
+
+      document.getElementById("dgLangEn")?.addEventListener("click", () => {
+        syncInputs();
+        draftLang = "en";
+        renderModuleView();
+      });
+
+      document.getElementById("dgLangUr")?.addEventListener("click", () => {
+        syncInputs();
+        draftLang = "ur";
+        renderModuleView();
+      });
+
+      document.getElementById("dgTemplate")?.addEventListener("change", (e) => {
+        syncInputs();
+        draftState.templateIdx = Number(e.target.value) || 0;
+        renderModuleView();
+      });
+
+      ["dgCourt", "dgParty1", "dgParty2", "dgFacts", "dgPrayer"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("input", updateOutputOnly);
+      });
+
+      document.getElementById("dgGenerate")?.addEventListener("click", () => {
+        updateOutputOnly();
+        const st = document.getElementById("dgStatus");
+        if (st) st.textContent = draftLang === "ur" ? "مسودہ تیار ہے" : "Draft updated";
+      });
+
+      document.getElementById("dgCopy")?.addEventListener("click", async () => {
+        updateOutputOnly();
+        const text = document.getElementById("dgOutput")?.textContent || "";
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+        }
+        const st = document.getElementById("dgStatus");
+        if (st) st.textContent = draftLang === "ur" ? "کاپی ہو گیا!" : "Copied!";
+      });
+
+      document.getElementById("dgPrint")?.addEventListener("click", () => {
+        updateOutputOnly();
+        const text = document.getElementById("dgOutput")?.textContent || "";
+        const win = window.open("", "_blank");
+        if (!win) return;
+        win.document.write(
+          `<!DOCTYPE html><html><head><title>Legal Draft</title></head><body style="margin:24px;">` +
+          `<pre style="white-space:pre-wrap;font-family:Arial,sans-serif;font-size:14px;line-height:1.75;direction:${draftLang === "ur" ? "rtl" : "ltr"};text-align:${draftLang === "ur" ? "right" : "left"};">${escapeHtml(text)}</pre>` +
+          `</body></html>`
+        );
+        win.document.close();
+        win.focus();
+        win.print();
+      });
+    }
+
+    function bindQuizEvents() {
+      document.getElementById("quizLimitSelect")?.addEventListener("change", (e) => {
+        quizLimit = e.target.value;
+        prepareQuizSession(false);
+        renderModuleView();
+      });
+
+      document.getElementById("shuffleQuizBtn")?.addEventListener("click", () => {
+        prepareQuizSession(true);
+        renderModuleView();
+      });
+
       document.querySelectorAll(".quiz-option").forEach((btn) => {
         btn.addEventListener("click", () => {
           if (quizAnswered) return;
           const idx = Number(btn.dataset.idx);
-          const q = list[quizIndex];
+          const q = quizSessionList[quizIndex];
           q._selected = idx;
           quizAnswered = true;
           if (idx === q.answer) quizScore += 1;
-          renderModuleView(mod);
+          renderModuleView();
         });
       });
 
       document.getElementById("nextQuizBtn")?.addEventListener("click", () => {
         quizIndex += 1;
         quizAnswered = false;
-        renderModuleView(mod);
+        renderModuleView();
       });
 
       document.getElementById("restartQuizBtn")?.addEventListener("click", () => {
-        list.forEach((item) => delete item._selected);
-        quizIndex = 0;
-        quizScore = 0;
-        quizAnswered = false;
-        renderModuleView(mod);
+        prepareQuizSession(false);
+        renderModuleView();
       });
     }
 
-    modules.forEach((mod) => {
+    function renderModuleView() {
+      const hasQuiz = currentData && Array.isArray(currentData.quiz) && currentData.quiz.length > 0;
+      const hasTemplates = currentData && Array.isArray(currentData.templates) && currentData.templates.length > 0;
+
+      let toolbarHtml = "";
+      if (hasQuiz || hasTemplates) {
+        toolbarHtml += `<div class="toolbar-row">`;
+        toolbarHtml += `<button type="button" class="tab-btn ${currentMode === "notes" ? "active" : ""}" id="tabNotes">${hasTemplates ? "Templates & Guide" : "Notes & Topics"}</button>`;
+        if (hasQuiz) {
+          toolbarHtml += `<button type="button" class="tab-btn ${currentMode === "quiz" ? "active" : ""}" id="tabQuiz">Interactive Quiz (${currentData.quiz.length})</button>`;
+        }
+        if (hasTemplates) {
+          toolbarHtml += `<button type="button" class="tab-btn ${currentMode === "generator" ? "active" : ""}" id="tabGenerator">Draft Generator (${currentData.templates.length})</button>`;
+        }
+        toolbarHtml += `</div>`;
+      }
+
+      if (currentMode === "generator" && hasTemplates) {
+        searchBarWrap.style.display = "none";
+        modalBody.innerHTML = toolbarHtml + buildDraftGeneratorHtml();
+        bindGeneratorEvents();
+      } else if (currentMode === "quiz" && hasQuiz) {
+        searchBarWrap.style.display = "none";
+        modalBody.innerHTML = toolbarHtml + buildQuizHtml();
+        bindQuizEvents();
+      } else {
+        searchBarWrap.style.display = "block";
+        modalBody.innerHTML = toolbarHtml + buildEntriesHtml(currentEntries, modalSearch.value);
+      }
+
+      document.getElementById("tabNotes")?.addEventListener("click", () => {
+        currentMode = "notes";
+        renderModuleView();
+      });
+      document.getElementById("tabQuiz")?.addEventListener("click", () => {
+        currentMode = "quiz";
+        if (!quizSessionList.length) prepareQuizSession(false);
+        renderModuleView();
+      });
+      document.getElementById("tabGenerator")?.addEventListener("click", () => {
+        currentMode = "generator";
+        renderModuleView();
+      });
+    }
+modules.forEach((mod) => {
       const card = document.createElement("div");
       card.className = "card";
       card.innerHTML = `<h3>${escapeHtml(mod.title)}</h3><p>${escapeHtml(mod.subtitle)}</p>`;
       card.addEventListener("click", async () => {
+        currentModule = mod;
         modalTitle.textContent = mod.title;
         modalSearch.value = "";
+        searchBarWrap.style.display = "block";
         modalBody.innerHTML = `<div class="status-msg">Loading data... / ڈیٹا لوڈ ہو رہا ہے...</div>`;
         overlay.classList.add("open");
 
@@ -631,11 +951,16 @@
           modalTitle.textContent = data.title || mod.title;
           currentData = data;
           currentEntries = normalizeEntries(data);
-          currentMode = "notes";
-          quizIndex = 0;
-          quizScore = 0;
-          quizAnswered = false;
-          renderModuleView(mod);
+          quizSessionList = [];
+          quizLimit = "all";
+          draftState.templateIdx = 0;
+
+          if (Array.isArray(data.templates) && data.templates.length > 0) {
+            currentMode = "generator";
+          } else {
+            currentMode = "notes";
+          }
+          renderModuleView();
         } catch (err) {
           console.error(err);
           modalBody.innerHTML = `<div class="status-msg">Could not load ${escapeHtml(mod.file)}.<br>Check that the file exists in /data/ and has valid JSON.</div>`;
@@ -644,11 +969,9 @@
       grid.appendChild(card);
     });
 
-    modalSearch.addEventListener("input", (e) => {
+    modalSearch.addEventListener("input", () => {
       if (currentMode === "notes") {
-        renderModuleView(modules.find((m) => m.title === modalTitle.textContent) || modules[0]);
-      } else {
-        renderEntries(currentEntries, e.target.value);
+        renderModuleView();
       }
     });
 
@@ -664,7 +987,9 @@
 
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js");
+        navigator.serviceWorker.register("./sw.js").then((reg) => {
+          reg.update().catch(() => {});
+        }).catch(() => {});
       });
     }
   </script>
