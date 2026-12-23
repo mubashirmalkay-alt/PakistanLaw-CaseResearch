@@ -1,60 +1,289 @@
 {
-  "id": "drafting",
-  "group": "drafting",
-  "title": "4. Case & Legal Drafting (Pakistan)",
+  "title": "4. Case & Legal Drafting",
   "shortTopics": [
     {
-      "name": "Civil Pleadings (CPC)",
-      "en": "Core structure of a Plaint, Written Statement, rejoinder, and interlocutory applications under Order VI & VII CPC, with accurate parties, cause of action, jurisdiction, and prayer.",
-      "ur": "دیوانی دعوے (Plaint)، تحریری جواب (Written Statement) اور عبوری درخواستوں کا بنیادی ڈھانچہ، فریقین، وجہِ استدعا، دائرہ اختیار اور استدعا کے ساتھ۔"
-    },
-    {
-      "name": "Criminal Petitions & Bail",
-      "en": "Drafting pre-arrest and post-arrest bail applications (ss. 497/498 CrPC), quashment petitions, and grounds emphasizing absence of prima facie link or mala fide.",
-      "ur": "ضمانت قبل از گرفتاری و بعد از گرفتاری (CrPC)، مقدمہ خارج کرنے کی درخواستیں اور بنیادی نکات۔"
-    },
-    {
-      "name": "Constitutional Writs & Legal Notices",
-      "en": "Article 199 High Court petitions (aggrieved party, no alternate remedy, specific prayer) and statutory legal notices prior to suit or recovery.",
-      "ur": "آرٹیکل 199 کے تحت ہائی کورٹ کی رٹ پٹیشنز اور دعوے یا وصولی سے پہلے قانونی نوٹسز۔"
+      "title": "Drafting Blueprint (6 Parts)",
+      "en": "Every court draft follows 6 core parts: (1) Court/Forum Heading, (2) Memo of Parties, (3) Title, (4) Facts, (5) Grounds/Cause of Action, (6) Prayer & Verification.",
+      "ur": "ہر قانونی مسودے کے 6 بنیادی حصے ہوتے ہیں: (1) عدالت کا نام، (2) فریقین کی تفصیل، (3) عنوان، (4) واقعات، (5) قانونی بنیادیں، (6) استدعا اور تصدیق۔"
     }
   ],
-  "sections": [
+  "templates": [
     {
-      "number": "Draft 1",
-      "title": "Plaint (Civil Suit — Order VII CPC)",
-      "en": "Heading & Court title -> Suit nature & valuation -> Parties (Plaintiff vs. Defendant) -> Facts & Cause of Action -> Jurisdiction & Limitation -> Prayer clause -> Verification & Counsel signature.",
-      "ur": "عدالت کا عنوان -> نوعیت و مالیتِ دعویٰ -> فریقین -> حقائق و وجہِ استدعا -> دائرہ اختیار و میعاد -> استدعا -> تصدیق و وکیل کے دستخط۔"
+      "id": "plaint",
+      "category": "Civil Suits & Pleadings",
+      "title": "Plaint (Suit for Declaration / Recovery)",
+      "titleUr": "دعویٰ (اعلانِ حق / زرِ تلافی)",
+      "whenToUseEn": "Filed by the plaintiff in a civil court to initiate a suit and claim legal relief.",
+      "whenToUseUr": "دیوانی عدالت میں مقدمہ شروع کرنے اور قانونی حق طلب کرنے کے لیے مدعی دائر کرتا ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF {{courtName}}\n{{plaintiffName}} ... Plaintiff\nVERSUS\n{{defendantName}} ... Defendant\nSUIT FOR DECLARATION & PERMANENT INJUNCTION\nRespectfully sheweth:\n1. That the plaintiff is a law-abiding citizen...\n2. Facts: {{facts}}\nPRAYER:\nIt is respectfully prayed that {{prayer}}.\nPlaintiff / Through Counsel",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} ... مدعی\nبنام\n{{defendantName}} ... مدعا علیہ\nدعویٰ استقرارِ حق و امتناعِ دوام\nگزارش ہے کہ:\n1. مدعی شریف النفس شہری ہے۔\n2. واقعات: {{facts}}\nاستدعا: {{prayer}}۔"
     },
     {
-      "number": "Draft 2",
-      "title": "Written Statement (Order VIII CPC)",
-      "en": "Preliminary objections (maintainability, limitation, jurisdiction) -> Paragraph-wise reply (specific denial, not evasive) -> Additional pleas -> Verification.",
-      "ur": "ابتدائی اعتراضات -> پیراگراف وار جواب (واضح انکار) -> اضافی دفاع -> تصدیق۔"
+      "id": "written-statement",
+      "category": "Civil Suits & Pleadings",
+      "title": "Written Statement",
+      "titleUr": "تحریری بیان / جوابِ دعویٰ",
+      "whenToUseEn": "Filed by the defendant in reply to the plaint, raising preliminary objections and para-wise replies.",
+      "whenToUseUr": "مدعا علیہ دعوے کے جواب میں ابتدائی اعتراضات اور پیرا وار جواب کے ساتھ داخل کرتا ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF {{courtName}}\n{{plaintiffName}} vs. {{defendantName}}\nWRITTEN STATEMENT ON BEHALF OF DEFENDANT\nPreliminary Objections: Suit is not maintainable...\nPara-wise Reply: {{facts}}\nPRAYER: {{prayer}}.",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} بنام {{defendantName}}\nتحریری بیان از جانب مدعا علیہ\nابتدائی اعتراضات: دعویٰ قابلِ سماعت نہیں۔\nپیرا وار جواب: {{facts}}\nاستدعا: {{prayer}}۔"
     },
     {
-      "number": "Draft 3",
-      "title": "Application for Temporary Injunction (Order XXXIX Rules 1–2)",
-      "en": "Must establish three ingredients: prima facie case, balance of convenience, and irreparable loss/injury, supported by affidavit.",
-      "ur": "عارضی حکمِ امتناعی کے لیے تین شرائط: بادی النظر کیس، سہولت کا توازن، اور ناقابلِ تلافی نقصان (حلف نامے کے ساتھ)۔"
+      "id": "replication",
+      "category": "Civil Suits & Pleadings",
+      "title": "Replication",
+      "titleUr": "جواب الجواب / ریپلیکیشن",
+      "whenToUseEn": "Filed by the plaintiff to rebut new facts or objections raised in the defendant's written statement.",
+      "whenToUseUr": "تحریری بیان میں اٹھائے گئے نئے نکات یا اعتراضات کا جواب دینے کے لیے مدعی داخل کرتا ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF {{courtName}}\n{{plaintiffName}} vs. {{defendantName}}\nREPLICATION UNDER ORDER VIII RULE 9 CPC\nFacts: {{facts}}\nPRAYER: {{prayer}}.",
+      "sampleUr": "بعضور عدالت {{courtName}}\nریپلیکیشن زیر آرڈر 8 رول 9 سی پی سی\nحقائق: {{facts}}\nاستدعا: {{prayer}}۔"
     },
     {
-      "number": "Draft 4",
-      "title": "Bail Application (Section 497 / 498 CrPC)",
-      "en": "FIR details & offence sections -> Grounds (further inquiry, delay in FIR, no recovery, mala fide/rule of consistency) -> Undertaking to join trial & surety.",
-      "ur": "ایف آئی آر کی تفصیل -> ضمانت کے نکات (مزید تفتیش، تاخیر، برآمدگی نہ ہونا) -> ٹرائل میں حاضری اور ضمانت کی یقین دہانی۔"
+      "id": "stay-order-39",
+      "category": "Interim / Misc. Applications",
+      "title": "Temporary Injunction Application (Order 39 Rules 1 & 2 CPC)",
+      "titleUr": "عارضی امتناعی حکم / اسٹے کی درخواست",
+      "whenToUseEn": "Seeks urgent interim restraint to preserve status quo until final decision of the suit.",
+      "whenToUseUr": "مقدمے کے حتمی فیصلے تک موجودہ حالت برقرار رکھنے کے لیے فوری عبوری روک کی درخواست۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "APPLICATION UNDER ORDER XXXIX RULES 1 & 2 READ WITH SECTION 151 CPC\nGrounds: Prima facie case, balance of convenience, irreparable loss.\nDetails: {{facts}}\nPRAYER: {{prayer}}.",
+      "sampleUr": "درخواست زیر آرڈر 39 رول 1 و 2 ہمراہ دفعہ 151 سی پی سی\nبنیاد: بادی النظر مضبوط کیس، توازنِ سہولت اور ناقابلِ تلافی نقصان۔\nتفصیل: {{facts}}\nاستدعا: {{prayer}}۔"
     },
     {
-      "number": "Draft 5",
-      "title": "Legal Notice (Pre-Litigation)",
-      "en": "Sender/recipient details -> Factual summary & breach/demand -> Specific timeline (e.g., 15 days) -> Warning of civil/criminal/recovery proceedings.",
-      "ur": "مرسل و مرسل الیہ -> حقائق و مطالبہ -> مقررہ مہلت (مثلاً 15 دن) -> قانونی کارروائی کی تنبیہ۔"
+      "id": "rejection-plaint",
+      "category": "Interim / Misc. Applications",
+      "title": "Application for Rejection of Plaint (Order 7 Rule 11 CPC)",
+      "titleUr": "دعویٰ مسترد کرنے کی درخواست",
+      "whenToUseEn": "Requests rejection of a plaint where no cause of action is disclosed, suit is barred by law, or undervalued.",
+      "whenToUseUr": "جہاں وجہِ استدعا ظاہر نہ ہو، دعویٰ قانوناً ممنوع ہو یا مالیت کم لکھی ہو وہاں دعویٰ مسترد کرانے کی عرضی۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "APPLICATION UNDER ORDER VII RULE 11 CPC\nGrounds: {{facts}}\nPRAYER: {{prayer}}.",
+      "sampleUr": "درخواست زیر آرڈر 7 رول 11 سی پی سی\nوجوہات: {{facts}}\nاستدعا: {{prayer}}۔"
     },
     {
-      "number": "Draft 6",
-      "title": "Constitutional Petition (Article 199)",
-      "en": "Memo of parties -> Brief facts -> Grounds (violation of Fundamental Rights, excess of jurisdiction, no adequate alternate remedy) -> Interim relief & final prayer.",
-      "ur": "فریقین کی فہرست -> مختصر حقائق -> بنیادی حقوق کی خلاف ورزی و دائرہ اختیار کے نکات -> عبوری و حتمی استدعا۔"
+      "id": "restoration",
+      "category": "Interim / Misc. Applications",
+      "title": "Application for Restoration of Suit / Dismissed Application",
+      "titleUr": "خارج شدہ مقدمہ یا درخواست بحال کرنے کی عرضی",
+      "whenToUseEn": "Filed to restore a suit or petition dismissed for non-prosecution on showing sufficient cause.",
+      "whenToUseUr": "عدمِ پیروی پر خارج ہونے والے مقدمے یا درخواست کو معقول وجہ کی بنیاد پر بحال کرانے کے لیے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "APPLICATION FOR RESTORATION UNDER SECTION 151 CPC\nSufficient Cause: {{facts}}\nPRAYER: {{prayer}}.",
+      "sampleUr": "درخواست بحالی زیر دفعہ 151 سی پی سی\nمعقول وجہ: {{facts}}\nاستدعا: {{prayer}}۔"
+    },
+    {
+      "id": "post-arrest-bail",
+      "category": "Criminal Drafts",
+      "title": "Post-Arrest Bail Petition (Section 497 CrPC)",
+      "titleUr": "درخواستِ ضمانت بعد از گرفتاری (دفعہ 497 سی آر پی سی)",
+      "whenToUseEn": "Filed when an accused is already in judicial/police custody and seeks bail pending trial.",
+      "whenToUseUr": "جب ملزم پہلے سے حراست یا جیل میں ہو اور ٹرائل کے دوران ضمانت کے لیے دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF LEARNED {{courtName}}\n{{plaintiffName}} ... Petitioner / Accused\nVERSUS\nThe State through {{defendantName}} ... Respondent\nCASE FIR NO. ____/20__, OFFENCE UNDER SECTION ____ PPC, P.S. ________\nPETITION UNDER SECTION 497 Cr.P.C. FOR GRANT OF POST-ARREST BAIL\nRespectfully sheweth:\n1. That the petitioner is an innocent, law-abiding citizen and has been falsely implicated in the above-captioned FIR.\n2. Facts & Grounds: {{facts}}\n3. That further inquiry is attracted, investigation is complete/no recovery is pending from the petitioner, and there is no likelihood of abscondence.\nPRAYER:\nIt is therefore most respectfully prayed that {{prayer}}, subject to furnishing solvent surety bonds to the satisfaction of this Honourable Court.\nPetitioner\nThrough Counsel\nCERTIFICATE: Certified that this is the first bail petition on the subject before this Court.",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} ... سائل / ملزم\nبنام\nسرکار ازراہ {{defendantName}} ... فریقِ ثانی\nمقدمہ نمبر ____/20__، زیر دفعہ ____ پی پی سی، تھانہ ________\nدرخواستِ ضمانت بعد از گرفتاری زیر دفعہ 497 سی آر پی سی\nگزارش ہے کہ:\n1. سائل شریف النفس شہری ہے اور زیرِ بحث مقدمے میں جھوٹا ملوث کیا گیا ہے۔\n2. حقائق و بنیادیں: {{facts}}\n3. مقدمہ مزید تفتیش کا متقاضی ہے، سائل کے فرار یا شواہد ضائع کرنے کا کوئی اندیشہ نہیں۔\nاستدعا: {{prayer}}۔\nسائل / معرفت وکیل\nسرٹیفکیٹ: تصدیق کی جاتی ہے کہ یہ پہلی درخواستِ ضمانت ہے۔"
+    },
+    {
+      "id": "pre-arrest-bail",
+      "category": "Criminal Drafts",
+      "title": "Pre-Arrest / Protective Bail Petition (Section 498 CrPC)",
+      "titleUr": "درخواستِ ضمانت قبل از گرفتاری (دفعہ 498 سی آر پی سی)",
+      "whenToUseEn": "Filed before arrest to protect an accused from mala fide, ulterior-motive, or humiliating arrest by police.",
+      "whenToUseUr": "بدنیتی یا ذلت آمیز گرفتاری سے بچنے کے لیے گرفتاری سے پہلے سیشن یا ہائی کورٹ میں دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF LEARNED {{courtName}}\n{{plaintiffName}} ... Petitioner\nVERSUS\nThe State through {{defendantName}} ... Respondent\nPETITION UNDER SECTION 498 Cr.P.C. FOR PRE-ARREST BAIL\nRespectfully sheweth:\n1. That the petitioner apprehends imminent arrest due to mala fide and ulterior motives of the complainant/police.\n2. Grounds: {{facts}}\nPRAYER:\nIt is respectfully prayed that {{prayer}} and interim pre-arrest bail may kindly be confirmed on merits.\nPetitioner / Through Counsel\nAFFIDAVIT: Contents of paras 1 to 2 are true and correct to the best of my knowledge and belief.",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} ... سائل\nبنام\nسرکار ازراہ {{defendantName}} ... فریقِ ثانی\nدرخواستِ ضمانت قبل از گرفتاری زیر دفعہ 498 سی آر پی سی\nگزارش ہے کہ:\n1. سائل کو بدنیتی اور عناد کی بنا پر فوری گرفتاری کا خدشہ ہے۔\n2. بنیادیں: {{facts}}\nاستدعا: {{prayer}}۔\nحلف نامہ: پیرا نمبر 1 تا 2 میرے علم و یقین کے مطابق درست ہیں۔"
+    },
+    {
+      "id": "habeas-corpus-491",
+      "category": "Criminal Drafts",
+      "title": "Habeas Corpus Petition (Section 491 CrPC)",
+      "titleUr": "درخواستِ بازیابی / ہیبیس کارپس (دفعہ 491 سی آر پی سی)",
+      "whenToUseEn": "Filed to seek immediate production and release of a person held in illegal or unauthorized custody.",
+      "whenToUseUr": "غیر قانونی یا ناجائز حراست میں رکھے گئے شخص کی فوری بازیابی اور رہائی کے لیے دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF LEARNED {{courtName}}\n{{plaintiffName}} ... Petitioner\nVERSUS\n{{defendantName}} ... Respondents\nPETITION UNDER SECTION 491 Cr.P.C. FOR RECOVERY OF DETENUE\nRespectfully sheweth:\n1. That the detenue is being illegally detained without any lawful authority or remand order.\n2. Details: {{facts}}\nPRAYER:\nIt is respectfully prayed that {{prayer}} and a bailiff be appointed to raid the premises.\nPetitioner / Through Counsel",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} ... سائل\nبنام\n{{defendantName}} ... مدعا علیہم\nدرخواستِ بازیابی زیر دفعہ 491 سی آر پی سی\nگزارش ہے کہ:\n1. محروس کو بغیر کسی قانونی اختیار یا ریمانڈ کے ناجائز حراست میں رکھا گیا ہے۔\n2. تفصیل: {{facts}}\nاستدعا: {{prayer}} اور بیلف مقرر کیا جائے۔"
+    },
+    {
+      "id": "private-complaint",
+      "category": "Criminal Drafts",
+      "title": "Private Complaint (Section 200 CrPC)",
+      "titleUr": "استغاثہ / نجی شکایت (دفعہ 200 سی آر پی سی)",
+      "whenToUseEn": "Filed directly before a Magistrate when police fail to register an FIR or in non-cognizable/private offences.",
+      "whenToUseUr": "جب پولیس مقدمہ درج نہ کرے یا نجی جرم میں براہِ راست مجسٹریٹ کے سامنے دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF AREA MAGISTRATE, {{courtName}}\n{{plaintiffName}} ... Complainant\nVERSUS\n{{defendantName}} ... Accused\nPRIVATE COMPLAINT UNDER SECTION 200 Cr.P.C.\nRespectfully sheweth:\n1. Incident & Facts: {{facts}}\n2. That the complainant approached the concerned police station, but no action was taken.\nPRAYER:\nIt is respectfully prayed that {{prayer}}, summoning the accused to face trial in accordance with law.\nComplainant / Through Counsel",
+      "sampleUr": "بعضور عدالت مجسٹریٹ علاقہ، {{courtName}}\n{{plaintiffName}} ... استغاثہ دہندہ\nبنام\n{{defendantName}} ... ملزم\nاستغاثہ زیر دفعہ 200 سی آر پی سی\nگزارش ہے کہ:\n1. واقعات: {{facts}}\n2. متعلقہ تھانے سے رجوع کے باوجود کوئی کارروائی عمل میں نہیں لائی گئی۔\nاستدعا: {{prayer}} اور ملزم کو طلب کر کے قانون کے مطابق سزا دی جائے۔"
+    },
+    {
+      "id": "khula-suit",
+      "category": "Family Drafts",
+      "title": "Suit for Dissolution of Marriage (Khula)",
+      "titleUr": "دعویٰ تنسیخِ نکاح (بناءً بر خلع)",
+      "whenToUseEn": "Filed by a wife before the Family Court seeking dissolution of marriage on grounds of hatred/incompatibility or statutory grounds.",
+      "whenToUseUr": "بیوی کی جانب سے فیملی کورٹ میں خلع یا دیگر قانونی بنیادوں پر نکاح ختم کرانے کا دعویٰ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF LEARNED JUDGE FAMILY COURT, {{courtName}}\n{{plaintiffName}} ... Plaintiff\nVERSUS\n{{defendantName}} ... Defendant\nSUIT FOR DISSOLUTION OF MARRIAGE ON THE BASIS OF KHULA\nRespectfully sheweth:\n1. That Nikah between the parties was solemnized on __________ against dower fixed as __________.\n2. Facts & Grounds: {{facts}}\n3. That the plaintiff has developed utter hatred and it is impossible for her to live within the limits prescribed by Almighty Allah.\nPRAYER:\nIt is respectfully prayed that {{prayer}} and notice be issued to the Chairman Arbitration Council under Section 7 of MFLO 1961.\nPlaintiff / Through Counsel\nVERIFICATION: Verified on oath that the contents of the plaint are true and correct.",
+      "sampleUr": "بعضور عدالت جج فیملی کورٹ، {{courtName}}\n{{plaintiffName}} ... مدعیہ\nبنام\n{{defendantName}} ... مدعا علیہ\nدعویٰ تنسیخِ نکاح بناءً بر خلع\nگزارش ہے کہ:\n1. فریقین کا نکاح بتاریخ __________ بمقابلہ حق مہر __________ منعقد ہوا۔\n2. حقائق و بنیادیں: {{facts}}\n3. مدعیہ کے دل میں شدید نفرت پیدا ہو چکی ہے اور حدودِ الٰہی میں رہنا ممکن نہیں۔\nاستدعا: {{prayer}} اور چیئرمین ثالثی کونسل کو نوٹس جاری کیا جائے۔"
+    },
+    {
+      "id": "maintenance-suit",
+      "category": "Family Drafts",
+      "title": "Suit for Recovery of Maintenance Allowance",
+      "titleUr": "دعویٰ حصولِ نفقہ (خرچہِ گزر بسر)",
+      "whenToUseEn": "Filed by wife or minor children claiming past and future maintenance from husband/father.",
+      "whenToUseUr": "بیوی یا نابالغ بچوں کی جانب سے شوہر یا والد سے گزشتہ اور آئندہ خرچے کے حصول کا دعویٰ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF LEARNED JUDGE FAMILY COURT, {{courtName}}\n{{plaintiffName}} ... Plaintiffs\nVERSUS\n{{defendantName}} ... Defendant\nSUIT FOR RECOVERY OF MAINTENANCE ALLOWANCE\nRespectfully sheweth:\n1. That the defendant is legally and morally bound to maintain the plaintiffs according to his status and income.\n2. Facts: {{facts}}\nPRAYER:\nIt is respectfully prayed that {{prayer}} with monthly enhancement.\nPlaintiffs / Through Counsel",
+      "sampleUr": "بعضور عدالت جج فیملی کورٹ، {{courtName}}\n{{plaintiffName}} ... مدعیان\nبنام\n{{defendantName}} ... مدعا علیہ\nدعویٰ حصولِ نفقہ\nگزارش ہے کہ:\n1. مدعا علیہ اپنی حیثیت و آمدنی کے مطابق مدعیان کا خرچ اٹھانے کا شرعی و قانونی پابند ہے۔\n2. حقائق: {{facts}}\nاستدعا: {{prayer}}۔"
+    },
+    {
+      "id": "writ-199",
+      "category": "Constitutional / Writs",
+      "title": "Constitutional Petition (Article 199 of the Constitution)",
+      "titleUr": "آئینی درخواست / رٹ پٹیشن (آرٹیکل 199)",
+      "whenToUseEn": "Filed before a High Court to enforce Fundamental Rights or challenge unlawful executive/administrative action where no adequate alternate remedy exists.",
+      "whenToUseUr": "بنیادی حقوق کے نفاذ یا غیر قانونی سرکاری/انتظامی اقدام کے خلاف ہائی کورٹ میں دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE {{courtName}}\nWRIT PETITION NO. ____ OF 20__\n{{plaintiffName}} ... Petitioner\nVERSUS\n{{defendantName}} ... Respondents\nCONSTITUTIONAL PETITION UNDER ARTICLE 199 OF THE CONSTITUTION OF ISLAMIC REPUBLIC OF PAKISTAN, 1973\nRespectfully sheweth:\n1. Brief Facts: {{facts}}\n2. Grounds: The impugned order/action is without lawful authority, coram non judice, violative of Articles 4, 10A, and 25, and liable to be set aside.\nPRAYER:\nIt is respectfully prayed that {{prayer}}.\nPetitioner / Through Counsel\nAFFIDAVIT: Deponent solemnly affirms that the contents of this petition are true and correct.",
+      "sampleUr": "بعضور {{courtName}}\nرٹ پٹیشن نمبر ____ بابت 20__\n{{plaintiffName}} ... پٹیشنر\nبنام\n{{defendantName}} ... مدعا علیہم\nآئینی درخواست زیر آرٹیکل 199 آئینِ پاکستان 1973\nگزارش ہے کہ:\n1. مختصر حقائق: {{facts}}\n2. بنیادیں: زیرِ اعتراض اقدام خلافِ قانون، غیر مجاز اور آئین کے آرٹیکلز 4، 10A اور 25 کے منافی ہے۔\nاستدعا: {{prayer}}۔"
+    },
+    {
+      "id": "caveat-petition",
+      "category": "Constitutional / Writs",
+      "title": "Caveat Petition (Section 148A CPC)",
+      "titleUr": "کیویٹ پٹیشن (دفعہ 148A سی پی سی)",
+      "whenToUseEn": "Filed to ensure prior notice and opportunity of hearing before any adverse interim or ex-parte order is passed.",
+      "whenToUseUr": "کسی بھی یکطرفہ عبوری حکم سے پہلے پیشگی نوٹس اور سنوائی کا موقع یقینی بنانے کے لیے دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF {{courtName}}\n{{plaintiffName}} ... Caveator\nVERSUS\n{{defendantName}} ... Expected Petitioner/Applicant\nCAVEAT PETITION UNDER SECTION 148A CPC\nRespectfully sheweth:\n1. That the caveator apprehends institution of proceedings regarding: {{facts}}\nPRAYER:\nIt is respectfully prayed that {{prayer}} before passing any interim or ex-parte order.\nCaveator / Through Counsel",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} ... کیویٹر\nبنام\n{{defendantName}} ... متوقع درخواست گزار\nکیویٹ پٹیشن زیر دفعہ 148A سی پی سی\nگزارش ہے کہ:\n1. کیویٹر کو خدشہ ہے کہ اس معاملے میں کارروائی شروع کی جا سکتی ہے: {{facts}}\nاستدعا: کسی عبوری یا یکطرفہ حکم سے قبل {{prayer}}۔"
+    },
+
+    {
+      "id": "civil-appeal",
+      "category": "Appeals & Revisions",
+      "title": "Civil Appeal (Section 96 CPC)",
+      "titleUr": "دیوانی اپیل (دفعہ 96 سی پی سی)",
+      "whenToUseEn": "Filed before a District Judge or High Court against an original decree passed by a subordinate civil court.",
+      "whenToUseUr": "ماتحت دیوانی عدالت کی ابتدائی ڈگری کے خلاف ڈسٹرکٹ جج یا ہائی کورٹ میں دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF LEARNED DISTRICT JUDGE, {{courtName}}\n{{plaintiffName}} ... Appellant\nVERSUS\n{{defendantName}} ... Respondent\nAPPEAL UNDER SECTION 96 CPC AGAINST JUDGMENT & DECREE DATED __________\nRespectfully sheweth:\n1. Brief Facts: {{facts}}\n2. Grounds: The learned Trial Court erred in law and fact, failed to appreciate evidence on record, and misread material documents.\nPRAYER:\nIt is respectfully prayed that {{prayer}}, setting aside the impugned judgment and decree with costs.\nAppellant / Through Counsel",
+      "sampleUr": "بعضور عدالت ڈسٹرکٹ جج، {{courtName}}\n{{plaintiffName}} ... اپیل کنندہ\nبنام\n{{defendantName}} ... ریسپانڈنٹ\nاپیل زیر دفعہ 96 سی پی سی خلاف فیصلہ و ڈگری مورخہ __________\nگزارش ہے کہ:\n1. مختصر حقائق: {{facts}}\n2. وجوہات: ماتحت عدالت نے شہادت کو درست طور پر نہیں پرکھا اور فیصلہ قانون و حقائق کے منافی ہے۔\nاستدعا: {{prayer}} اور زیرِ اعتراض فیصلہ و ڈگری کالعدم قرار دی جائے۔"
+    },
+    {
+      "id": "civil-revision",
+      "category": "Appeals & Revisions",
+      "title": "Civil Revision Petition (Section 115 CPC)",
+      "titleUr": "دیوانی نظرِ ثانی / ریویژن (دفعہ 115 سی پی سی)",
+      "whenToUseEn": "Filed when a subordinate court exercises jurisdiction not vested in it, fails to exercise vested jurisdiction, or acts with material irregularity.",
+      "whenToUseUr": "جب ماتحت عدالت اپنے دائرہ اختیار سے تجاوز کرے یا کارروائی میں سنگین بے ضابطگی کرے تو ہائی کورٹ یا ڈسٹرکٹ کورٹ میں دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE {{courtName}}\n{{plaintiffName}} ... Petitioner\nVERSUS\n{{defendantName}} ... Respondent\nCIVIL REVISION PETITION UNDER SECTION 115 CPC\nRespectfully sheweth:\n1. Facts: {{facts}}\n2. Grounds: The impugned order suffers from jurisdictional defect and material irregularity causing grave miscarriage of justice.\nPRAYER:\nIt is respectfully prayed that {{prayer}}.\nPetitioner / Through Counsel",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} ... پٹیشنر\nبنام\n{{defendantName}} ... ریسپانڈنٹ\nریویژن پٹیشن زیر دفعہ 115 سی پی سی\nگزارش ہے کہ:\n1. حقائق: {{facts}}\n2. وجوہات: زیرِ اعتراض حکم دائرہ اختیار کی خامی اور سنگین بے ضابطگی کا شکار ہے۔\nاستدعا: {{prayer}}۔"
+    },
+    {
+      "id": "review-petition",
+      "category": "Appeals & Revisions",
+      "title": "Review Petition (Section 114 & Order 47 CPC)",
+      "titleUr": "درخواستِ نظرِ ثانی (دفعہ 114 / آرڈر 47 سی پی سی)",
+      "whenToUseEn": "Filed before the same court that passed the decree/order on grounds of error apparent on the face of record or discovery of new important evidence.",
+      "whenToUseUr": "اسی عدالت میں جہاں سے فیصلہ آیا، ریکارڈ پر واضح غلطی یا نئی اہم شہادت سامنے آنے پر دائر کی جاتی ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF {{courtName}}\n{{plaintiffName}} ... Petitioner\nVERSUS\n{{defendantName}} ... Respondent\nREVIEW PETITION UNDER SECTION 114 READ WITH ORDER XLVII RULE 1 CPC\nRespectfully sheweth:\n1. Grounds for Review: {{facts}}\nPRAYER:\nIt is respectfully prayed that {{prayer}}.\nPetitioner / Through Counsel",
+      "sampleUr": "بعضور عدالت {{courtName}}\nدرخواستِ نظرِ ثانی زیر دفعہ 114 ہمراہ آرڈر 47 رول 1 سی پی سی\nوجوہاتِ نظرِ ثانی: {{facts}}\nاستدعا: {{prayer}}۔"
+    },
+    {
+      "id": "legal-notice",
+      "category": "Notices & Affidavits",
+      "title": "Legal Notice",
+      "titleUr": "قانونی نوٹس",
+      "whenToUseEn": "Formal written notice sent through an advocate before initiating litigation to demand compliance, payment, or cessation of an unlawful act.",
+      "whenToUseUr": "مقدمہ دائر کرنے سے پہلے وکیل کی طرف سے دوسرے فریق کو ادائیگی، تعمیل یا غیر قانونی عمل روکنے کی باضابطہ تنبیہ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "LEGAL NOTICE (Through Registered Post A.D. / Courier)\nDate: __________\nTo: {{defendantName}}\nFrom: Advocate on behalf of {{plaintiffName}} ({{courtName}})\nSUBJECT: FINAL LEGAL NOTICE\nUnder instructions from and on behalf of my client {{plaintiffName}}, I serve you this legal notice:\n1. Facts: {{facts}}\n2. Demand: You are hereby called upon to {{prayer}} within 14 days of receipt of this notice, failing which my client shall be constrained to initiate appropriate civil/criminal proceedings at your risk and cost.\nAdvocate High Court / District Court",
+      "sampleUr": "قانونی نوٹس (رجسٹرڈ ڈاک / کوریئر)\nبتاریخ: __________\nبنام: {{defendantName}}\nاز طرف: وکیل برائے {{plaintiffName}} ({{courtName}})\nعنوان: حتمی قانونی نوٹس\nاپنے مؤکل {{plaintiffName}} کی ہدایت پر آپ کو یہ قانونی نوٹس ارسال کیا جاتا ہے:\n1. حقائق: {{facts}}\n2. مطالبہ: آپ کو 14 دن کی مہلت دی جاتی ہے کہ {{prayer}}، بصورتِ دیگر آپ کے خلاف دیوانی و فوجداری کارروائی کی جائے گی جس کے تمام اخراجات آپ کے ذمہ ہوں گے۔\nایڈووکیٹ"
+    },
+    {
+      "id": "affidavit",
+      "category": "Notices & Affidavits",
+      "title": "Affidavit (Sworn Statement)",
+      "titleUr": "حلف نامہ",
+      "whenToUseEn": "A written sworn statement of facts signed by the deponent and attested by an Oath Commissioner or Magistrate.",
+      "whenToUseUr": "اوتھ کمشنر یا مجسٹریٹ سے تصدیق شدہ تحریری حلفیہ بیان جو عدالت یا سرکاری دفتر میں جمع کرایا جاتا ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "AFFIDAVIT\nBefore {{courtName}}\nI, {{plaintiffName}}, adult, resident of __________, do hereby solemnly affirm and declare on oath as under:\n1. That I am well conversant with the facts stated herein.\n2. Facts: {{facts}}\n3. Purpose: {{prayer}}\nVERIFICATION:\nVerified on oath at __________ on this ____ day of __________, 20__, that the contents of this affidavit are true and correct to the best of my knowledge and belief and nothing material has been concealed therefrom.\nDeponent (CNIC: _______________)",
+      "sampleUr": "حلف نامہ\nبعضور {{courtName}}\nمیں {{plaintiffName}} حلفاً بیان کرتا/کرتی ہوں کہ:\n1. میں درج ذیل حقائق سے پوری طرح واقف ہوں۔\n2. حقائق: {{facts}}\n3. مقصد: {{prayer}}\nتصدیق: آج بتاریخ __________ حلفاً تصدیق کی جاتی ہے کہ اس حلف نامے کے تمام مندرجات میرے علم و یقین کے مطابق درست ہیں اور کوئی امر پوشیدہ نہیں رکھا گیا۔\nبیان کنندہ (شناختی کارڈ نمبر: _______________)"
+    },
+    {
+      "id": "power-of-attorney",
+      "category": "Notices & Affidavits",
+      "title": "Special / General Power of Attorney",
+      "titleUr": "مختار نامہ خاص / عام",
+      "whenToUseEn": "Authorizes another person (attorney) to act, sign, appear in court, or manage property/legal affairs on behalf of the executant.",
+      "whenToUseUr": "کسی شخص کو اپنی جگہ عدالت میں پیش ہونے، دستخط کرنے یا جائیداد/قانونی معاملات نمٹانے کا اختیار دینے کی دستاویز۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "POWER OF ATTORNEY ({{courtName}})\nI, {{plaintiffName}}, hereby appoint and constitute {{defendantName}} as my lawful attorney to act for me and in my name in respect of:\n1. Subject / Property / Case: {{facts}}\n2. Powers Granted: {{prayer}}\nI hereby ratify and confirm all lawful acts done by my said attorney by virtue of this Power of Attorney.\nExecutant Signature: __________\nWitness 1: __________    Witness 2: __________",
+      "sampleUr": "مختار نامہ ({{courtName}})\nمیں {{plaintiffName}} بذریعہ هذا {{defendantName}} کو اپنا قانونی مختار مقرر کرتا/کرتی ہوں کہ وہ میری جانب سے:\n1. معاملہ / جائیداد / مقدمہ: {{facts}}\n2. دیے گئے اختیارات: {{prayer}}\nمیرے مختار کے تمام جائز اقدامات مجھ پر قابلِ پابند ہوں گے۔\nدستخط مختار دہندہ: __________\nگواہ 1: __________    گواہ 2: __________"
+    },
+    {
+      "id": "vakalatnama",
+      "category": "Notices & Affidavits",
+      "title": "Vakalatnama (Memo of Appearance / Authority)",
+      "titleUr": "وکالت نامہ",
+      "whenToUseEn": "Signed by the client authorizing an advocate to represent, plead, and act on their behalf before a court.",
+      "whenToUseUr": "مؤکل کی طرف سے وکیل کو عدالت میں پیروی، بحث اور مقدمہ چلانے کا باضابطہ اختیار نامہ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "IN THE COURT OF {{courtName}}\n{{plaintiffName}} vs. {{defendantName}}\nVAKALATNAMA\nI/We, {{plaintiffName}}, do hereby appoint Mr./Ms. __________, Advocate, to appear, act, plead, submit applications, and conduct the above-mentioned case ({{facts}}) on my/our behalf.\nAccepted Relief / Purpose: {{prayer}}.\nClient Signature: __________    Advocate Acceptance: __________",
+      "sampleUr": "بعضور عدالت {{courtName}}\n{{plaintiffName}} بنام {{defendantName}}\nوکالت نامہ\nمیں/ہم {{plaintiffName}} مسٹر/مس __________ ایڈووکیٹ کو اپنی طرف سے مقدمہ ({{facts}}) کی پیروی، درخواستیں دائر کرنے اور بحث کے لیے وکیل مقرر کرتے ہیں۔\nمقصد: {{prayer}}۔\nدستخط مؤکل: __________    دستخط وکیل: __________"
+    },
+    {
+      "id": "rent-agreement",
+      "category": "Agreements & Deeds",
+      "title": "Rent / Tenancy Agreement",
+      "titleUr": "کرایہ نامہ",
+      "whenToUseEn": "Executed between landlord and tenant specifying monthly rent, security deposit, duration, and eviction/maintenance terms.",
+      "whenToUseUr": "مالک مکان اور کرایہ دار کے درمیان ماہانہ کرایہ، سیکیورٹی، مدت اور شرائط طے کرنے کا معاہدہ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "RENT / TENANCY AGREEMENT (City: {{courtName}})\nThis Agreement is made between {{plaintiffName}} (Landlord/First Party) and {{defendantName}} (Tenant/Second Party).\n1. Property & Terms: {{facts}}\n2. Agreed Rent / Duration / Conditions: {{prayer}}\n3. The tenant shall pay utility bills timely and shall not sublet the premises without written consent.\nLandlord Signature: __________    Tenant Signature: __________\nWitness 1: __________    Witness 2: __________",
+      "sampleUr": "کرایہ نامہ (شہر: {{courtName}})\nیہ معاہدہ {{plaintiffName}} (مالک مکان / فریقِ اول) اور {{defendantName}} (کرایہ دار / فریقِ دوئم) کے درمیان طے پایا:\n1. جائیداد اور تفصیل: {{facts}}\n2. طے شدہ کرایہ، مدت اور شرائط: {{prayer}}\n3. کرایہ دار یوٹیلٹی بلز بروقت ادا کرے گا اور مالک مکان کی تحریری اجازت کے بغیر آگے کرایے پر نہیں دے گا۔\nدستخط فریقِ اول: __________    دستخط فریقِ دوئم: __________\nگواہ 1: __________    گواہ 2: __________"
+    },
+    {
+      "id": "sale-agreement",
+      "category": "Agreements & Deeds",
+      "title": "Agreement to Sell (Iqrarnama-e-Bai)",
+      "titleUr": "اقرار نامہ بیع / معاہدہ خرید و فروخت",
+      "whenToUseEn": "Records agreed sale price, earnest money (Bayana), balance payment deadline, and transfer terms for property or goods.",
+      "whenToUseUr": "جائیداد یا شے کی خرید و فروخت، بیعانہ، بقایا رقم کی ادائیگی اور انتقال کی شرائط درج کرنے کا معاہدہ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "AGREEMENT TO SELL (City: {{courtName}})\nBetween {{plaintiffName}} (Seller / First Party) and {{defendantName}} (Buyer / Second Party).\n1. Property Description & Sale Price: {{facts}}\n2. Earnest Money (Bayana) & Transfer Schedule: {{prayer}}\nSeller Signature: __________    Buyer Signature: __________\nWitness 1: __________    Witness 2: __________",
+      "sampleUr": "اقرار نامہ بیع (شہر: {{courtName}})\nمابین {{plaintiffName}} (فروخت کنندہ / فریقِ اول) اور {{defendantName}} (خریدار / فریقِ دوئم):\n1. جائیداد کی تفصیل اور قیمتِ فروخت: {{facts}}\n2. بیعانہ اور بقایا ادائیگی/انتقال کا شیڈول: {{prayer}}\nدستخط فروخت کنندہ: __________    دستخط خریدار: __________\nگواہ 1: __________    گواہ 2: __________"
+    },
+    {
+      "id": "partnership-deed",
+      "category": "Agreements & Deeds",
+      "title": "Partnership Deed",
+      "titleUr": "شراکت نامہ",
+      "whenToUseEn": "Defines business name, capital contribution, profit/loss sharing ratio, duties, and dissolution terms among partners.",
+      "whenToUseUr": "شراکت داروں کے درمیان کاروبار کا نام، سرمایہ، نفع و نقصان کا تناسب، فرائض اور اختتام کی شرائط طے کرتا ہے۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "PARTNERSHIP DEED (Place: {{courtName}})\nBetween {{plaintiffName}} (First Partner) and {{defendantName}} (Second Partner).\n1. Business Name, Nature & Capital: {{facts}}\n2. Profit/Loss Ratio & Management Terms: {{prayer}}\nPartner 1: __________    Partner 2: __________\nWitness 1: __________    Witness 2: __________",
+      "sampleUr": "شراکت نامہ (مقام: {{courtName}})\nمابین {{plaintiffName}} (شریکِ اول) اور {{defendantName}} (شریکِ دوئم):\n1. کاروبار کا نام، نوعیت اور سرمایہ: {{facts}}\n2. نفع و نقصان کا تناسب اور انتظام: {{prayer}}\nدستخط شریکِ اول: __________    دستخط شریکِ دوئم: __________"
+    },
+    {
+      "id": "indemnity-bond",
+      "category": "Agreements & Deeds",
+      "title": "Indemnity Bond",
+      "titleUr": "ضمانت نامہ / انڈیمنٹی بانڈ",
+      "whenToUseEn": "Legally binds the executant to compensate the other party against specified future loss, claim, or liability.",
+      "whenToUseUr": "کسی مستقبل کے نقصان، دعوے یا مالی ذمہ داری کی صورت میں دوسرے فریق کو تلافی دینے کا قانونی عہد نامہ۔",
+      "fields": ["courtName", "plaintiffName", "defendantName", "facts", "prayer"],
+      "sampleEn": "INDEMNITY BOND (Place: {{courtName}})\nI, {{plaintiffName}} (Indemnifier), execute this Indemnity Bond in favour of {{defendantName}} (Indemnified).\n1. Background / Matter: {{facts}}\n2. Undertaking: I hereby undertake to indemnify and hold harmless {{defendantName}} against all losses, claims, and expenses arising out of: {{prayer}}.\nExecutant Signature: __________\nWitness 1: __________    Witness 2: __________",
+      "sampleUr": "انڈیمنٹی بانڈ / ضمانت نامہ (مقام: {{courtName}})\nمیں {{plaintiffName}} بذریعہ هذا {{defendantName}} کے حق میں عہد کرتا/کرتی ہوں کہ:\n1. پس منظر / معاملہ: {{facts}}\n2. ضمانت: {{prayer}} کے نتیجے میں پیدا ہونے والے کسی بھی نقصان، دعوے یا خرچ کی مکمل تلافی میں کروں گا/گی۔\nدستخط ضمانت دہندہ: __________\nگواہ 1: __________    گواہ 2: __________"
     }
   ]
 }
+  
